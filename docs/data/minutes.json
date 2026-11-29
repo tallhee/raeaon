@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:19+09:00",
+ "updated": "2026-11-29T20:00+09:00",
  "topics": {
   "parking": "주차",
   "community": "커뮤니티",
@@ -915,86 +915,16 @@
    "pinned": false
   },
   {
-   "name": "마포더클래시",
-   "code": "A10023508",
-   "sigungu": "마포구",
-   "dong": "아현동",
+   "name": "DMC SKVIEW 아이파크포레",
+   "code": "A10023076",
+   "sigungu": "은평구",
+   "dong": "수색동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1419,
-   "use_approval": "2022-11-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "사가정 센트럴 아이파크 아파트",
-   "code": "A10024741",
-   "sigungu": "중랑구",
-   "dong": "면목동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1505,
-   "use_approval": "2020-07-30",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "마포프레스티지자이아파트",
-   "code": "A10024347",
-   "sigungu": "마포구",
-   "dong": "염리동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1694,
-   "use_approval": "2021-12-30",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "마포그랑자이아파트",
-   "code": "A10025003",
-   "sigungu": "마포구",
-   "dong": "대흥동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1248,
-   "use_approval": "2020-02-21",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "LH서울양원1단지",
-   "code": "A10023816",
-   "sigungu": "중랑구",
-   "dong": "망우동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1216,
-   "use_approval": "2022-01-24",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "청량리역 롯데캐슬 SKY-L65",
-   "code": "A10023083",
-   "sigungu": "동대문구",
-   "dong": "전농동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1425,
-   "use_approval": "2023-07-12",
+   "households": 1482,
+   "use_approval": "2023-07-31",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1013,100 +943,16 @@
    "pinned": false
   },
   {
-   "name": "청량리역 한양수자인 그라시엘",
-   "code": "A10023188",
-   "sigungu": "동대문구",
-   "dong": "용두동",
+   "name": "마곡엠밸리9단지",
+   "code": "A10024426",
+   "sigungu": "강서구",
+   "dong": "마곡동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1152,
-   "use_approval": "2023-06-02",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "힐스테이트뉴포레",
-   "code": "A10023661",
-   "sigungu": "관악구",
-   "dong": "신림동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1143,
-   "use_approval": "2022-08-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "용산 베르디움 프렌즈",
-   "code": "A10024333",
-   "sigungu": null,
-   "dong": null,
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1086,
-   "use_approval": "2021-03-05",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "꿈의숲아이파크아파트",
-   "code": "A10024488",
-   "sigungu": "성북구",
-   "dong": "장위동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1711,
-   "use_approval": "2022-07-13",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "래미안퍼스트하이",
-   "code": "A10025245",
-   "sigungu": "성북구",
-   "dong": "장위동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1562,
-   "use_approval": "2020-11-03",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "DMC SKVIEW 아이파크포레",
-   "code": "A10023076",
-   "sigungu": "은평구",
-   "dong": "수색동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1482,
-   "use_approval": "2023-07-31",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "롯데캐슬클라시아",
-   "code": "A10023926",
-   "sigungu": "성북구",
-   "dong": "길음동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 2033,
-   "use_approval": "2022-01-27",
+   "households": 1529,
+   "use_approval": "2021-02-15",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1125,114 +971,44 @@
    "pinned": false
   },
   {
-   "name": "힐스테이트메디알레아파트",
-   "code": "A10019865",
-   "sigungu": "은평구",
-   "dong": "대조동",
+   "name": "이문아이파크자이",
+   "code": "A10020344",
+   "sigungu": "동대문구",
+   "dong": "이문동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 2451,
-   "use_approval": "2026-10-30",
+   "households": 4169,
+   "use_approval": "2025-11-27",
    "region": "그 외 서울 신축",
    "pinned": false
   },
   {
-   "name": "포레나노원 아파트",
-   "code": "A10024547",
-   "sigungu": "노원구",
-   "dong": "상계동",
+   "name": "청량리역 롯데캐슬 SKY-L65",
+   "code": "A10023083",
+   "sigungu": "동대문구",
+   "dong": "전농동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1062,
-   "use_approval": "2020-11-25",
+   "households": 1425,
+   "use_approval": "2023-07-12",
    "region": "그 외 서울 신축",
    "pinned": false
   },
   {
-   "name": "보라매 sk뷰",
-   "code": "A10025070",
-   "sigungu": "영등포구",
-   "dong": "신길동",
+   "name": "마포더클래시",
+   "code": "A10023508",
+   "sigungu": "마포구",
+   "dong": "아현동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1546,
-   "use_approval": "2020-01-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "용산센트럴파크",
-   "code": "A10024691",
-   "sigungu": null,
-   "dong": null,
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1334,
-   "use_approval": "2020-08-20",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "마곡엠밸리9단지",
-   "code": "A10024426",
-   "sigungu": "강서구",
-   "dong": "마곡동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1529,
-   "use_approval": "2021-02-15",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "힐스테이트신촌",
-   "code": "A10024719",
-   "sigungu": "서대문구",
-   "dong": "북아현동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1252,
-   "use_approval": "2020-08-04",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "목동 센트럴 아이파크위브 아파트",
-   "code": "A10024872",
-   "sigungu": "양천구",
-   "dong": "신월동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 3045,
-   "use_approval": "2020-05-28",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "래미안 목동아델리체",
-   "code": "A10024398",
-   "sigungu": "양천구",
-   "dong": "신정동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1497,
-   "use_approval": "2021-01-28",
+   "households": 1419,
+   "use_approval": "2022-11-29",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1251,16 +1027,58 @@
    "pinned": false
   },
   {
-   "name": "이문아이파크자이",
-   "code": "A10020344",
-   "sigungu": "동대문구",
-   "dong": "이문동",
+   "name": "목동 센트럴 아이파크위브 아파트",
+   "code": "A10024872",
+   "sigungu": "양천구",
+   "dong": "신월동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 4169,
-   "use_approval": "2025-11-27",
+   "households": 3045,
+   "use_approval": "2020-05-28",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "LH서울양원1단지",
+   "code": "A10023816",
+   "sigungu": "중랑구",
+   "dong": "망우동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1216,
+   "use_approval": "2022-01-24",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "용산센트럴파크",
+   "code": "A10024691",
+   "sigungu": null,
+   "dong": null,
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1334,
+   "use_approval": "2020-08-20",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "태릉해링턴플레이스",
+   "code": "A10023991",
+   "sigungu": "노원구",
+   "dong": "공릉동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1308,
+   "use_approval": "2022-01-18",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1279,16 +1097,198 @@
    "pinned": false
   },
   {
-   "name": "태릉해링턴플레이스",
-   "code": "A10023991",
-   "sigungu": "노원구",
-   "dong": "공릉동",
+   "name": "사가정 센트럴 아이파크 아파트",
+   "code": "A10024741",
+   "sigungu": "중랑구",
+   "dong": "면목동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1308,
-   "use_approval": "2022-01-18",
+   "households": 1505,
+   "use_approval": "2020-07-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "보라매 sk뷰",
+   "code": "A10025070",
+   "sigungu": "영등포구",
+   "dong": "신길동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1546,
+   "use_approval": "2020-01-29",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "청량리역 한양수자인 그라시엘",
+   "code": "A10023188",
+   "sigungu": "동대문구",
+   "dong": "용두동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1152,
+   "use_approval": "2023-06-02",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트신촌",
+   "code": "A10024719",
+   "sigungu": "서대문구",
+   "dong": "북아현동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1252,
+   "use_approval": "2020-08-04",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "마포프레스티지자이아파트",
+   "code": "A10024347",
+   "sigungu": "마포구",
+   "dong": "염리동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1694,
+   "use_approval": "2021-12-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "래미안 목동아델리체",
+   "code": "A10024398",
+   "sigungu": "양천구",
+   "dong": "신정동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1497,
+   "use_approval": "2021-01-28",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "포레나노원 아파트",
+   "code": "A10024547",
+   "sigungu": "노원구",
+   "dong": "상계동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1062,
+   "use_approval": "2020-11-25",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "용산 베르디움 프렌즈",
+   "code": "A10024333",
+   "sigungu": null,
+   "dong": null,
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1086,
+   "use_approval": "2021-03-05",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트뉴포레",
+   "code": "A10023661",
+   "sigungu": "관악구",
+   "dong": "신림동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1143,
+   "use_approval": "2022-08-29",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "래미안퍼스트하이",
+   "code": "A10025245",
+   "sigungu": "성북구",
+   "dong": "장위동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1562,
+   "use_approval": "2020-11-03",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "꿈의숲아이파크아파트",
+   "code": "A10024488",
+   "sigungu": "성북구",
+   "dong": "장위동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1711,
+   "use_approval": "2022-07-13",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트메디알레아파트",
+   "code": "A10019865",
+   "sigungu": "은평구",
+   "dong": "대조동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 2451,
+   "use_approval": "2026-10-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "롯데캐슬클라시아",
+   "code": "A10023926",
+   "sigungu": "성북구",
+   "dong": "길음동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 2033,
+   "use_approval": "2022-01-27",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "마포그랑자이아파트",
+   "code": "A10025003",
+   "sigungu": "마포구",
+   "dong": "대흥동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1248,
+   "use_approval": "2020-02-21",
    "region": "그 외 서울 신축",
    "pinned": false
   }
@@ -1296,8 +1296,8 @@
  "terms": [
   {
    "term": "승강기",
-   "n": 66,
-   "count": 853,
+   "n": 67,
+   "count": 856,
    "first": "2024-08-09",
    "first_cx": "고덕 그라시움 아파트",
    "home": true
@@ -1313,7 +1313,7 @@
   {
    "term": "투표",
    "n": 61,
-   "count": 381,
+   "count": 382,
    "first": "2024-08-08",
    "first_cx": "잠실동트리지움",
    "home": true
@@ -1321,7 +1321,7 @@
   {
    "term": "장기수선충당금",
    "n": 59,
-   "count": 514,
+   "count": 515,
    "first": "2024-08-09",
    "first_cx": "힐스테이트신촌",
    "home": true
@@ -1353,7 +1353,7 @@
   {
    "term": "관리비",
    "n": 53,
-   "count": 562,
+   "count": 563,
    "first": "2024-08-13",
    "first_cx": "고덕센트럴 아이파크",
    "home": true
@@ -1361,7 +1361,7 @@
   {
    "term": "커뮤니티",
    "n": 52,
-   "count": 749,
+   "count": 755,
    "first": "2024-08-08",
    "first_cx": "홍제역 해링턴플레이스아파트",
    "home": true
@@ -1377,7 +1377,7 @@
   {
    "term": "동별대표자",
    "n": 49,
-   "count": 325,
+   "count": 326,
    "first": "2024-08-16",
    "first_cx": "래미안 목동아델리체",
    "home": false
@@ -1433,7 +1433,7 @@
   {
    "term": "전기차",
    "n": 43,
-   "count": 126,
+   "count": 127,
    "first": "2024-08-21",
    "first_cx": "신길센트럴자이",
    "home": false
@@ -1441,7 +1441,7 @@
   {
    "term": "기계설비",
    "n": 43,
-   "count": 78,
+   "count": 79,
    "first": "2024-08-28",
    "first_cx": "포레나노원 아파트",
    "home": false
@@ -1449,7 +1449,7 @@
   {
    "term": "선거구",
    "n": 42,
-   "count": 184,
+   "count": 185,
    "first": "2024-08-13",
    "first_cx": "DMC SKVIEW 아이파크포레",
    "home": true
@@ -1457,7 +1457,7 @@
   {
    "term": "용역업체",
    "n": 42,
-   "count": 167,
+   "count": 168,
    "first": "2024-09-02",
    "first_cx": "디에이치반포라클라스",
    "home": false
@@ -1495,6 +1495,14 @@
    "home": true
   },
   {
+   "term": "중계기",
+   "n": 41,
+   "count": 90,
+   "first": "2024-08-09",
+   "first_cx": "힐스테이트신촌",
+   "home": false
+  },
+  {
    "term": "개표",
    "n": 40,
    "count": 218,
@@ -1519,17 +1527,9 @@
    "home": true
   },
   {
-   "term": "중계기",
-   "n": 40,
-   "count": 88,
-   "first": "2024-08-09",
-   "first_cx": "힐스테이트신촌",
-   "home": false
-  },
-  {
    "term": "커뮤니티센터",
    "n": 39,
-   "count": 252,
+   "count": 253,
    "first": "2024-08-12",
    "first_cx": "반포래미안아이파크",
    "home": true
@@ -1537,7 +1537,7 @@
   {
    "term": "입주자",
    "n": 38,
-   "count": 122,
+   "count": 123,
    "first": "2024-08-21",
    "first_cx": "청량리역 롯데캐슬 SKY-L65",
    "home": false
@@ -1585,7 +1585,7 @@
   {
    "term": "유지관리",
    "n": 36,
-   "count": 93,
+   "count": 95,
    "first": "2024-08-22",
    "first_cx": "이편한세상 송파파크센트럴",
    "home": false
@@ -1607,20 +1607,20 @@
    "home": false
   },
   {
+   "term": "사업계획",
+   "n": 35,
+   "count": 151,
+   "first": "2024-10-23",
+   "first_cx": "태릉해링턴플레이스",
+   "home": false
+  },
+  {
    "term": "동별 대표자",
    "n": 34,
    "count": 196,
    "first": "2024-08-21",
    "first_cx": "이편한세상 송파파크센트럴",
    "home": true
-  },
-  {
-   "term": "사업계획",
-   "n": 34,
-   "count": 149,
-   "first": "2024-10-23",
-   "first_cx": "태릉해링턴플레이스",
-   "home": false
   },
   {
    "term": "청소업체",
@@ -1645,6 +1645,14 @@
    "first": "2024-08-21",
    "first_cx": "신길센트럴자이",
    "home": true
+  },
+  {
+   "term": "정화조",
+   "n": 33,
+   "count": 83,
+   "first": "2024-08-21",
+   "first_cx": "신길센트럴자이",
+   "home": false
   },
   {
    "term": "민원",
@@ -1679,14 +1687,6 @@
    "home": false
   },
   {
-   "term": "정화조",
-   "n": 32,
-   "count": 82,
-   "first": "2024-08-21",
-   "first_cx": "신길센트럴자이",
-   "home": false
-  },
-  {
    "term": "회계감사",
    "n": 32,
    "count": 61,
@@ -1713,7 +1713,7 @@
   {
    "term": "헬스장",
    "n": 31,
-   "count": 96,
+   "count": 97,
    "first": "2024-09-25",
    "first_cx": "방배그랑자이아파트",
    "home": false
@@ -1729,7 +1729,7 @@
   {
    "term": "유지보수",
    "n": 31,
-   "count": 88,
+   "count": 89,
    "first": "2024-09-05",
    "first_cx": "방배아트자이",
    "home": true
@@ -1743,12 +1743,28 @@
    "home": true
   },
   {
+   "term": "분기",
+   "n": 30,
+   "count": 192,
+   "first": "2024-08-21",
+   "first_cx": "신길센트럴자이",
+   "home": false
+  },
+  {
    "term": "하자",
    "n": 30,
-   "count": 99,
+   "count": 101,
    "first": "2024-08-23",
    "first_cx": "꿈의숲아이파크아파트",
    "home": true
+  },
+  {
+   "term": "인상",
+   "n": 30,
+   "count": 90,
+   "first": "2024-10-02",
+   "first_cx": "반포래미안아이파크",
+   "home": false
   },
   {
    "term": "식재",
@@ -1777,17 +1793,9 @@
   {
    "term": "월분 관리비",
    "n": 29,
-   "count": 248,
+   "count": 249,
    "first": "2024-08-22",
    "first_cx": "롯데캐슬클라시아",
-   "home": false
-  },
-  {
-   "term": "분기",
-   "n": 29,
-   "count": 191,
-   "first": "2024-08-21",
-   "first_cx": "신길센트럴자이",
    "home": false
   },
   {
@@ -1801,7 +1809,7 @@
   {
    "term": "결산",
    "n": 29,
-   "count": 108,
+   "count": 109,
    "first": "2024-08-23",
    "first_cx": "힐스테이트클래시안아파트",
    "home": false
@@ -1809,17 +1817,9 @@
   {
    "term": "주민",
    "n": 29,
-   "count": 106,
+   "count": 107,
    "first": "2024-08-23",
    "first_cx": "원베일리",
-   "home": false
-  },
-  {
-   "term": "인상",
-   "n": 29,
-   "count": 86,
-   "first": "2024-10-02",
-   "first_cx": "반포래미안아이파크",
    "home": false
   },
   {
@@ -1855,6 +1855,14 @@
    "home": false
   },
   {
+   "term": "충전기",
+   "n": 29,
+   "count": 65,
+   "first": "2024-08-21",
+   "first_cx": "신길센트럴자이",
+   "home": false
+  },
+  {
    "term": "단지내",
    "n": 29,
    "count": 61,
@@ -1871,12 +1879,12 @@
    "home": false
   },
   {
-   "term": "라인",
+   "term": "하자보수",
    "n": 28,
-   "count": 96,
-   "first": "2024-09-24",
-   "first_cx": "신길센트럴자이",
-   "home": true
+   "count": 109,
+   "first": "2024-08-30",
+   "first_cx": "대치푸르지오써밋",
+   "home": false
   },
   {
    "term": "외벽",
@@ -1885,6 +1893,14 @@
    "first": "2024-08-30",
    "first_cx": "디에이치 자이 개포",
    "home": false
+  },
+  {
+   "term": "라인",
+   "n": 28,
+   "count": 96,
+   "first": "2024-09-24",
+   "first_cx": "신길센트럴자이",
+   "home": true
   },
   {
    "term": "결산서",
@@ -1911,27 +1927,11 @@
    "home": false
   },
   {
-   "term": "충전기",
+   "term": "절차",
    "n": 28,
-   "count": 64,
-   "first": "2024-08-21",
-   "first_cx": "신길센트럴자이",
-   "home": false
-  },
-  {
-   "term": "정기예금",
-   "n": 28,
-   "count": 52,
-   "first": "2024-08-22",
-   "first_cx": "이편한세상 송파파크센트럴",
-   "home": false
-  },
-  {
-   "term": "의견",
-   "n": 28,
-   "count": 47,
-   "first": "2024-08-19",
-   "first_cx": "디에이치 자이 개포",
+   "count": 70,
+   "first": "2024-09-02",
+   "first_cx": "고덕 아르테온 아파트",
    "home": false
   }
  ],
@@ -1995,6 +1995,326 @@
     "dining",
     "finance",
     "operator"
+   ]
+  },
+  {
+   "nttId": "3093777",
+   "category": "자체감사",
+   "title": "2026년 10월 감사결과보고서",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001989488",
+     "0"
+    ]
+   ],
+   "code": "A10024831",
+   "complex": "녹번역e편한세상캐슬",
+   "bbs": "05",
+   "board": "감사보고서",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001989488",
+     "fileSn": "0",
+     "name": "10월 감사결과 보고서.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989488&fileSn=0",
+     "method": "pdf-ocr(4쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(4쪽)"
+   ],
+   "chars": 1966,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "녹번역@편한세상캐슬입주자대표회의 및 관리주체 AS\n금융기관 예금잔액 및 관계장부 대조확인 결과 보고서\n금융기관| es | 종류 ㅣ 계좌번호 | 장부금액 | aaa ㅣ차이금액| 고",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "본 감사는 위에 기재된 재무제표의 금융기관 계좌의 장부금액과 재무제표에 표시\n되는 금액의 일치 여부 및 각 계좌별 잔액증명서 상희 잔액을 확인하였고,\n| 차이금액은 위와 같음을 확인합니다. 0”",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "Ta 오구 | 2 월별 지출결의서(2036년 10월)\n3. 월별 관리비부과명세서(2026년 10월)\n4. 월별 전표(2026년 10월)",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "| _ 녹번역6편한세상캐슬입주자대표회의 및 관리주체 구중|\n회계감사점검표\n(2026년 10월 01일 ~ 2026년 10월 31일까지)",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "01200\n장기수선계획에 따라 장기수선충당금의\n13 ㅣ 적립이 이루어지고 있고 집행절차와 ㅣ 기저사학 (을.",
+     "topics": [
+      "ltr"
+     ],
+     "key": false
+    },
+    {
+     "text": "© ㅣ 계좌입금(무통장임금)으로 지급여부? 따면 Ce,\n관리비 집행 시 회계처리기준 제17조의\n16 | 적격한 증빙서류 수취가 적절히 ARAM LE",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "이루어지고 있는가?\n관리외 비용 지출시 관리규약에 따라 ~\n17) yas 사용하고 공개하고 있는지? ㅣ 지거가행 CE ||",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "17) yas 사용하고 공개하고 있는지? ㅣ 지거가행 CE ||\n예비비 지출 시 관리규약에 따라 5 ”\n18 | aga 사용하고 공개하고 있는지? | 2 Coe",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "19 | wae 회수 절차가 진행되고 있는가? 2545 Cat\n용역 또는 공사 계약 시 사업자 ：\n20 | 선정지첨에 따라 이루어지고 있으며 | 2A Ce",
+     "topics": [
+      "operator"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "ltr",
+    "operator",
+    "rules"
+   ]
+  },
+  {
+   "nttId": "3093766",
+   "category": "회의결과",
+   "title": "제3기 18차 정기 입주자대표회의 결과공고",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001989460",
+     "0"
+    ]
+   ],
+   "code": "A10024254",
+   "complex": "디에이치반포라클라스",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001989460",
+     "fileSn": "2",
+     "name": "제3기 18차 정기 입주자대표회의 결과공고 01.JPG",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989460&fileSn=2",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001989460",
+     "fileSn": "1",
+     "name": "제3기 18차 정기 입주자대표회의 결과공고 02.JPG",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989460&fileSn=1",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001989460",
+     "fileSn": "0",
+     "name": "제3기 18차 정기 입주자대표회의 회의록.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989460&fileSn=0",
+     "method": "pdf-ocr(6쪽)"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr",
+    "pdf-ocr(6쪽)"
+   ],
+   "chars": 10202,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "2. 주차카메라 대금 지급계정 변경의 건.",
+     "text": "2. 주차카메라 대금 지급계정 변경의 건.\n> 의결사항 : 202644 7월 30밀 시행된 제3기 12차 정기입주자대표회의 제3호 안 의결에서 주참슬테크와\n107통합시스템과 주차유도 및 뭔패스 시스템 유지관리용역 계약 및 주차유도 전방위카메라\n교체 계약을 의결하며 지출 계정을 시설유지비로 의결한 부분을 장기수선충당금 긴급, 소맥\n사용으로 변경 의결 함\n3 소나무 재선충 방지약품 구매 추인 건.\n> 의결사항 :전국적인 소나무 재선충병의 확산으로 재선충 방지제를 구매하여 긴급히 진행한, 단지 내\n소나무의 재선충 예방조치의 시행을 추인키로 함.",
+     "topics": [
+      "parking"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "44. 주민공동시설적립금 사용의 건.",
+     "text": "44. 주민공동시설적립금 사용의 건.\nPANS 노후화로 인한 커뮤니티 골프장 빔 프로젝트 5대의 교체와 남자 습식사무나 마그네틱 및\n코일 교체를 추인하고 카페테리아 냉온수기 디스펜서의 교체를 승인 하고 교체비용으로\n주민공동시설 적립금을 사용하기로 함.\n1 제12호의 안:입주자 제안 안건 의결 건.",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "1. 커뮤니티 프로그램 반 개설 요청 건.",
+     "text": "1. 커뮤니티 프로그램 반 개설 요청 건.\nD 의결사항 :커뮤니티센터의 댄스프로그램 저녁 댄스반의 추가 개설을 의결하기로 함",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "2. 야파트 단지 내 미니체육시설 설치 요청의 건.",
+     "text": "2. 야파트 단지 내 미니체육시설 설치 요청의 건.\n> 의결사항 :단지 내 미니체육시설을 설치 할 공터의 부족과 설치 후 발생할 소음 Sw 고려하여\n부결하기로 함.\n제3기 18차 정기 입주자대표회의 진행중, 회의 참관인 1인이 디에이치반포라클라스 관리규약 제5조 3항에\n의거하여 퇴장조치되었음을 알립니다.\n0000 ….\n디에이치 반포 라클라스 입주자대표회의 회장: ㆍ\n전화 02-592-0848 faethe)\n===== 제3기 18차 정기 입주자대표회의 회의록.pdf =====\n제3기 18차(2026년11월) 정기 입주자대표회의 회의록[1-2]\n를 회의 일시 : 2026년 11월 26일(목) 19:00\nB 회의 장소 : 클럽 라클라스 연회장(104동)\nm A 명단 : 입주자대표회의(5명 참석)\n* 참석자 : 센터장 최수형, 관리팀장 변성원, 시설실장 SAA 커뮤니티팀장 이용성 * 참관인 2명",
+     "topics": [
+      "community",
+      "rules"
+     ],
+     "votes": "부결"
+    },
+    {
+     "head": "제1호의 안 |장기수선충당금 사용계획서 의결 건",
+     "text": "제1호의 안 |장기수선충당금 사용계획서 의결 건",
+     "topics": [
+      "ltr"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제2호의 안 |기계설비 성능점검 용역업체 선정 건.",
+     "text": "제2호의 안 |기계설비 성능점검 용역업체 선정 건.",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제3호의 안 |커뮤니티 공기청정기 유지보수 계약 건.",
+     "text": "제3호의 안 |커뮤니티 공기청정기 유지보수 계약 건.",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제4호의 OF |정후문 앞 도로 점용허가 기간 연장 신청 건.",
+     "text": "제4호의 OF |정후문 앞 도로 점용허가 기간 연장 신청 건.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제5호의 안 |골든라운지(경로당) 2027년도 사업계획서 의결 건.",
+     "text": "제5호의 안 |골든라운지(경로당) 2027년도 사업계획서 의결 건.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제6호의 안 |2027년 최저임금 인상에 따른 경비, 미화용역업체 변경계약 의결 건.",
+     "text": "제6호의 안 |2027년 최저임금 인상에 따른 경비, 미화용역업체 변경계약 의결 건.",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제7호의 안 |2027년 사업계획서 및 예산안 의결 건.",
+     "text": "제7호의 안 |2027년 사업계획서 및 예산안 의결 건.\na 라클라스 다이닝라운지 위탁운 약 중도 해지 합의 및 후속 운영업체 선정 입찰\nAgee) oF 라클라스. tol sat | 위탁운영 계약 중도 해지 합의 및 후속 운영업체 선정 입찰| ,",
+     "topics": [
+      "finance"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제9호의 안 |커뮤니티 연말 행사 논의 건.",
+     "text": "제9호의 안 |커뮤니티 연말 행사 논의 건.",
+     "topics": [
+      "community",
+      "event"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제10호의 Of |5년차 공용부분 하자 보수 관련 협의(7차) 건.",
+     "text": "제10호의 Of |5년차 공용부분 하자 보수 관련 협의(7차) 건.",
+     "topics": [
+      "defect"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제11호의 Ot |관리주체 제안 안건 의결 건 ||",
+     "text": "제11호의 Ot |관리주체 제안 안건 의결 건 ||",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "| 11상활지원센터 시설 자재 구입 등 주인 건",
+     "text": "| 11상활지원센터 시설 자재 구입 등 주인 건\n| 2.주차카메라 대금 지급계정 변경의 건.",
+     "topics": [
+      "parking"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제12호의 ot |입주민 제안 안건 의결 건. | |",
+     "text": "제12호의 ot |입주민 제안 안건 의결 건. | |\n| 21아파트 단지 내 미니체육시설 설치 요청의 건. ||\noh / 의결사항 및 표결내용\nO 장기수선충당금 사용 긴급 공사 실시 주인 및 장기수선충당\n금 사용계획서 승인 여부\n찬성 : 찬성 4명\n반대 : 반대 1명\n제1호 장기수선충당금 1. 입주민 RAS 등록 0<구매 및 프로그램 설치\n의안 사용계획서 의결 건 | 가 - 구매내용 : 방재실 내 입주민 따카드 등록용 『<의 구매 후\n등록 프로그램을 재 AAS 승인하고\n장기수선충당금의 긴급, 소액 ABS 의결.\n- 구매일자 : 2026년 12월 중\n- 업 체 명 : 빼카드 SSS pc 구매 - SRY AACIEYWS)\nSEQ 프로그램 설치 - 에이치티액세스(주)\n제3기 18차 11월 정기 입주자대표회의록.“6 2\n- 구매금액(/41포함) : Pc 구매 - 1,488,540원\n프로그램 설치 - 11.650,000원\n합계 - 3,138,540원\n> 『<구매가는 인터넷 구매로 최근 가격변화가 심한 이유로\n가격 변동이 있을 수 있음\n2. 고층부 급탕펌프 및 밸브 보수대금 지급\n- 공사내용 : 단지 내 각 동 고증부(21층 이상) 급탕(온수)\n펌프 수리 및 밸브 교체공사를 추인하고\n보수대금의 지급에 장기수선중당금의 긴급, 소액\nNSS 의결.\n- 공사일자 : 2026년 11월 20일\n- 업 체 명 : 윌로펌프[급탕펌프 제조 및 45업체]\n- 공사금액(/^1포함) : 3,234,0008\n3. UPSHH 교체의 건\n- 교체내용 : 방재실 내 UPS 냉각팬 468의 교체작업을\n승인하고 장기수선충당금의 긴급, 소액 ASS\n의결.\n- 업 체 명 : 고구려전력(주)\n- DASH VATER) : 374,000원\n0 기계설비 성능점검용역 실시 및 용역업체 선정 승인 여부\n찬성 : 찬성 4명\n반대 : 반대 1명",
+     "topics": [
+      "community",
+      "operator"
+     ],
+     "votes": "찬성 : 찬성 4명"
+    },
+    {
+     "head": "제5호 골든라운지(경로당) 찬성 : 참석자 5명 전원 찬성",
+     "text": "제5호 골든라운지(경로당) 찬성 : 참석자 5명 전원 찬성\n의안 2027년도 사업계획서 | 가 | 반대 :\na= 의결 건. - 골든라운지(경로당)의 2027년도 사업비 지원신청서 및 사업계\nSAS 원안대로 의결하고, 2027년 사업비 지원금은 2026년\n대비 1200,000원 증액한 6000,000원으로 의결함.\nO 2027년 최저임금 인상으로 인한 경비, 미화 용역 변경계약을\n승인키로 함\n찬성 : 참석자 5명 전원 찬성\n반대 :\n1. 경비용역\n가. 업 체 명 : (주)에스텍시스템\n나. 용역비 조정금액 : 45.132,000원/월(/&1 별도)\n2027년 최저임금 ch 적용기간 : 20271 ie 다비 : 4.5% 인상]\n제6호 | 인상에 따른 경비 | 기 | oy 계약내용 : aah 동일\n의안 미화용역업체 ESS\n변경계약 의결 건. 2. 청소용역\n가. 업 체 명 : 태영건물종합관리(주)\n나. 용역비 조정금액 : 64,541,000원/월(/^1 별도)\n[현행 대비 : 3.9% 인상]\n다. 적용기간 : 2027.1.1 ~ 6.14.\n라. 계약내용 : 현행과 동일\n3. 계정과목 : 경비비, 정소비\nOC) 2027년 사업계획서 및 예산안 승인은 가결하며, ch 생활지\n원센터 직원 2027년 급여 인상은 관리주체 제안 중 2안(4%인상)\n으로 결정하고, 급여 인상분을 반영한 2027년 최종 예산서를",
+     "topics": [
+      "operator",
+      "finance"
+     ],
+     "votes": "찬성 : 참석자 5명 전원 찬성"
+    },
+    {
+     "head": "제7호 | 2027년 사업계획서 가 12월 대표회의에서 서명받도록 의결함.",
+     "text": "제7호 | 2027년 사업계획서 가 12월 대표회의에서 서명받도록 의결함.\n의안 및 예산안 의결 건. 찬성 : 참석자 5명 전원 찬성\n반대 :\n- 차후 시설 하자관련하여 매뉴얼을 확립하자는 의견이 있음\n- 인력관리 관련하여 조절이 필요하다는 의견이 있음\n제3기 18차 11월 정기 YEAHH HSS hwo 4\nO 라클라스 다이닝라운지 위탁운영사인 파티센타와의 계약\n중도 해지 승인에 따라 후속 운영업체의 선정과 입찰을 추진하\n기로 의결하고 적격심사위원 선정 Hors 의결함.\n찬성 : 참석자 5명 전원 찬성\n반대 :\n- 후속 운영업체의 AHS 전자입찰을 통해 선정키로 하고 입\n찰공고하되 입찰건이 유찰될 경우, 빠른 진행을 위해 의결 없\n이 재공고를 하기로 의결 함.\n1. 입찰내용\n가. 입찰명 : 다이닝서비스 위탁운영 업체 선정\n나. Yao] SH: 제한경쟁입찰, 적격심사제,\n전자입찰(“\\.0260.0010)\n다. 계약기간 : 개장일로부터 2년간\n라. 식당 운영조건\n1) 운영방식 : 직접 조리 방식\n(사업제안서 내용을 기준으로 낙찰자와 협의 후 결정)\n라클라스 2) 식대 : 9,900원, 의무식 월 1식.\n다이닝라운지 3) 정산방법 및 식대 지급 : 식당의 매출 전액을 세대\n제8호 | 위탁운영 계약 중도 가 관리비로 부과하며, 운영업체에게 익월 10일 지급\n의안 해지 합의 및 후속 마. 운영시간(상호 협의 후 추가 및 조정 가능)\n운영업체 선정 입찰 1) 중식 : 11 ~ 14시, 석식 : 17 ~ 20시\n추진 의결 건. 2) 매주 월요일 휴무(화~일까지 영업)\n3) 휴일 및 공휴일 식당운영 별도 협의\n4) 운영시간은 상황에 따라 협의 조정\n바. 운영 인력 : SAMA 자율\nAt. 「음식물 배상책임보험, 영업책임배상보험, 화재보험」은\n운영업체에서 부담\n아. 부담 주체\n1) 주방설비 용품, 기",
+     "topics": [
+      "community",
+      "dining",
+      "operator",
+      "finance",
+      "defect",
+      "safety",
+      "event"
+     ],
+     "votes": "찬성 : 참석자 5명 전원 찬성"
+    },
+    {
+     "head": "제10호 ee at wal 하자 가 | ㅁ 5변 차 하자 Bele] 건은 차기 회의에 현대건설 측 하자 담",
+     "text": "제10호 ee at wal 하자 가 | ㅁ 5변 차 하자 Bele] 건은 차기 회의에 현대건설 측 하자 담\n의안 | ST EE BEN 당자를 참여시켜 구체적으로 논의하기로 함\nㅁ 생활지원센터 시설자재 구입 추인 여부\n찬성 : 참석자 5명 전원 찬성\n생활지원센터 시설 반대 :\n1 |자재 구입 등 추인 | 가 | 1. 구매업체 : 우리종합유통(주)(최저가 견적업체)\n건 2. 구매내용 : 전기정 외 자재 6종\n3. 구매대금 : 1.301,850원(/&1포함)\n4. 계정과목 : 관리용품 구입비\nO 주차카메라 대금 지급계정 변경 승인 여부\n찬성 : 참석자 5명 전원 찬성\n주차카메라 대금 받대는 00000 -…ㅡ0\n2 |지급계정 변경의 건 ㅣ가 - 2026년 7월 30일 시행된 제3기 12차 정기입주자대표회의 제\n3호 안 의결에서 SASHAS 101통합시스템과 주차유도 및\n원패스 시스템 유지관리용역 계약 및 주차유도 전방위카메라\n교체 계약을 의결하며 지출 ABS 시설유지비로 의결한 부분\n을 장기수선충당금 긴급, 소액 사용으로 변경 의결 함.\nㅁ 전국적인 소나무 재선중병의 확산으로 MAS 방지제를 구\n3 소나무 재선충 방지약 가 DH, 단지 내 소나무의 재선중 예방조치의 시행을 추인키로 함.\n품 구매 추인 건. 찬성 : 참석자 5명 전원 찬성\n반대 :\n제3기 18차 11월 정기 입주자대표회의록.1\\0ㅁ 6\n1. 작업개요 : 재선충 예방제(젠토킬) 300개를 구매하여 수간주\n사방식으로 단지 내 소나무에 조치.\n2. 작 업 일 : 2026년 11월 9일\n3. 구매업체 : 한농농약종묘사\n4. 공사금액 : 117782,000원(/4&1포함)\n5. 계정과목 : 수선유지비\n0 커뮤니티센타 주민 공동시설적립금 사용을 승인 함.\n찬성 : 참석자 5명 전원 찬성\n반대 :\n1. 커뮤니티 골프장 빔 프로젝트 교체 추",
+     "topics": [
+      "defect"
+     ],
+     "votes": "찬성 : 참석자 5명 전원 찬성"
+    }
+   ],
+   "topics": [
+    "community",
+    "defect",
+    "dining",
+    "event",
+    "finance",
+    "ltr",
+    "operator",
+    "parking",
+    "rules",
+    "safety"
    ]
   },
   {
@@ -2232,6 +2552,290 @@
    ]
   },
   {
+   "nttId": "3093501",
+   "category": "회의결과",
+   "title": "제3기 제32차 2026년 11월 정기 입주자대표회의 결과 공고",
+   "date": "2026-11-27",
+   "first_file": [],
+   "code": "A10024615",
+   "complex": "힐스테이트클래시안아파트",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261127&physical=836605651B434B28B4507C9D7AC96E56.jpg&contentType=image/jpeg",
+     "name": "본문이미지1.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    },
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261127&physical=65241FA6BA7A49B69EA9E6FF5D13A2B0.jpg&contentType=image/jpeg",
+     "name": "본문이미지2.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 2164,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3093464",
+   "category": "",
+   "title": "2026년 3분기 세입세출 결산보고",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001989102",
+     "0"
+    ]
+   ],
+   "code": "A10024240",
+   "complex": "서초그랑자이",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001989102",
+     "fileSn": "0",
+     "name": "2026 3분기 세입세출.hwpx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989102&fileSn=0",
+     "method": "hwpx"
+    }
+   ],
+   "methods": [
+    "hwpx"
+   ],
+   "chars": 426,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "2026. 11. 27.\n[26년 3분기] 세입세출 결산보고\n사각형입니다.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance"
+   ]
+  },
+  {
+   "nttId": "3093452",
+   "category": "",
+   "title": "2026년 2분기 세입세출 결산보고",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001989090",
+     "0"
+    ]
+   ],
+   "code": "A10024240",
+   "complex": "서초그랑자이",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001989090",
+     "fileSn": "0",
+     "name": "2026 2분기 세입세출.hwpx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989090&fileSn=0",
+     "method": "hwpx"
+    }
+   ],
+   "methods": [
+    "hwpx"
+   ],
+   "chars": 426,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "2026. 11. 27.\n[26년 2분기] 세입세출 결산보고\n사각형입니다.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance"
+   ]
+  },
+  {
+   "nttId": "3093450",
+   "category": "",
+   "title": "2026년 1분기 세입세출 결산보고",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001989087",
+     "0"
+    ]
+   ],
+   "code": "A10024240",
+   "complex": "서초그랑자이",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001989087",
+     "fileSn": "0",
+     "name": "2026 1분기 세입세출.hwpx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001989087&fileSn=0",
+     "method": "hwpx"
+    }
+   ],
+   "methods": [
+    "hwpx"
+   ],
+   "chars": 426,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "2026. 11. 27.\n[26년 1분기] 세입세출 결산보고\n사각형입니다.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance"
+   ]
+  },
+  {
+   "nttId": "3093201",
+   "category": "",
+   "title": "2026년 09월 관리비등 운영정보 공개안내",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001988759",
+     "0"
+    ]
+   ],
+   "code": "A10024240",
+   "complex": "서초그랑자이",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001988759",
+     "fileSn": "0",
+     "name": "26-373호 관리비등 운영정보공개.hwpx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001988759&fileSn=0",
+     "method": "hwpx"
+    }
+   ],
+   "methods": [
+    "hwpx"
+   ],
+   "chars": 420,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "게시기간: 2026.11.27 ~ 2026.12.03\n사각형입니다. [26년09월] 관리비등 운영정보 공개안내\n공동주택관리 관계 법령 및 우리 아파트 관리규약에 의거하여 아래와 같이 2026년 09월 관리비 등에 대한 운영정보를 공개합니다.",
+     "topics": [
+      "rules",
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "2609\n===== 26-373호 관리비등 운영정보공개.hwpx =====\n그림입니다.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "rules"
+   ]
+  },
+  {
+   "nttId": "3093197",
+   "category": "",
+   "title": "2026년 08월 관리비등 운영정보 공개안내",
+   "date": "2026-11-27",
+   "first_file": [
+    [
+     "FILE_000000001988755",
+     "0"
+    ]
+   ],
+   "code": "A10024240",
+   "complex": "서초그랑자이",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001988755",
+     "fileSn": "0",
+     "name": "26-372호 관리비등 운영정보공개.hwpx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001988755&fileSn=0",
+     "method": "hwpx"
+    }
+   ],
+   "methods": [
+    "hwpx"
+   ],
+   "chars": 420,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "게시기간: 2026.11.27 ~ 2026.12.03\n사각형입니다. [26년08월] 관리비등 운영정보 공개안내\n공동주택관리 관계 법령 및 우리 아파트 관리규약에 의거하여 아래와 같이 2026년 08월 관리비 등에 대한 운영정보를 공개합니다.",
+     "topics": [
+      "rules",
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "2608\n===== 26-372호 관리비등 운영정보공개.hwpx =====\n그림입니다.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "rules"
+   ]
+  },
+  {
    "nttId": "3093127",
    "category": "회의결과",
    "title": "[분양-제3기25차] 입주자대표 11월 정기회의 결과 공고",
@@ -2343,6 +2947,35 @@
     "image-ocr"
    ],
    "chars": 2396,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3092952",
+   "category": "회의결과",
+   "title": "제8기 입주자대표회의 제19차 (11월) 정기회의 회의록 및 회의 결과",
+   "date": "2026-11-27",
+   "first_file": [],
+   "code": "A13776301",
+   "complex": "반포리체",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261127&physical=957EE4D4D2D64BE0BF85376957C9B3D3.jpg&contentType=image/jpeg",
+     "name": "본문이미지1.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr"
+   ],
+   "chars": 2200,
    "parser": 2,
    "agenda": [],
    "topics": []
@@ -2505,6 +3138,41 @@
     "pdf-text"
    ],
    "chars": 1567,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3092455",
+   "category": "회의결과",
+   "title": "제4기 선거관리위원회 제17차 회의록",
+   "date": "2026-11-26",
+   "first_file": [
+    [
+     "FILE_000000001987803",
+     "0"
+    ]
+   ],
+   "code": "A10024719",
+   "complex": "힐스테이트신촌",
+   "bbs": "03",
+   "board": "선거관리위원회",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001987803",
+     "fileSn": "0",
+     "name": "2026.11.25 제4-17차 선거관리위원회의 회의록(게시).pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001987803&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 1509,
    "parser": 2,
    "agenda": [],
    "topics": []
@@ -3155,6 +3823,260 @@
    ]
   },
   {
+   "nttId": "3092115",
+   "category": "계획서",
+   "title": "반포래미안트리니원 안전관리계획서 현황",
+   "date": "2026-11-26",
+   "first_file": [
+    [
+     "FILE_000000001987416",
+     "0"
+    ]
+   ],
+   "code": "A10019966",
+   "complex": "반포래미안트리니원",
+   "bbs": "04",
+   "board": "장기수선 및 안전관리",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001987416",
+     "fileSn": "0",
+     "name": "반포래미안트리니원 안전관리계획서 현황.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001987416&fileSn=0",
+     "method": "pdf-ocr(11쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(11쪽)"
+   ],
+   "chars": 6149,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "안전관리책임자| |안전관리책임자| |안전관리책임자| | 안전관리책임자| | 안전관리책임자\n건축ㆍ토목 전기 기계설비 조경ㆍ방범ㆍ환경 주차장\n000 000 000 000 000",
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "000 000 000 000 000\n건축ㆍ토목 전기 기계설비 조경ㆍ방범ㆍ환경 주차장\n000 000 000 000 000",
+     "topics": [
+      "parking",
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "우물 및 비상저수시설 (24 또는 3월)\n우기진단 |AS, 옹벽, 법면, 담장, 하수도 및 주차장 a 1회(6원)\n월동기진다 |전본가스배출기, 중앙집중식 난방시설, 노출배관의 동파방지 및 a 1회",
+     "topics": [
+      "parking",
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "마) 소방안전관리자 교육\n바) 화재보험가입\n5) 승강기 및 인양기 seseseneeeesenenenesenenersnessesesecssseseusesenenssneneasoressneststsentensnenesenesnsnsnsnsesssessstessscsees (JD ].",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "10) 홈네트워크 설비 이시아아아55시사099104909990034096이991910914910099아아사다이사가가가아사서어 0 코드\n6. 지하주차장의 침수예방 및 대응조치ㆍ%아어아에아아아아사아애이어아사아어서자자사서사사사사사사아아사이 035\n가) 침수예방 조치",
+     "topics": [
+      "parking"
+     ],
+     "key": false
+    },
+    {
+     "text": "8) 어린이놀이터 안전관리\n9) 주차장 안전관리\n10) 기타 부대시설 안전관리",
+     "topics": [
+      "parking"
+     ],
+     "key": false
+    },
+    {
+     "text": "*지능형 홈네트워크 설비 안전점검표\n*승강기 자체점검(월점검)-승강기유지 관리업체\n4) 안전점검 결과 조치",
+     "topics": [
+      "operator"
+     ],
+     "key": false
+    },
+    {
+     "text": "7) 보수 업무 책임한계\n8) 예산확보 계획\n- 5 -",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "이 안전관리계획은 단지 내의 공동주택관리법 시행령 제33조제1항 및 동법 시행규칙 제11조\n제1항에서 규정하고 있는 공동주택의 부대시설 및 복리시설, 대지, 부속물의 안전관리에 대해 적\n용한다.",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "2 지설종류 [단위 내용 시설종류 A) 내용\n주차장 출입구 | 개소 2 개소 이 | ae | sus a :\n히 지",
+     "topics": [
+      "parking"
+     ],
+     "key": false
+    },
+    {
+     "text": "시 |서설 수전 '\n설 변압기 용량 12000KW 보안 개소 2 개소\n[wal 시설",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "3 면적 ㅣ 2199.99 m | 시설 | 옥내 | 면적 ㅣ 1,370.14 mo\n시 경로당 개소 1 개소 주민공동시설 | Aa) 24,380.14 mt\n유치원 면적 | 1,443.86 m 보육시설 면적 | 1,187.86 ㅠ",
+     "topics": [
+      "community"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "community",
+    "dining",
+    "finance",
+    "operator",
+    "parking",
+    "rules",
+    "safety"
+   ]
+  },
+  {
+   "nttId": "3091967",
+   "category": "계획서",
+   "title": "반포래미안트리니원 장기수선계획서",
+   "date": "2026-11-26",
+   "first_file": [
+    [
+     "FILE_000000001987349",
+     "0"
+    ]
+   ],
+   "code": "A10019966",
+   "complex": "반포래미안트리니원",
+   "bbs": "04",
+   "board": "장기수선 및 안전관리",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001987349",
+     "fileSn": "0",
+     "name": "반포래미안트리니원 장기수선계획서.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001987349&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 34237,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "(4) 장기수선충당금 소액지출 사용금액 결산\nㄱ. 장기수선충당금 소액지출 이후 보수이력과 사용금액을 결산 시 보고하며, 차후 검토에 반영하여야 한다.\n2-3 공동주택관리법 시행규칙 별표 1에 의거 부분수선에 해당하지 않는 항목 중 단순 소모성부품 등의 경우에는 장기수선계획에 반영치 않고",
+     "topics": [
+      "ltr",
+      "finance"
+     ],
+     "key": true
+    },
+    {
+     "text": "ㄷ. 변전설비의 고장으로 수전할 수 없거나 전원공급이 어려운 경우\nㄹ. 소방설비 점검으로 지적사항 발생 시 보수가 긴급한 경우\nㅁ. 소방설비 고장으로 화재진압이나 경보가 이루어지지 않아 긴급히 보수해야 하는 경우",
+     "topics": [
+      "safety"
+     ],
+     "key": true
+    },
+    {
+     "text": "ㅁ. 소방설비 고장으로 화재진압이나 경보가 이루어지지 않아 긴급히 보수해야 하는 경우\nㅂ. 승강기 정기점검으로 지적사항 발생 시 보수가 긴급한 경우\nㅅ. 승강기 고장으로 안전에 위험이 있거나 사용이 불가능하여 긴급히 보수하여야 하는 경우",
+     "topics": [
+      "safety"
+     ],
+     "key": true
+    },
+    {
+     "text": "1-2 시설물의 노후도 및 아파트 수선 이력 등을 감안하여, 매 3년마다 검토, 입주자대표회의 의결로 조정한다.\n1-3 수선주기와 수선율은 원칙적으로 공동주택관리법 시행규칙 별표1에 준용하되 수선대상 항목의 현재 상태를 객관적이고 정확하게 판단하여\n장래에 수선 또는 교체시기를 결정하는 것이므로 계획대상 시설물의 수선주기나 수선율은 아파트 사정에 따라 변동될 수 있다.",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "수선주 수선율 공 사 금 액\n구 분 공사종별 수선방법 연간추정 필요적립액\n기(년) (%) 단위 수 량 수선량 단가 (원) 금액 (원)",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "2-2 공동주택관리법 시행령 제 31조 제 4항인“법 제30조제4항에 따라 장기수선충당금은 관리주체가 장기수선충당금 사용계획서를 장기수선계획에\n따라 작성하고 입주자대표회의의 의결을 거쳐 사용” 규정에도 불구하고, 예기치 못한 수선필요 발생 시 입주자대표회의의 의결을 거쳐 소액의\n범위 내 에서 장기수선계획서 상에 대상범위와 사용요건, 사용금액 범위를 정하여 사용이 가능하도록 한다.",
+     "topics": [
+      "rules",
+      "ltr"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "ltr",
+    "rules",
+    "safety"
+   ]
+  },
+  {
    "nttId": "3091957",
    "category": "회의결과",
    "title": "제3-4차 2026.11월 입주자대표회의 결과공고",
@@ -3529,6 +4451,89 @@
    ],
    "topics": [
     "community"
+   ]
+  },
+  {
+   "nttId": "3091803",
+   "category": "회의결과 (회의록)",
+   "title": "제10-8차 11월 정기 입주자대표회의 회의록(결과)",
+   "date": "2026-11-26",
+   "first_file": [
+    [
+     "FILE_000000001987010",
+     "0"
+    ]
+   ],
+   "code": "A13822002",
+   "complex": "잠실동트리지움",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001987010",
+     "fileSn": "0",
+     "name": "10-8회의록(결과).pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001987010&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 5343,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "3. 상정 안건 심의 결과",
+     "text": "3. 상정 안건 심의 결과\n안 건 및 심 의 내 용 가/부 의 결 사 항\n장기수선충당예치금 만기해지 재예치의 건 가결 원안대로 가결됨\n찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n1 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동,\n340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n장기수선충당금 긴급 및 소액공사 집행 건 가결 원안대로 가결됨\n찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n2 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동,\n340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n소액 지출 추인 및 의결 건 가결 원안대로 가결됨\n찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n3 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동,\n340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n커뮤니티 시설의 에너지 사용료에 대한\n가결 원안대로 가결됨",
+     "topics": [
+      "community"
+     ],
+     "votes": "찬성 19명 : 301/302동, 303/308동, 304/305동, 306"
+    },
+    {
+     "head": "회계 귀속범위 확정의 건",
+     "text": "회계 귀속범위 확정의 건\n찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n4 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동,\n340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n커뮤니티 증축 관련 장기수선계획\n가결 원안대로 가결됨",
+     "topics": [
+      "community",
+      "ltr"
+     ],
+     "votes": "찬성 19명 : 301/302동, 303/308동, 304/305동, 306"
+    },
+    {
+     "head": "수시조정 및 행위허가 주민 동의 건",
+     "text": "수시조정 및 행위허가 주민 동의 건\n찬성 18명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 321/322동,\n5 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동, 340/341동,\n343/344동, 345/346동\n반대 1명 : 316/317동\n기권 0명 :\n2027년도 공동체활성화단체(경로당) 사업비\n부결\n지원 건\n찬성 1명 : 316/317동\n6 반대 17명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 321/322동,\n325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 340/341동, 343/344동,\n345/346동\n기권 1명 : 338/339동\n2027년도 사업계획 및 예산 편성의 건 가결 원안대로 가결됨\n7 찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동,\n340/341동, 343/344동, 345/346동\n- 1 -\n반대 0명 :\n기권 0명 :\n승강기 종합유지관리 용역업체 재계약 건 가결 원안대로 가결됨\n찬성 19명 : 찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동,\n8 316/317동, 321/322동, 325/326동, 327/330",
+     "topics": [
+      "space"
+     ],
+     "votes": "찬성 18명 : 301/302동, 303/308동, 304/305동, 306"
+    },
+    {
+     "head": "시스템(SCADA) 교체공사 업체선정 입찰 건",
+     "text": "시스템(SCADA) 교체공사 업체선정 입찰 건\n찬성 19명 : 찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동,\n9 316/317동, 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동,\n338/339동, 340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n크리스마스 축제 행사업체 선정의 건 가결 원안대로 가결됨(행사업체 : 보리마루 선정)\n찬성 19명 : 찬성 19명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동,\n10 316/317동, 321/322동, 325/326동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동,\n338/339동, 340/341동, 343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n커뮤니티시설 관련 공청회 개최 건 각하\n11 찬성 0명 :\n반대 0명 :\n기권 0명 :\n연말 불우이웃돕기 성금 기탁의 건 부결\n찬성 1명 : 316/317동\n12 반대 17명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 321/322동,\n327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동, 340/341동, 343/344동,\n345/346동\n기권 0명 :\n수정내용 : 모범부서 포상은 관리/경리과, 전\n수정 기과, 설비과, 시설/조경과 등 4개 부서로",
+     "topics": [
+      "operator"
+     ],
+     "votes": "찬성 19명 : 찬성 19명 : 301/302동, 303/308동, 304/"
+    },
+    {
+     "head": "2026년 모범 부서 및 직원에 대한 포상 건",
+     "text": "2026년 모범 부서 및 직원에 대한 포상 건\n가결 하고, 보안경비와 미화는 모범 직원에 대한\n포상만 시행하기로 함\n13 찬성 18명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n321/322동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동, 340/341동,\n343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n2026년 종무식 및 2027년 시무식 건 가결 원안대로 가결됨\n찬성 18명 : 301/302동, 303/308동, 304/305동, 306/307동, 309/310동, 311/318동, 312/315동, 316/317동,\n14 321/322동, 327/330동, 328/329동, 331/332동, 334/335동, 337/342동, 338/339동, 340/341동,\n343/344동, 345/346동\n반대 0명 :\n기권 0명 :\n2026. 11. 26.\n트리지움 입주자대표회의 회 장",
+     "topics": [
+      "safety"
+     ],
+     "votes": "찬성 18명 : 301/302동, 303/308동, 304/305동, 306"
+    }
+   ],
+   "topics": [
+    "community",
+    "ltr",
+    "operator",
+    "safety",
+    "space"
    ]
   },
   {
@@ -4405,6 +5410,48 @@
    ]
   },
   {
+   "nttId": "3091181",
+   "category": "회의결과",
+   "title": "선거관리위원회 회의(2026. 11. 25.) 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001986257",
+     "0"
+    ]
+   ],
+   "code": "A10024741",
+   "complex": "사가정 센트럴 아이파크 아파트",
+   "bbs": "03",
+   "board": "선거관리위원회",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001986257",
+     "fileSn": "0",
+     "name": "선거관리위원회 회의(2026. 11. 25.) 결과 공고.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001986257&fileSn=0",
+     "method": "pdf-text"
+    },
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261125&physical=C07220036EE843FA92500A2CAB7987AA.png&contentType=image/png",
+     "name": "본문이미지1.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "pdf-text",
+    "image-ocr"
+   ],
+   "chars": 2905,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
+  },
+  {
    "nttId": "3091171",
    "category": "회의결과",
    "title": "제9기 입주자대표회의 제21차 11월 정기회의 결과 공고",
@@ -4448,6 +5495,274 @@
    ],
    "topics": [
     "defect"
+   ]
+  },
+  {
+   "nttId": "3091061",
+   "category": "회의결과",
+   "title": "제1기 16차 입주자대표회의 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001986098",
+     "0"
+    ]
+   ],
+   "code": "A10020363",
+   "complex": "청담르엘",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001986098",
+     "fileSn": "0",
+     "name": "16차 회의록.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001986098&fileSn=0",
+     "method": "pdf-ocr(3쪽)"
+    },
+    {
+     "atchFileId": "FILE_000000001986098",
+     "fileSn": "1",
+     "name": "슬라이드1.JPG",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001986098&fileSn=1",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(3쪽)",
+    "image-ocr"
+   ],
+   "chars": 5689,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "제3호 중계기(통신사 3사) 반대 : eo",
+     "text": "제3호 중계기(통신사 3사) 반대 : eo\n의안 설치 관련 계약 협의 ㅣ가 ㅣ 가. 계약 조건(통신사 3사 SAA)\n건. 1) 계약 기간 : 2026.11.1.~2029.10.31.(3년)\n2) 설치 위치 : 종 4개동 (101동, 106동, 108동,\n109동(2026년 11월 개통))\n3) 계약 금액(임대료):\n© RAH ES] oS hwo 2\n각 통신사별 연8000,000원(/^1별도)\n4) 소급 임대료 : 4 SAAS 667772,600원(/^1별도)\n5) 계정과목 : 입주자기여수익(중계기임대수입)\n나. 전기료(통신사 3사 SLAY)\n1) 전기료 Kw 단가 200원 적용\n2) 공동전기료 부과시 차감하기로 함.\n(3개월 분기별 분할 차감)\n3)통신사 3사 모자분리하기로 함.\n음식물쓰레기 자동이송설비 유지관리 재계약 승인\n찬성 :\n음식물쓰레기 반대 : 참석자 전원\n제4호 자동이송설비 업체에 유지관리운영비 동결제안하고, 계약서 작성시\n의안 유지관리 계약 부 ｜법정소송문제 등에 관련하여 문제가 발생할 경우 법적\n커드 | 만료에 따른 계약 책임을 지는 부분을 기입하기로 함. 단, 운영비 동결에\n논의 건. 합의하지 않을 경우 재계약 여부 재 검토, 독점계약에\n따른 소비자 관련 기관에 고발 등 대응 방안을\n논의하기로 의결함.",
+     "topics": [
+      "operator"
+     ],
+     "votes": "찬성 :"
+    },
+    {
+     "head": "1. 2027년 최저임금 인상으로 인한 직원급여 인상 승인",
+     "text": "1. 2027년 최저임금 인상으로 인한 직원급여 인상 승인\n찬성 : 참석자 전원\n반대 :\n급여인상에 대해 2%에 해당하는 BAS 산정하여\n차기회의 시 논의 하기로 함.\n2. 2027년 최저임금 인상으로 인한 보안용역 변경계약\n승인\n찬성 : 참석자 전원\n반대 :\n2QyH) 조정금앰 ㆍ 원 /월\n2027년 예산안 및 seul Been : Teelehal 3 p2560144]\n제5호 | 최저임금 인상에 가 ㅣ 적용기간 : 2027.1.1.~2027.12.31.\n의안 | 따른 경비, 미화 계약내용 : 현행과 동일\n용역비 조정 협의 건. 3. 2027년 최저임금 인상으로 인항 미화용역 변경계약\n찬성 : 참석자 전원\n반대 :\n용역비 조정금액 : 55,954,450원/월\n[현행대비 : 3.58%인상]\n적용기간 : 2027.1.1.~2027.12.31.\n계약내용 : 현행과 동일",
+     "topics": [
+      "operator",
+      "finance",
+      "safety"
+     ],
+     "votes": "찬성 : 참석자 전원"
+    },
+    {
+     "head": "4. 2027년 사업계획서 및 예산안 승인",
+     "text": "4. 2027년 사업계획서 및 예산안 승인\n예산안에 대해 좀더 면밀히 검토하여 차기회의 시 논의\n하기로 함.\n워시바 코인 세탁실 및 북카페 결재 시스템 구축 비용\n추인 승인\n워시바 코인세탁실 찬성 : 참석자 전원\n및 북카페 결제 가 반대 :\n시스템 구축 비용 1. 워시바 코인 세탁실 결재 시스템 구축\n추인의 건. 업체명 : BSAA\n금 OY : 4.876,300원(/^7포함)\n설치일 : 2026.6.15\n입주자대표회의록.1\\2 3\n2. 북카페 결재 시스템 구축 ㆍ\n업체명 : 준트러스테이\na OW: 1,496,000원(/4^7포함)\n설치일 : 2026.11.13.\n커뮤니티센터 크리스마스 트리 구매 승인\n찬성 : 참석자 전원\n반대 :\n커뮤니티센터 -업체명 : 트마(온라인구매)4개 업체 견적비교)\n2 크리스마스 트리 가ㅣ -품 목 크리스마스 트리 21007 등\n구매의 건. -금 액 : 493,800원(/&1포함)\n-온라인 구매 특성상 제품 품절 및 판매가격 변동이 발\n생할 수 있으므로, 최종 구매는 의결된 금액 범위 내에\n서 진행하기로 함\n수영장 남녀샤워실 공용락카 대체 보관대 설치 승인\n찬성 : 참석자 전원\n반대 :\n1. 보관 바구니\n업체명 : 와이제이바스켓(온라인구매)(3개 업체 견적비교)\n= 목:플라스틱 8 L| 407\n3 공용락카 대체 보관대 | 가 | >\" 니관대 선반\nㅅ 이 7. ㆍ = cue\n설치의 건. 업체명 : 00ㅁ5(온라인구매)(3개 업체 견적비교)\n품 목 : 알루미늄 4단 선반 3개\na 액 : 842,400원(/^7포함)\n3. 온라인 구매 특성상 제품 품절 및 판매가격 변동이 발\n생할 수 있으므로, 최종 구매는 의결된 금액 범위 내에\n서 진행하기로 함\n생활지원센터 시설 자재 구입 추인 Sel\n찬성 : 참석자 전원\n1 시설자재 구입 추인 가 반대 :\n건. 업체명 : 대일",
+     "topics": [
+      "finance"
+     ],
+     "votes": "찬성 : 참석자 전원"
+    },
+    {
+     "head": "1. CCTV 설치(롯데건설에서 설치 하기로 Bh",
+     "text": "1. CCTV 설치(롯데건설에서 설치 하기로 Bh\n： 그린테라스 오픈 2. 신발장설치 및 슬리퍼 비치 등\n요청 건. 3. OPENAIZ! 및 사용기준에 대하여 차기회의 시 논의 Sf\n기로 의결함.\n9) RAH S| |=, hwp 4\n===== 슬라이드1.JPG =====\n공고번호(입):제2026-117오\nAMAIIZE 2026.11.25.~2026 12.2 L E | E IL,\n제1기 164+ (202644 112)\n정기 입주자대표회의 결과를 아래와 같이 공고압니다.\n정원 7명 중 6명 참석 !시 | 2026년 11월 24일(화) 18:00 수 | 관리사무소",
+     "topics": [
+      "safety"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제1호 의안: 르엘 카페(식당) 운영 업체 선정 논의 건.",
+     "text": "제1호 의안: 르엘 카페(식당) 운영 업체 선정 논의 건.\n로 의결사항: 르엘카페(식당) 운영업체 선정(식단가제) 입찰이 2회 유찰됨에 따라, 향후 운영방식을 관리비제로\n변경알지 여부를 노크타운 입주민 SHS 동해 결정하기로 WBS.",
+     "topics": [
+      "dining"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제2호 의안 : 경비실 및 펜스 설치 행위허가 관련 입주민 동의 절차 논의 건.",
+     "text": "제2호 의안 : 경비실 및 펜스 설치 행위허가 관련 입주민 동의 절차 논의 건.\n류 의결사항: 아파트 단지 내 경비실 및 펜스 설치와 관련하여행위허가에 필요한 입주민 동의 BAS\n선거관리위원회에 요청하여 진행하기로 의결함. Ct 롯데건설로부터 정확한 설치 도면을 MSS\n후 입주민 동의 절차를 진행하기로 함.",
+     "topics": [
+      "space"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제3호 의안: 중계기(동신사 3사)설치 관련 계약 협의 건.",
+     "text": "제3호 의안: 중계기(동신사 3사)설치 관련 계약 협의 건.\n로 의결사항: 동신사 3사(5텔레콤, KT, Ｌㅇ유플러스) 중계기설치 공간 사용에 따른 임대료. 소급 임대료 및\n전기료 정산 조건을 포함하여 임대차 게약을 체결하기로 WAS, 단 전기료 소급분은 공동전기료\n부과 시 차감하기로 함.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제4호 의안: 음식물쓰레기 자동이송설비 유지관리 계약만료에 따른 계약 논의 건",
+     "text": "제4호 의안: 음식물쓰레기 자동이송설비 유지관리 계약만료에 따른 계약 논의 건\n류 의결사항: 유지관리 업체에 운영비 SAS 제안하고. 계약서 작성 시 법적 분쟁 등 문제 발생에 따른\"\n책임 소재와 법적 책임 APES 명확히 명시하기로 의결함. 단, 운영비 동결에 합의하지 않을 경우\n재계약 여부를 재검토하기로 하며, 독점계약에 따른 소비자 관련 기관 고발 등 대응 방안을 논의\n하기로 의결함.\nMISS 의안: 2027년 예산안 및 최저임금 인상에 따른 경비, 미화용역비 조정 협의 건.\n류 의결사항: 2027년 최저임금 인상에 따른 경비 ㆍ미화 인건비 인상분을 예산안에 반영하고, 이를 적용하여\n용역비를 조정하기로 함. 사업계획서 및 예산안은 면밀히 검토한 후 차기 회의에서 재논의하기로\n의결함",
+     "topics": [
+      "operator",
+      "finance"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제6호 의안 : 커뮤니티 운영 관련 안건",
+     "text": "제6호 의안 : 커뮤니티 운영 관련 안건",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "1. 워시바 코인세탁실 및 북카페 결재 시스템 구죽 비용 추인의 건",
+     "text": "1. 워시바 코인세탁실 및 북카페 결재 시스템 구죽 비용 추인의 건\n로 의결사항:시스템 관리업체인주트러스테이를 동해 워시바 코인 세탁실 및 북카페 결제 시스템을\nPAH 사항에 대하여 추인하기로 의결함.",
+     "topics": [
+      "dining"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "2. 커뮤니티센터 크리스마스 트리 구매의 건",
+     "text": "2. 커뮤니티센터 크리스마스 트리 구매의 건\n류 의결사항: 크리스마스 트리 비교견적 최저가 업체 트마(온라인)에서 구매하여 커뮤니티센터 내 설치하기로\n의결함.",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "3. 수영장 남녀샤워실 공용락카 대체 보관대 설치의 건.",
+     "text": "3. 수영장 남녀샤워실 공용락카 대체 보관대 설치의 건.\n로 의결사항:수영장 남녀 샤워실 공용 락카 대체용 보관 바구니 및 4단 선반을 비교견적 최저가 업체를\n동해 구매 -설치하기로 의결함.",
+     "topics": [
+      "community"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제7호 의안: 관리주체 제안 안건",
+     "text": "제7호 의안: 관리주체 제안 안건",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "1. 시설자재 구입 추인 건.",
+     "text": "1. 시설자재 구입 추인 건.\n로 의결사항: SSH 관리에 필요한 시설자재 구입 추인하기로 의결함.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제8호 의안: 입주자 제안 안건.",
+     "text": "제8호 의안: 입주자 제안 안건.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "1. 티 하우스 오픈 요청 건.",
+     "text": "1. 티 하우스 오픈 요청 건.\n류 의결사항: 롯데건설에서 안면인식기를 설치한 후 시설을 개방하기로 의결함.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "2. 세대 방문차량 무료주차시간 연장 요청 건",
+     "text": "2. 세대 방문차량 무료주차시간 연장 요청 건\n로 의결사항:연행 주차규정에 따라 6개월간 운영한 후 운영 결과를 바탕으로 재논의하기로 의결함.",
+     "topics": [
+      "parking"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "3. 그린테라스 오픈 요청 건.",
+     "text": "3. 그린테라스 오픈 요청 건.\n로 의결사항: 롯데건설에서 CCTV 설치하고 신발장 및 슬리퍼 등 소음방지시설을 마련하며, 운영시간 및\n사용기준은 차기 회의에서 논의하기로 의결함.\n2026. 11, 25. Peto\n청담르엘입주자대표회의 Oo",
+     "topics": [
+      "safety"
+     ],
+     "votes": ""
+    }
+   ],
+   "topics": [
+    "community",
+    "dining",
+    "finance",
+    "operator",
+    "parking",
+    "safety",
+    "space"
+   ]
+  },
+  {
+   "nttId": "3090984",
+   "category": "회의결과",
+   "title": "4기 제11차 11월 정기 입주자대표회의 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001986005",
+     "0"
+    ]
+   ],
+   "code": "A10025245",
+   "complex": "래미안퍼스트하이",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001986005",
+     "fileSn": "0",
+     "name": "4기 제11차 11월 정기 입주자대표회의 결과 공고.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001986005&fileSn=0",
+     "method": "pdf-ocr(4쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(4쪽)"
+   ],
+   "chars": 5056,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "4. 크리스마스 행사 실시 건 See eae 뭐 풍",
+     "text": "4. 크리스마스 행사 실시 건 See eae 뭐 풍\n* 행시비용 : 600~800만원 예상\n잔성( 7 )명, 반대( ㅇ )명, 기권( )명\n전기안전관리자 직무고시에 의한 전기설비 점검 APS 2개 업제\n비교 견적으로 Ser goss 선정함.\n+ 개약내용 : 년 ATTA 4회, 반기점검 2회, 년지점검 19)\n5. 전기설비 직무고시 점검 * 계약기관 : 2027.0101 ~ 2027.12.310년)\n업제 선정 권 * 계약금액 : 2000,000ㅇ원/년(부가세 별도)\n# 신업통상자원부 고시 제2023-82[전기안전관리자 직무고시]\n# 주택관리업자 및 시업자선정지짐 [별표21의 제6호\n진성( 7 )명, 반대( ㅇ )명, 기권( )명\nO 거울절 강설 및 결빙에 의한 안전사고 예방과 제설작업을 위한\n| 진환경 제설제를 구메하기로 의결함\n| | * 구 매 업 제 : 경기케미칼 |",
+     "topics": [
+      "event"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "6. 진환경 제설제 구매 건 * 구 매 수 량 : 25<9 x 50 (스티스테크 진환경, 붙가시리)",
+     "text": "6. 진환경 제설제 구매 건 * 구 매 수 량 : 25<9 x 50 (스티스테크 진환경, 붙가시리)\n| 경 계설제 구매 권 + 구 매 금 액 : 709.5002 4M] 포함) |\n# 주택관리업자 및 시업자선정지점 [별표21의 제2호\n「 찬성( 7 )명, 반대( ㅇ )명, 기권( )명\nO 2026.12.91. 계약 만료되는 승강기유지관리업제인 @)1(엘리베이터\n와 재계약하기로 의결함.\n* WHS : 승강기 37대 유지관리업무\n| 7. 승강기 유지관리 재계약 건 * 계약기간 : 2027.0101 ~ 2027.12.310년)\n| *계약금액 : 4,630,000원/월 (부기세 별도)\n| | # 주택관리업자 및 시업자 선정지침 [별표21의 제6호\n잔성( 7 )명, 반대( ㅇ )명, 기권( )명\nO 단지내 흡연으로 인한 입주민 VW SYS 예방하고 쾌적한 환경 A\n성을 위에 금연아파트 지정을 위한 동의 ANE 주진하기로 의결함.\n8. 금연구역 지정 신정을 위한 ㅣ > 동의내용 : 금연구역 지정 범위(복도, 계단, 승강기, 지하주자장) |\nTNS WS HE | Sod: 전자 IYSUCOMESO), 10일관 투표 진행 |\n입주민 동의 절자 진행의 건 * 투표비용 : 515,460원(부가세 포함)\n# 국민권강중진법 제9조 제5항\n| ka 7 )명, 반대( ㅇ )명, 기권( )명 |\n0 — 내 \" 00000\" SS\n(다음쪽에 게속)\n| | ㅇ 지전거 보관소 운영 규정을 제정 시행하기로 의결함\n?. 지전거 보관소 운영규정 * 주요 항목 : AMY 보관장소, 보관제한품목, 장기방지 지전거 관리 등\nTY 조항 및 부직\n제정 권 * 시행 시기 : 2026년 12월 1일 |\n진성( 7 )명, 반대( ㅇ )명, 기권( )명\nO 2026년 주기경정예산을 원인대로 승인 의결함.\n* 세입 에산 : 관리외 수익 등 46",
+     "topics": [
+      "community",
+      "operator",
+      "rules",
+      "finance",
+      "safety"
+     ],
+     "votes": "찬성( 7"
+    },
+    {
+     "head": "1. 10월분 관리비부과 보고 건 될",
+     "text": "1. 10월분 관리비부과 보고 건 될\n(부과종액 : 375,951,29084)\n| (> 20264 128 OWE 만료되는 상가 보험(화재, HANS ㅁ8손에보험에\n가입 OPE St.\n2 (OHA 가입 건 * 보험 상품 : 8손헤보험(엑셀런트 종합보험)\n| * 보험 기간 : 2026 12.10.~2027.12.10. ”\n| +H 험 료 : 22545009\n(다음쪽에 계속)\n보고 사항\n© 2026년 12월 31일 만료되는 상가 승강기유지보수 계약을 기존\n업제인 엘리베이터코리아(주)와 재계약 하기로 St",
+     "topics": [
+      "finance"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "3. (상가)승강기 유지관리 계약 건 ㅣ . ous : 승강기 3th",
+     "text": "3. (상가)승강기 유지관리 계약 건 ㅣ . ous : 승강기 3th\n| ＊계약기간 : 2027.01.061. ~ 2027.12.31.0년)\n+ 게약금액 : 240,000ㅇ원/월 (부가세 별도)\n|, ㅇ 2026년 12월 31일 계약 만료되는 yrs 자가용 전기설비 인전\n4 (상기)자가웅전기설비 . 안전 관리 대행을 기존 업제와 재계약하기로 함. |\n4 La 1 | 으으 | , 기 제 명 : enema\n관리 대행 계약 건 | ＊계악내용 : 514, 515, 516, 상가동 전기설비 |\n* WO WW : 2027.01.01. ~ 2027.12.31.01년) |\n+ 계약금액 : 240,000ㅇ원/월 (부기세 별도)\n래미안퍼스트하이아파트 입주지대표회의회장 ㆍ",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    }
+   ],
+   "topics": [
+    "community",
+    "event",
+    "finance",
+    "operator",
+    "rules",
+    "safety"
    ]
   },
   {
@@ -4564,6 +5879,116 @@
    ]
   },
   {
+   "nttId": "3090644",
+   "category": "자체감사",
+   "title": "자체감사 결과보고서(방청록)",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001985548",
+     "0"
+    ]
+   ],
+   "code": "A13822002",
+   "complex": "잠실동트리지움",
+   "bbs": "05",
+   "board": "감사보고서",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001985548",
+     "fileSn": "0",
+     "name": "방청록 감사보고서 원본.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001985548&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 3151,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "기준에 따라 확인하도록 권고한다.\nⅤ. 개선 권고\n① 방청 신청서의 포괄적인 외부 누설 금지 문구를 재검토하여, 회의질서 준수·개인정보",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "Ⅲ. 확인된 사실관계\n1. 2025 년 8 월 25 일 주민카페에 8 월 22 일 입주자대표회의의 공동현관 출입통제시설 관련\n의결 결과 및 회의자료 사진을 포함한 게시글이 작성된 사실을 확인하였다. 해당 글에는",
+     "topics": [
+      "dining",
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "점검하였다.\n감사 범위는 제출된 방청 신청서 원본, 주민카페 게시자료, 관련 행정 공문 및 관리주체의 설명에\n한정한다. 개별 주민의 게시행위나 서명의 법적 효력, 전임 기수 구성원의 법적 책임은 판단하지",
+     "topics": [
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "Ⅱ. 검토 기준 및 자료\n당시 적용된 제 11 차 관리규약 제 35 조(회의방청), 제 43 조(회의록 작성 및 공개),\n제 43 조의 2(회의 중계·녹화·녹음)를 주요 검토 기준으로 삼았다. 이후 운영절차 개선 시에는 현행",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "제 43 조의 2(회의 중계·녹화·녹음)를 주요 검토 기준으로 삼았다. 이후 운영절차 개선 시에는 현행\n관리규약을 함께 확인할 필요가 있다.\n검토 자료: ① 2025 년 8 월 22 일 및 9 월 23 일 방청 신청서 원본(관리사무소 제공 정보공개자료)",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "검토 자료: ① 2025 년 8 월 22 일 및 9 월 23 일 방청 신청서 원본(관리사무소 제공 정보공개자료)\n② 2025 년 8 월 25 일 주민카페 게시글 ③ 2025 년 11 월 13 일 송파구청 관련 공문 및 관리주체\n제공 자료 ④ 2026 년 10 월 제기된 관련 민원자료",
+     "topics": [
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "이유로 방청이 거부되거나 퇴장 조치된 사례는 현재 확보된 자료에서 확인되지 않았다.\n주민카페에 회의 관련 게시물이 추가로 올라온 사실도 있으나, 게시 중단 이유나 관리주체의\n제재 여부는 확인된 사실로 단정하지 않는다.",
+     "topics": [
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "이력은 이번 확보 자료만으로 확정하지 않는다.\n7. 구청 소명요청 공문이 관리사무소를 통해 제공되어 주민카페에 게시되었다는 내용이 기존\n감사자료에 기재되어 있다. 제공 당시 문서의 구체적인 내용, 비공개 사유 검토 및 게시 경위는",
+     "topics": [
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "Ⅳ. 감사 검토 의견\n1. 방청 서식: 관리규약은 회의 방청과 의결 결과의 공개에 관한 사항을 정하고 있다. 반면 방청\n신청서의 포괄적인 외부 누설 금지 문구는 공개 대상 회의정보까지 포함하는 것으로 해석될",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": "현재 확보된 자료에서는 해당 문구로 인한 실제 방청 거부 사례는 확인되지 않았다. 다만 서약\n문구의 범위가 포괄적이므로 관리규약과의 정합성을 고려한 문구 개선을 권고한다. 개인정보\n포함 자료의 공개 및 공문 제공 절차 역시 재점검하도록 권고한다.",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "dining",
+    "rules",
+    "safety"
+   ]
+  },
+  {
    "nttId": "3090518",
    "category": "자체감사",
    "title": "2026년 3분기 내부감사",
@@ -4645,6 +6070,250 @@
     "defect",
     "finance",
     "ltr"
+   ]
+  },
+  {
+   "nttId": "3090330",
+   "category": "회의결과",
+   "title": "입주자대표회의 정기회의(2026. 11. 24.) 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001985161",
+     "0"
+    ]
+   ],
+   "code": "A10024741",
+   "complex": "사가정 센트럴 아이파크 아파트",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001985161",
+     "fileSn": "0",
+     "name": "입주자대표회의 정기회의(2026. 11. 24.) 결과공고.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001985161&fileSn=0",
+     "method": "pdf-text"
+    },
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261125&physical=ABECCD473151473CBEF916253B6A07C4.png&contentType=image/png",
+     "name": "본문이미지1.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    },
+    {
+     "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261125&physical=9B224DBC3BCE4270BEE01F417F76A48A.png&contentType=image/png",
+     "name": "본문이미지2.jpg",
+     "inline": true,
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "pdf-text",
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 8328,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "(1EA) 교체 공사의 건",
+     "text": "(1EA) 교체 공사의 건\n반대 (0명)\n공사 내역 인버터(1EA) 교체\n공사 금액 ₩3,270,300(VAT 포함)\n공사 대금 지출 방법 장기수선충당금 사용\n103동 ####호 외벽 균열(크랙)로 인해 현재 발\n생하고 있는 세대 내부 누수 피해를 조속히 차단\n하고 건물 안전을 확보하기 위하여 다음과 같이\n외벽 크랙보수공사를 실시하기로 하며 공사대금\n가(可): 은 하자판결금으로 지급하기로 결정함\n103동 ####호 외벽 크\n4 찬성 (6명) 구 분 내 용",
+     "topics": [
+      "defect"
+     ],
+     "votes": "찬성 (6명"
+    },
+    {
+     "head": "랙보수공사의 건",
+     "text": "랙보수공사의 건\n반대 (0명) 업 체 명 다솔건설\n공사 내역 103동 ####호 외벽 방수공사\n공사 금액 ₩1,078,000(VAT 포함)\n공사 대금 지출 방법 하자판결금 사용\n커뮤니티센터 헬스장을 이용하는 입주민의 안전\n사고 예방과 쾌적한 운동 환경 조성을 위하여 훼\n손된 운동기구 패드 교체 작업을 다음과 같이 시\n행하기로 결정함\n커뮤니티센터 헬스장 운 가(可): 구 분 내 용\n5 동기구 훼손 패드 교체 찬성 (6명)\n업 체 명 비손스포츠\n의 건 반대 (0명)\n패드 大 1EA, 패드 中 9EA 및\n교체 내역\n패드 小 6EA 교체\n교체 금액 ₩814,000\n교체 대금 지출 방법 커뮤니티시설운영비\n커뮤니티센터 헬스장을 이용하는 입주민의 안전사고 예방과\n쾌적한 운동 환경 조성을 위하여 헬스장 벽면 거울 중 들뜸\n상태의 거울(1EA) 교체를 다음과 같이 시행하기로 결정함\n가(可): 구 분 내 용\n커뮤니티센터 헬스장 거\n6 찬성 (6명)\n울(1EA) 교체의 건 업 체 명 유리특공대\n반대 (0명)\n교체 내역 기존 거울(1EA) 철거 후 신규 거울 부착\n교체 금액 ₩770,000(VAT 포함)\n교체대금 지출 방법 커뮤니티시설운영비\n단지 내 환경미화 작업용 전기 청소차의 성능 저하 및\n방전이 빈발하는 노후 배터리를 신품으로 교체하기 위해\n구입 후 자체 교체를 다음과 같이 시행하기로 결정함\n청소차 배터리(4EA) 구 구 분 내 용\n7 찬성 (6명)\n입의 건 업 체 명 배터리파크\n반대 (0명)\n구입 내역 청소차 전용 배터리, 용량 12V 100Ah: 4EA\n구입 금액 ₩1,100,000(VAT 포함)\n교체 방법 배터리 구입 후 방재실 직원이 교체 예정\n단지 내 지하주차장 전기차 충전구역 및 주차구\n역에서 발생할 수 있는 전기차 화재의 초기 대응\n과 확산 방지를 위하여 전기차 화재 진압용품 및\n관련 안",
+     "topics": [
+      "parking",
+      "community",
+      "operator",
+      "finance",
+      "defect",
+      "safety"
+     ],
+     "votes": "찬성 (6명"
+    }
+   ],
+   "topics": [
+    "community",
+    "defect",
+    "finance",
+    "operator",
+    "parking",
+    "safety"
+   ]
+  },
+  {
+   "nttId": "3090184",
+   "category": "회의결과",
+   "title": "제2기 제23차 선거관리위원회 회의 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001984969",
+     "0"
+    ]
+   ],
+   "code": "A10023188",
+   "complex": "청량리역 한양수자인 그라시엘",
+   "bbs": "03",
+   "board": "선거관리위원회",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984969",
+     "fileSn": "0",
+     "name": "제2기 제23차 선거관리위원회 회의 결과 공고-93호.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984969&fileSn=0",
+     "method": "pdf-ocr(1쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(1쪽)"
+   ],
+   "chars": 1101,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "O 제1호 : 제6ㆍ8선거구 동별대표자 서류심사의 건(4명 찬성)",
+     "text": "O 제1호 : 제6ㆍ8선거구 동별대표자 서류심사의 건(4명 찬성)\n> 제6선거구 동별대표자 후보자의 제출 ARS 심사한 결과 이상이 ASS 확인하고 입주민\n전자투표를 진행하기로 의결함.\n가. 투표일자 : 2026.11.24.(화). ~ 2026.11.26.(목). 17시까지.\n나. 투표방법 : 전자투표 및 현장투표(생활지원센터 방문) 병행.\n다. 개표일자 : 2026년 11월 26일 18시. 생활지원센터.\n라. 당선자 공고 : 2026년 11월 27일\nx 투표율이 과반수에 미달할 경우 투표 기간을 자동 연장하기로 함.",
+     "topics": [],
+     "votes": "찬성"
+    },
+    {
+     "head": "O 제2호 : 커뮤니티 헬스장 러닝머신 교체 관련 입주민 찬ㆍ반 투표 진행의 건(4명 찬성)",
+     "text": "O 제2호 : 커뮤니티 헬스장 러닝머신 교체 관련 입주민 찬ㆍ반 투표 진행의 건(4명 찬성)\n> 입주민 찬.반 투표 진행하기로 의결한다.\nEy a a | 0000 |\n나. 전자투표\n리 a a=) . 일간\n다. 러닝머신 국산 더 1완 : 찬성 선택란에 체크\n제품으로 교체 | ㅁ 2안 : 반대 (선택)\n마. 개표일시 2026. 11. 26.(목) 18:00 as\n※ 러닝머신 교체 결정방법은 \"투표율과 관계없이 유효하게 집계된 찬반 표의 다수결로 결정한다.\"\n2026. 11. 19. SPORTS\n20 1 18. 10608\n한양수자인 그라시엘 AA BMA A a Aeejea\n너0020090\n청량리역 한양수자인 공간을 넘어 행복을 관리합니다\n그라시엘 생활지원센터 @BHOEEE",
+     "topics": [
+      "community"
+     ],
+     "votes": "찬성"
+    }
+   ],
+   "topics": [
+    "community"
+   ]
+  },
+  {
+   "nttId": "3090168",
+   "category": "회의결과",
+   "title": "입주자대표회의 결과 공고",
+   "date": "2026-11-25",
+   "first_file": [
+    [
+     "FILE_000000001984962",
+     "1"
+    ]
+   ],
+   "code": "A10023188",
+   "complex": "청량리역 한양수자인 그라시엘",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984962",
+     "fileSn": "1",
+     "name": "입주자대표회의 결과 공고-89호.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984962&fileSn=1",
+     "method": "pdf-ocr(2쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(2쪽)"
+   ],
+   "chars": 1985,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "B@ 제1호 : 2026년 10월분 관리비 부과내역 심의 건 (참석자 6명 전원 찬성)",
+     "text": "B@ 제1호 : 2026년 10월분 관리비 부과내역 심의 건 (참석자 6명 전원 찬성)\n= 원안대로 489,663,412원을 부과하는 AS 의결한다.",
+     "topics": [
+      "finance"
+     ],
+     "votes": "찬성"
+    },
+    {
+     "head": "B 제2호 : 각동 1층 부출입문 힌지 구입의 건 (참석자 6명 전원 찬성)",
+     "text": "B 제2호 : 각동 1층 부출입문 힌지 구입의 건 (참석자 6명 전원 찬성)\n= 부출입문 힌지를 구입하여 관리사무소 직원이 직접 교체 작업을 진행하기로 한다. 다만, 교체\n작업이 원활하지 않거나 전문적인 작업이 필요한 경우에는 외주업체를 통해 진행하기로 한다.\n- 힌지구입 업체 : 엘앤케이씨 - 수량 : 4개 - 구입금액 : 1,060,000원(부가세 별도)",
+     "topics": [],
+     "votes": "찬성"
+    },
+    {
+     "head": "B 제3호 : 102동 2호기 인버터 고장에 대한 논의 건 (참석자 6명 전원 찬성)",
+     "text": "B 제3호 : 102동 2호기 인버터 고장에 대한 논의 건 (참석자 6명 전원 찬성)\n> 102동 2호기 승강기의 인버터 고장과 관련하여 현대엘리베이터에 무상 DAS 요청하여 해당\n부품의 DAS 완료하였음. 또한 승강기 전체에 대한 인버터 AAS 현대엘리베이터에 요청\n하기로 한다.",
+     "topics": [],
+     "votes": "찬성"
+    },
+    {
+     "head": "@ 제4호 : 2026년 3분기 세입-세출 결산 보고의 건(참석자 6명 전원 찬성)",
+     "text": "@ 제4호 : 2026년 3분기 세입-세출 결산 보고의 건(참석자 6명 전원 찬성)\n> 2026년 3분기 관리비 SQ] 세입ㆍ세출 내역 및 주요 수입ㆍ지출 HHS 보고받고 세입ㆍ세출 내역\n을 게시판 등에 공고하기로 한다.",
+     "topics": [
+      "finance"
+     ],
+     "votes": "찬성"
+    },
+    {
+     "head": "W 제5호 : 2027년 사업계획 및 예산안 심의 건 (참석자 6명 전원 찬성)",
+     "text": "W 제5호 : 2027년 사업계획 및 예산안 심의 건 (참석자 6명 전원 찬성)\n> 2027년 최저임금 인상율(3.7%)을 반영하여 생활지원센터, 미화, 보안 인건비 인상을\n반영하여 사업계획 및 예산안을 심의ㆍ검토하고 원안대로 의결한다.\n청량리역 한양수자인 공간을 넘어 행복을 관리합니다\n그라시엘 생활지원센터 - SBHNEES\nott 로 가니 wt | 게시기간 2026.11.19부 |\n입대 제2026-89호 ky 그라) | HI 2026.11.25.까지",
+     "topics": [
+      "finance"
+     ],
+     "votes": "찬성"
+    },
+    {
+     "head": "mek: 중석 식당 및 커뮤니티 기본금 인상 및 입주민 찬반투표 진행 논의 건",
+     "text": "mek: 중석 식당 및 커뮤니티 기본금 인상 및 입주민 찬반투표 진행 논의 건\n(참석자 6명 전원 찬성)\n= 중 ㆍ석식당 운영 적자 증가에 따른 운영비 부담 방안에 대하여 다음 2개 안을 마련하고 입주민\n의견 수렴을 위한 투표를 선거관리위원회에 위임하기로 의결한다.\n1안) 중ㆍ석식당 운영 시 매월 발생하는 적자 금액을 입주민 전체가 균등 부담하는 방안\n2안) 무료 의무식을 포함한 중ㆍ석식당 기본금을 인상하는 방안",
+     "topics": [
+      "community",
+      "dining"
+     ],
+     "votes": "찬성"
+    },
+    {
+     "head": "BAITS : 4층 북카페 계약 적정성 재검토 및 입주민 공동 이익 보호에 관한 건",
+     "text": "BAITS : 4층 북카페 계약 적정성 재검토 및 입주민 공동 이익 보호에 관한 건\n= 상단의 LEO 화면은 삭제하고 그라시엘 북카페의 운영 취지에 맞게 USS 변경하기로 하며 우\n리 도서를 함께 구비 하기로 한다.\nm 제8호 : 기타 긴급 현안",
+     "topics": [
+      "dining"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "1) 전기차 충전기 요금 인상 재논의 건(참석자 6명 전원 찬성)",
+     "text": "1) 전기차 충전기 요금 인상 재논의 건(참석자 6명 전원 찬성)\n= 전기차 충전 전기요금 고지서는 모자 분리가 되어 있어 별도의 요금 인상 없이 한국전력공사\n에서 부과한 금액 그대로 사용자에게 부과하기로 함.",
+     "topics": [],
+     "votes": "찬성"
+    },
+    {
+     "head": "2) 104동 정화조 배기계통 악취 하자보수 촉구의 건(참석자 6명 전원 찬성)",
+     "text": "2) 104동 정화조 배기계통 악취 하자보수 촉구의 건(참석자 6명 전원 찬성)\n> 104동 대표님께서 요청하신 MES 정리하여 한양 Sol 내용증명 발송하기로 함.",
+     "topics": [
+      "defect"
+     ],
+     "votes": "찬성"
+    },
+    {
+     "head": "3) 크리스마스트리 점등 기간 및 시간 논의 건(참석자 6명 전원 찬성)",
+     "text": "3) 크리스마스트리 점등 기간 및 시간 논의 건(참석자 6명 전원 찬성)\n07 기간 : 12월 1일부터 12뭘 31일까지\n@) 시간 : 18시부터 06시까지\n청량리역 한양수자인 공간을 넘어 행복을 관리합니다\n그라시엘 생활지원센터 @EHOHnE",
+     "topics": [],
+     "votes": "찬성"
+    }
+   ],
+   "topics": [
+    "community",
+    "defect",
+    "dining",
+    "finance"
    ]
   },
   {
@@ -5268,6 +6937,81 @@
    ]
   },
   {
+   "nttId": "3089819",
+   "category": "회의결과",
+   "title": "제4기 제2차 입주자대표회의 결과공고 및 회의록",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001984533",
+     "0"
+    ]
+   ],
+   "code": "A10024831",
+   "complex": "녹번역e편한세상캐슬",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984533",
+     "fileSn": "0",
+     "name": "공고_261124 제4기 제2차 입대의 회의결과 공고.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984533&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 1585,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "제1호 의안 : 관리비부과명세서 보고의 건",
+     "text": "제1호 의안 : 관리비부과명세서 보고의 건\n<의결사항> 원안과 같이 의결함. (가결-찬성 12명)\n<심의사항> 입주자대표회의 감사는 관리비부과명세서, 재무제표 등 회계 관련 서류가 적정하게\n작성되었음을 확인하였고, 생활지원센터장으로부터 관련 내용을 보고 받음",
+     "topics": [
+      "finance"
+     ],
+     "votes": "찬성 12명"
+    },
+    {
+     "head": "제2호 의안 : 2027년도 예산안 심의 건",
+     "text": "제2호 의안 : 2027년도 예산안 심의 건\n<의결사항> 다음 회의에서 재논의 하기로 함\n<심의사항> 생활지원센터에서 제출한 2027년도 사업계획 및 예산안을 심의한 결과,\n인건비 및 용역비 인상에 대해 면밀한 검토가 필요함에 따라 다음 회의에서 재논의\n하기로 함",
+     "topics": [
+      "finance"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제3호 의안 : 승강기 인버터 고장 대책 협의 건",
+     "text": "제3호 의안 : 승강기 인버터 고장 대책 협의 건\n<의결사항> 다음 회의에서 재논의 하기로 함\n<심의사항> 승강기 인버터의 잦은 고장에 따라 원인을 진단하고자 한국승강기대학교와\n현대엘리베이터 연구소에 정밀진단을 의뢰하였으며, 정밀진단 보고서가 도착하면 검토\n하여 적합한 방안을 논의하기로 함",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제4호 의안 : 소방점검 지적사항 보수의 건",
+     "text": "제4호 의안 : 소방점검 지적사항 보수의 건\n<의결사항> 소방 작동점검 지적사항 7개 항목은 소방 공사업체에 의뢰하여 수리하기로 함\n소방 공사업체 2개사의 견적을 검토하여, 최저가를 제안한 시큐맥스를 선정하기로 함\n(가결-찬성 12명)\n1) 업체명 : 시큐맥스\n2) 금 액 : 4,677,000원(VAT별도)\n-이 어 서 -\n녹번역e편한세상캐슬\n입주자대표회의 결과 공고(2/2)\n제4기 제2차(2026년 11월 23일 19:30)\n<심의사항> 2026년 소방 작동점검 지적사항 14개 항목(25건) 중 14건은 생활지원센터에서\n자체 보수하고, 자체 보수가 불가한 7개 항목(11건)에 대해서는 소방 공사업체에 의뢰\n하여 보수하기로 함",
+     "topics": [],
+     "votes": "찬성 12명"
+    },
+    {
+     "head": "제5호 의안 : 화재 진압 용품 구입의 건",
+     "text": "제5호 의안 : 화재 진압 용품 구입의 건\n<의결사항> 화재 진압 용품 9세트를 인터넷 최저가로 구입하기로 의결함(가결-찬성 12명)\n1) 업체명 : 세이프닷컴\n2) 금 액 : 2,033,637원(VAT별도)\n<심의사항> 화재 발생시 신속한 초기 대응에 필요한 방독면, 휴대용 소화기, 메가폰,\n보관함 등을 구입하여 생활지원센터, 보안초소 4개소, 출동 오토바이 2대에 비치하기로 함\n2026. 11. 24.\n녹번역e편한세상캐슬 입주자대표회의 회장",
+     "topics": [
+      "safety"
+     ],
+     "votes": "찬성 12명"
+    }
+   ],
+   "topics": [
+    "finance",
+    "safety"
+   ]
+  },
+  {
    "nttId": "3089795",
    "category": "회의결과",
    "title": "제3기 제27차 입주자대표회의(정기) 결과 공고",
@@ -5483,6 +7227,225 @@
     "ltr",
     "safety"
    ]
+  },
+  {
+   "nttId": "3089705",
+   "category": "회의결과",
+   "title": "제1기 제13차 긴급 임시 입주자대표회의 결과 공고",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001984392",
+     "0"
+    ]
+   ],
+   "code": "A10020344",
+   "complex": "이문아이파크자이",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984392",
+     "fileSn": "0",
+     "name": "261119 제13차 긴급 임시 입주자대표회의 결과공고001.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984392&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr"
+   ],
+   "chars": 815,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3089703",
+   "category": "회의결과",
+   "title": "제1기 제12차 임시 입주자대표회의 결과 공고",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001984389",
+     "0"
+    ]
+   ],
+   "code": "A10020344",
+   "complex": "이문아이파크자이",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984389",
+     "fileSn": "1",
+     "name": "261119 제12차 임시 입주자대표회의 결과공고001.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984389&fileSn=1",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001984389",
+     "fileSn": "0",
+     "name": "261119 제12차 임시 입주자대표회의 결과공고002.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984389&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 1812,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "제2호 안건」 확요푸 수 | | 포항) 및 재활요장 정 관한 사항을",
+     "text": "제2호 안건」 확요푸 수 | | 포항) 및 재활요장 정 관한 사항을\n재활용업체 선정의 안 ㅣ | BSS 수거 요일(토요일 포함) 및 재활용장 정비에 관한 사항을 반\n영하기로 의결함.\n(찬성 7명, 반대 0명, 기권 0명)\n1단지 티하우스, 광장 및 후문과 2단지 엘리시안가든과 라운지 캐\n「제3호 OFZ, 스케이드 및 티하우스를 크리스마스트리 및 장식 설치 범위로 정하\n단지 내 크리스마스 Eel} 가 | 고, 입찰 상한액을 4천만 원으로 하여 긴급 일반경쟁 적격심사제로\n및 장식 설치의 안 설치업체를 선정하기로 의결함.\n(찬성 7명, 반대 0명, 기권 0명)\n「제4호 OFA, 커뮤니티 카페 운영과 관련하여 실무경력 1~2년 이상인 자를 카페\n커뮤니티 내 카페 매니저| 가 |매니저를 채용하기로 의결함.\n채용의 안\n(찬성 10명, 반대 0명, 기권 0명)\n===== 261119 제12차 임시 입주자대표회의 결과공고002.jpg =====\n명 의결 의경 iF\na 3\n안건명 23} 의결 사항\n조합에서 요청한 임시총회 개최 장소 사용을 검토한 결과, 아래와\nraise 안건, 같이 사용을 승인하기로 의결함.\n조합 총회 관련 장소 | 가 | 일시: 2026년 11월 30일(월) 12:00 ~ 17:00\n사용 승인의 안 장소: 1단지 체육관\n(찬성 7명, 반대 0명, 기권 0)\n주차관리규정 제정(안)을 심의하고, 수정-삭제:보완 사항을 반영하고\noo Mee 안건) 차기 회의에서 주차관리규정 개정안을 최종 확정하기로 하고 주차\n주차관리규정 제정(안)의 | 가 |요금과 관련하여 입주민 의견 수렴을 진행하기로 의결함.\n(찬성 10명, 반대 0명, 기권 0명)\n2026년 11월 24일\n[ral KBAZU 이문아이파크자이아파트 입주자대표회의회장.:",
+     "topics": [
+      "parking",
+      "community",
+      "dining",
+      "operator",
+      "rules",
+      "comm"
+     ],
+     "votes": "찬성 7명, 반대 0명, 기권 0명"
+    }
+   ],
+   "topics": [
+    "comm",
+    "community",
+    "dining",
+    "operator",
+    "parking",
+    "rules"
+   ]
+  },
+  {
+   "nttId": "3089568",
+   "category": "회의결과",
+   "title": "26년 11월 정기회의 회의록",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001984216",
+     "0"
+    ]
+   ],
+   "code": "A13510007",
+   "complex": "청담자이",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984216",
+     "fileSn": "0",
+     "name": "11월 정기 입주자대표회의 회의록 26 11 23001.png",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984216&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr"
+   ],
+   "chars": 2855,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "제1호 안건 : 부과내역서 | 10월분 부과내역서를 원안대로 의결함.",
+     "text": "제1호 안건 : 부과내역서 | 10월분 부과내역서를 원안대로 의결함.\n관리규약 제72조에 따른 사업수행실적 평가 적합 판정 및 입주민 의견수렴(이의신청 공고)\n을 안건 : : 결과 이의신청이 없으므로,\n저2호 인건 : : 정소용역 | | 기준 청소용역 사업자인 (주)동진파트너스와 재계약을 체결하기로 원안 의결함. 계약\nWS 안건 : 경비요역업 기간 : 27. 01. 01.~28. 12. 31./2년, 계약금액: 월 26,773,000원총 642,552,000원\nPaes : 경비용역입 | 2 \"기존 경비용역 사업자인 (주)흠스웰과 재겨약을 체결하기로 원안 의결함. 계약기간 :\n호 안건 : 단지 나 27. 03. 16.~29. 03. 15. / 2년, 계약금액 : 월 44.117.000원총 1.058,808.000원\n저4호 안경 : 단지 내 세 | 3. 기존 세자 서비스 사업자인 '매일 손 세차와 기존 금액 동결 조건으로 저계약을 체결\nANIA 업체 선정 건 | “Ss 원안 의결함. 계약기간 : 27. 01. 01. ~ 28. 12. 31. / 2년, 계약금액 : 연 174\n만원원[사용료 연 144만원, 게시판 광고료 연 30만원, '\\별도/수입계정 : 잡수입)\n1. 커뮤니티 운영비 한시적 부과 : 자이안센터 운영규정 제11조에 의거, 적자 보전을 우해 세\n대당 월 5.000원을 2년간 한시적으로 추가 부과하기로 의결함. (현행 월 15.000원 — 한시적\nASS 안건 ： 커뮤니티 | 월 20,000원 / 적용기간 : 2027. 01. 01. ~ 2028. 12. 31. 기간 만료 시 자동 Se)\n운영 및 팔리의 수익 개 | 2 지하 참고 ee 조정 : 인근 닫지 시세 수준 See 위해 전 규격 일괄 월 5.000원\nA 계획 건 년도부터 정액 인상하기로 의결함\n3. 주차장 사용료 조정 :",
+     "topics": [
+      "parking",
+      "community",
+      "operator",
+      "rules",
+      "finance",
+      "safety",
+      "comm",
+      "event"
+     ],
+     "votes": "원안 의결"
+    },
+    {
+     "head": "제12호 안건 : 시설물 진 | 획 수시조정 없이 집행 가능한 소액지출 한도를 '건당 3.000만 원 이내-연간 1억 원 이",
+     "text": "제12호 안건 : 시설물 진 | 획 수시조정 없이 집행 가능한 소액지출 한도를 '건당 3.000만 원 이내-연간 1억 원 이\n단 결과 보고 및 장기수 | 내'(기존 건당 1.000만 원:연간 5.000만 원 이냐)로 상향하는 중론 변경안을 원안 의결\n선계획 정기 조정 4차 검 | 항. (단, 시공업제 선정은 사업자 선정지침,에 따른 입찰 절자를 준수함)\n토건 | 장기수선 공사 계획 금액 재검토 : 시설물 안전진단 결과에 따른 향후 3개년 장기수선 공사\n계획 및 수선계획 금액은 자금 수지 및 적정성을 종합 재검토하여 차기 회의에서 최종 확정\n하기로 의결함.",
+     "topics": [
+      "operator"
+     ],
+     "votes": "원안 의결"
+    },
+    {
+     "head": "제13호 안건 : 기터안건 | 자이안센터 샤원장 락커 비밀번호키 교제 건 : 외부인 유입 통제 약화, 고령층 사용 sw",
+     "text": "제13호 안건 : 기터안건 | 자이안센터 샤원장 락커 비밀번호키 교제 건 : 외부인 유입 통제 약화, 고령층 사용 sw\n(ise owes) | 주 고저 바를 Se 꼬려하여 aie 유지를 결정하고 Sal 차리하며, Ele He 추가설\n2026. 11. 24.\n청담자이아파트 입주자대표회의 (직인생략)",
+     "topics": [
+      "public"
+     ],
+     "votes": ""
+    }
+   ],
+   "topics": [
+    "comm",
+    "community",
+    "event",
+    "finance",
+    "operator",
+    "parking",
+    "public",
+    "rules",
+    "safety"
+   ]
+  },
+  {
+   "nttId": "3089553",
+   "category": "회의결과",
+   "title": "선거관리위원회 회의 결과 공고 (제1기 제17차)",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001984200",
+     "0"
+    ]
+   ],
+   "code": "A10020344",
+   "complex": "이문아이파크자이",
+   "bbs": "03",
+   "board": "선거관리위원회",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001984200",
+     "fileSn": "1",
+     "name": "제1기-제17차 선관위 회의결과 공고001.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984200&fileSn=1",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001984200",
+     "fileSn": "0",
+     "name": "제1기-제17차 선관위 회의결과 공고002.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001984200&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 1285,
+   "parser": 2,
+   "agenda": [],
+   "topics": []
   },
   {
    "nttId": "3089546",
@@ -5779,6 +7742,156 @@
    "topics": [
     "defect",
     "finance",
+    "ltr",
+    "operator",
+    "rules",
+    "safety"
+   ]
+  },
+  {
+   "nttId": "3089349",
+   "category": "회의결과",
+   "title": "2026년 11월 입주자대표 정기회의 결과 공고",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001983973",
+     "0"
+    ]
+   ],
+   "code": "A10027207",
+   "complex": "래미안힐스테이트 고덕",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001983973",
+     "fileSn": "4",
+     "name": "1.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983973&fileSn=4",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983973",
+     "fileSn": "3",
+     "name": "2.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983973&fileSn=3",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983973",
+     "fileSn": "2",
+     "name": "3.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983973&fileSn=2",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983973",
+     "fileSn": "1",
+     "name": "4.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983973&fileSn=1",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983973",
+     "fileSn": "0",
+     "name": "5.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983973&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr",
+    "image-ocr",
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 6349,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "제10호 의건 -업체명: 53홈마스터(월825,000원->월924,000원) 결",
+     "text": "제10호 의건 -업체명: 53홈마스터(월825,000원->월924,000원) 결\n~ -계약기간: 2026.11.10.~-2028.11.09 널\n-계약금액: 22,176,000 A (vat ESH)\n가가 > 아파트 Seana 금성즐장서자와 Seat\n5 AMZ oth 동일한 조건으로 1년 재계약을 의결함 기\ning | 따른 금성출장세차 업체 재 18 재기 = 의 가\n계약건 -계약기간 : 2027.1.1. ~ 2027.12.31. 2\nof -계약금액 : 년 6,600,000 Aivate eh)\n사업수행실적평가에 따른 | * 야파트 세무주치의 ae 신우회계범인과 전년\n5 = 5 과 동일한 조건으로 1년 재계약을 의결함 기\n제12호 | 아파트 세무주치의 업체 재 | '. init 가\n계약의 건 - 계약기간 : 2026.11.29. ~ 2027.11.28. 결\noe - 계약금액 : 년 847.000원(포함)\nmange | SAASAPI 임대차 재계약 | wskKTLGU+ 의 계약 AAS 좀더 검토하여\n의 건 다음 임시회의시 재논의하는 것으로 의결함.\n> 장기수선계획서에 반영된 장기수선중당금의\n제14호 승강기 로프쉬브 개소 교제 |비용이 초과되어 SAS 진행할수 없는 불가피\n= | 업체 선정 입찰건 한 사항이기에 추후 임시회의시 장기수선계획서\n의 수시조정에 대하여 논의하는 것으로 의결함.\n아래와 같이 최저가 업체선정을 하기로함\n_ | 전기직무고시 정기점검 입체 | 비이 르이 초저가 엄체선정을 하기로 가\n제5호| 4 업체명: 세안전기기술단 고\n으으으 금액: 2,585,00021 (vat Sh)\n아래와 같이 최저가 업체선정을 하기로함\n| 302동 acre 1층 천정 텍스 | POSE Ol 최저가 BASS 하기로 가\nABS 별 -업체명: AS 이앤지 고\n공사업체 선정건 ia oe ee 2\n-금액: 4,",
+     "topics": [
+      "operator",
+      "ltr"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제19호 놀이터 배상책임보현 계약건 - 어린이놀이시설 : DBAH(483,000H) 결",
+     "text": "제19호 놀이터 배상책임보현 계약건 - 어린이놀이시설 : DBAH(483,000H) 결\n- 승강기사고배상 : 메리츠화재(689,600원)\n- 보험가입기간 :2026.12.31.16시~2027.12.31.16시\n> 기구필라테스의 원활한 운영을 위해 기구 추\nmoos | 기구볼라테스 추가구입 및 운 | 가구매 운영을 의결함. 가\n= | 영방안 조정의 건 -업제명:(주)하프컴퍼니 결\n-금액: 2,850,000(vat# Bh)\n>커뮤니티강좌 일부 과목 수강료의 인상을 의\n결함\n뮤니티 강좌 수강료 SB |\n제후 | FUG 자자 FSR ZEA | rps, 43.000원(8.000원 인상) 가\n© -로봇과 블록: 40,000원(2.000원 인상) -\n-감성미술. 40,000(2.000원 인상)\n아래와 같이 최저가 업체선정을 하기로함\n[사우나 WE 배수구 및 형주 배은 가 | SASS 하기 과\n=| 배관 고압세척 공사 재심의건 | 그, SS 2\n-금액: 4,400,0002 (vat #)\n》 아래와 같이 공동체활성화 단체의 pss 승\n인함.\n공동체 활성화 단체 승인요청 | OE\nmse | SSM SSS BA 아오이 | 디시 명; 고래헐합창단(입주민) 2\n의 건(고래힐함창단) Sais, = 950) 결\n-활동분야: 합창 및 음악, 문화예술 활동\n208동 옥상 방수공사 업체 선 | p 감사결과 보고서의 사실오인에 대한 이의제기\n제24호 | 정 과정 및 공사비용에 대한 | 및 정정요청에 대하여 SEH 다음 임시회의시\n1차 감사 결과 보고서 에 논의하기로 의결함.\n2085 옥상 방수공사비 산정\n서새호 건과 관련하여 공사 USS] p24S 안건과 함께 다음 임시회의시에 재논의\n겸증위한 전문 기솔사의 자문 | 하기로함.",
+     "topics": [
+      "community",
+      "safety",
+      "event"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "및 용역 게약 요청의건",
+     "text": "및 용역 게약 요청의건\n전기치충전기 설치 ㆍ운영방식\nmse | once 무료 @ wo, | 》입찰공고(앤의 USS SH 세밀하게 검토한후\nHOGS | 암주민을 TH 경과에 MES | ce 임시회의시 재논의 하기로 의결함.",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "체 선정방법 심의건",
+     "text": "체 선정방법 심의건\n| 옥상방수 및 외벽도색 현장 에 부\n래미안힐스테이트 고덕아파트 입주자대표회의 (zoey pws 점부|\n===== 4.jpg =====\n[별첨3 제3호서식]\n주요 발언내용[1-3]\n회 의 일 자 : 20264 11월 30일 작성자 : 입주자대표회의회장 심대일\n1. maa 관리규약 제31조에 따라, Adal 희의불참\n사유를 입주자대표회의 회장에게 유선 또는 서면으로\n통보해야 합니다.",
+     "topics": [
+      "rules"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "2. 입대의 회의는 Ade 준비된 안건들의 공유 및 의결을",
+     "text": "2. 입대의 회의는 Ade 준비된 안건들의 공유 및 의결을\nA 동대표 위주로 진행합니다.\n3. 대표님들께서는 사전에 회의자료 숙지 후 참석 부탁드\n립니다.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "4. 회의 중에는 안건과 관련된 내용들 논의를 위주로 하고,",
+     "text": "4. 회의 중에는 안건과 관련된 내용들 논의를 위주로 하고,\n추가 사안은 따로 논의해 주세요.",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제5호 안건 승강기 보양재 구입과 관련하여 회수시 상태",
+     "text": "제5호 안건 승강기 보양재 구입과 관련하여 회수시 상태\n확인을 철저하게 하며 장소를 통일하여 보관할것. 추가로\np Sa 전출시 폐기을 관리 및 인테리어 공사 업체 관리감독(먼지\n, 공동출입문 개방 등) 및 공사신청시 안내 철저하게 해주\n세요.\nSq 신경써서 관리감독 안내하겠습니다.\"\nATS 안건 공용부 소화기 구입과 관련하여 소화기 구임후\nCea 소화기거치대 파손된곳은 보수후 비치해주세요.\n“wl 알겠습니다\"\n| | doe 안건 세차비 지금 현황 자료에 추주에 등료시 추가\nD 동대표\n로 기재해 주세요\nAse 안건 통신사 중계기 임대차 재계약의 es SK\n드르 = 에서 제안한 ods) 내용중 랜트프리 8개월의 내용을\n정확히 adds 다음회의시 재의심 하는 것을 제안합니다.\n===== 5.jpg =====\n[별첨3 제3호서식]\n주요 발언내용[1-21]\n회 의 일 자 : 2026년 11월 208 작성자 : 입주자대표회의회장 심대일",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제14호 안건과 관련하여 임시회의 소집이 필요해",
+     "text": "제14호 안건과 관련하여 임시회의 소집이 필요해\n7 동대표 보입니다.\n11월30일(월)을 제안드립니다.\n추후 수의계약에 따른 업체 선정시 견적서를 기존의\n6 동대표 3개에서 3개로 조정하여 준비해 주세요.\n“ 네 알겠습니다\"",
+     "topics": [
+      "operator"
+     ],
+     "votes": ""
+    },
+    {
+     "head": "제23호 안건관 관련하여 에어벤트는 일전에 새롭게",
+     "text": "제23호 안건관 관련하여 에어벤트는 일전에 새롭게\n그 동대표 설치한 것인지 확인해주세요\n“ 확인후 공유해 드리겠습니다.”",
+     "topics": [],
+     "votes": ""
+    },
+    {
+     "head": "제23호 안건과 관련하여 추후 연습 공간을 3025 AHS",
+     "text": "제23호 안건과 관련하여 추후 연습 공간을 3025 AHS\n1 동대표 _\n스튜디오 공간 활용도 고려해 보면 좋을듯 합니다.\n-2-",
+     "topics": [],
+     "votes": ""
+    }
+   ],
+   "topics": [
+    "community",
+    "event",
     "ltr",
     "operator",
     "rules",
@@ -6311,6 +8424,122 @@
     "dining",
     "finance",
     "operator"
+   ]
+  },
+  {
+   "nttId": "3088947",
+   "category": "",
+   "title": "(레이크팰리스아파트)의무관리 공동주택 안전관리(수정본)_송파구",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001983501",
+     "1"
+    ]
+   ],
+   "code": "A13822001",
+   "complex": "잠실레이크팰리스",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001983501",
+     "fileSn": "1",
+     "name": "5. (레이크팰리스아파트)의무관리 공동주택 안전관리(수정본)_송파구 (2).xlsx",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983501&fileSn=1",
+     "method": "skip(Microsoft Excel 2007+)"
+    }
+   ],
+   "methods": [
+    "skip(Microsoft Excel 2007+)"
+   ],
+   "chars": 17,
+   "parser": 2,
+   "snips": [],
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3088868",
+   "category": "회의결과",
+   "title": "제3기 33차 정기 입주자대표회의 회의결과 공고",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001983404",
+     "0"
+    ]
+   ],
+   "code": "A10024552",
+   "complex": "래미안리더스원",
+   "bbs": "02",
+   "board": "입주자대표회의",
+   "kind": "minutes",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001983404",
+     "fileSn": "3",
+     "name": "제3기 33차 정기 회의 회의록 공고용001.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983404&fileSn=3",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983404",
+     "fileSn": "2",
+     "name": "제3기 33차 정기 회의 회의록 공고용002.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983404&fileSn=2",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983404",
+     "fileSn": "1",
+     "name": "제3기 33차 정기 회의 회의록 공고용003.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983404&fileSn=1",
+     "method": "image-ocr"
+    },
+    {
+     "atchFileId": "FILE_000000001983404",
+     "fileSn": "0",
+     "name": "제3기 33차 정기 회의 회의록 공고용004.jpg",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001983404&fileSn=0",
+     "method": "image-ocr"
+    }
+   ],
+   "methods": [
+    "image-ocr",
+    "image-ocr",
+    "image-ocr",
+    "image-ocr"
+   ],
+   "chars": 6369,
+   "parser": 2,
+   "agenda": [
+    {
+     "head": "1)2027년도 사업계획 주요 의결사항",
+     "text": "1)2027년도 사업계획 주요 의결사항\n-건물 외부 유리창 청소. - 공용부 냉난방기 및 환기시스템 분해세척 필터 교체.\n-어린이놀이터 목재 및 철째류 재도장. -장송소나무 지주목 철거 및 와이어 고정.\n2027년도 사업 | 가결 | -기타사항 공용시설물 유지 보수 등 사업계획 원안 승인\n14호 | 계획 및 예산안 | (찬/반) ㅣ2)2027년도 예산안 주요 의결사항\n심의 건 (7:0) | -2027년도 정부 최저임금고시 및 SWS 반영하여 센터직원 급여 및 용역비 조정한.\nale] 직원(15명) 월60,863,310원(3.9%). -커뮤니티 직원(18명)\n월47,042,760원(3.9%)\n'2보인용역비(보안대원12명) 월53.757.000원(.490) (에스텍 변경 요청안 승인\n'9정소8역비(미화원18명) 월46.438.740원(3.6%) (듀델코리아 변경 LAR 승인\n'@기타사항 2027년 세입:세출 예산 원안 승인\n단지 내 조경 개선을 위하여 식재를 구입하고 자체 작업을 완료한 관목류 및\n조경 가선 식재 | ogy | 초한륜 등의 식재 구입비를 다음과 같이 지급하기로 의결함.\n158 | 구입비 지의 | (찬/반) | BAIS : 트리몬스터\n7 (7:0) | ~ 지급금액 : 4.835.000원(부가세 면세) / 조경유지관리비\n- - 구입기간 : 2026.09.02. ~ 09.17.\n- 주요품목 : 맥문동, 옥잠화, 자산흥, B82, 목수국, 마사 등\n제3기 32차 정기회의에서 검토한 관리규약 개정(안)은 '주택관리업자 및 사\n업자 AAA, 개정 예고에 따라 2027년으로 연기하여 관리규약 개정(안)\n재검토 후 추진하기로 의결함.\npermet iy | seg | 7 개정절차 : 입주자대표회의 개정(안) 제안 -개정 주요내용 입주자등 의견수\n16호 | (eh 재점토의 | (찬반) | ",
+     "topics": [
+      "community",
+      "operator",
+      "rules",
+      "ltr",
+      "finance",
+      "safety"
+     ],
+     "votes": "가결"
+    }
+   ],
+   "topics": [
+    "community",
+    "finance",
+    "ltr",
+    "operator",
+    "rules",
+    "safety"
    ]
   },
   {
@@ -6853,6 +9082,260 @@
    ]
   },
   {
+   "nttId": "3088369",
+   "category": "계획서",
+   "title": "2026년 장기수선계획 수시조정",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001982817",
+     "0"
+    ]
+   ],
+   "code": "A13776509",
+   "complex": "래미안퍼스티지",
+   "bbs": "04",
+   "board": "장기수선 및 안전관리",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001982817",
+     "fileSn": "0",
+     "name": "장기수선계획수시조정내역.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001982817&fileSn=0",
+     "method": "pdf-text"
+    }
+   ],
+   "methods": [
+    "pdf-text"
+   ],
+   "chars": 5669,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "리모델링 > 커뮤니티센터에 출입\n커뮤니티 출입 120,000,000 하는 입주민의 편의\n통제 제어 시스 전면교체 15 100% 부가세 별도 도모 및 외부인 차단",
+     "topics": [
+      "community",
+      "public",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "수선금액 합계 1,842,251\n첨부 1. 커뮤니티센터 사우나 리모델링 견적서\n첨부 2. 커뮤니티센터 출입통제 시스템 견적서",
+     "topics": [
+      "community",
+      "safety",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "링 첨부 견적서 1 참조\n커뮤니티 센터\n리모델링 > 커뮤니티센터에 출입",
+     "topics": [
+      "community",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "포함)\n커뮤니티 센터 사우나 시설 리모델링\n추가관리항목 리모델링 >",
+     "topics": [
+      "community",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "자동제어기기 첨부 견적서 3 참조\n커뮤니티 센터 사우나 리모델링에 따\n454,000,000",
+     "topics": [
+      "community",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "습식 발생기\n커뮤니티 센터\n사우나 리모델링에 따",
+     "topics": [
+      "community",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "사우나 리모델링에 따\n리모델링 >\n전면교체 15 100% 라 수영장 냉각기 교",
+     "topics": [
+      "community",
+      "space"
+     ],
+     "key": false
+    },
+    {
+     "text": "첨부 2. 커뮤니티센터 출입통제 시스템 견적서\n첨부 3. 커뮤니티 사우나 수영장, 자동제어 견적서\n첨부 4. 배수펌프 교체 견적서",
+     "topics": [
+      "community",
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "2026년 6월 29일 입주자 동의 완료\n===== 장기수선계획수시조정내역.pdf =====\n3. 장기수선계획 수시조정내역",
+     "topics": [
+      "ltr"
+     ],
+     "key": false
+    },
+    {
+     "text": "3. 장기수선계획 수시조정내역\n1) 장기수선계획 2026년 수선 예정 공사\n예정수선년도 구분 공사종별 수선방법 주기 수선율 수선계획금액 변경사유",
+     "topics": [
+      "ltr"
+     ],
+     "key": false
+    },
+    {
+     "text": "정기조정 시 반영\n옥외부대시설 및 주차차단기(입출\n전면교체 10 100% 88,000,000 현행 유지",
+     "topics": [
+      "parking"
+     ],
+     "key": false
+    },
+    {
+     "text": "옥외 복리시설 차 시스템)\n커뮤니티센터 사우나 시설 노후화로\n850,000,000",
+     "topics": [
+      "community"
+     ],
+     "key": false
+    },
+    {
+     "text": "850,000,000\n사우나 리모델 전면교체 10 100 2026년 보수필요\n부가세 별도",
+     "topics": [
+      "community"
+     ],
+     "key": false
+    },
+    {
+     "text": "에 따라 자동제어기기\n커뮤니티 전면교체 15 100%\n교체 필요",
+     "topics": [
+      "community"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "community",
+    "ltr",
+    "parking",
+    "public",
+    "safety",
+    "space"
+   ]
+  },
+  {
+   "nttId": "3088276",
+   "category": "계획서",
+   "title": "2026년 안전관리계획서",
+   "date": "2026-11-24",
+   "first_file": [
+    [
+     "FILE_000000001982715",
+     "1"
+    ]
+   ],
+   "code": "A13776509",
+   "complex": "래미안퍼스티지",
+   "bbs": "04",
+   "board": "장기수선 및 안전관리",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001982715",
+     "fileSn": "1",
+     "name": "20260901_안전관리계획서(수정).pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001982715&fileSn=1",
+     "method": "pdf-ocr(12쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(12쪽)"
+   ],
+   "chars": 6818,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "4) 안전관리 기준\n9. 지하주차장 침수방지 안전관리계획 0000 AQ\n10. 예산확보계획 -aesseeeseessssssscceceseseesesesesnssssssssssnsnnssneeeeeesenssessessrsetsnnnneseeeeeereeees Add",
+     "topics": [
+      "parking",
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "보육시설 296,63m 설치 | 카메라 : 985대\n27.129,707 (사우나, 골프연습장,북카페,헬스장 사우나 등)\n어린이놀이터 3,027,14m 151,00ni",
+     "topics": [
+      "community",
+      "dining"
+     ],
+     "key": false
+    },
+    {
+     "text": "마) 소방안전관리자 교육\n바) 화재보험가입\n5) 승강기 및 OOP essssssssseeeeeeeeesenennnsnnssssssseneeneceeeeeeeeseestssmnnnnnenseeseerseetsstessiees 15",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "이 안전관리계획은 단지 내의 공동주택관리법 시행령 제33조제1항 및 동법 시행규칙\n제11조제1항에서 규정하고 있는 공동주택의 부대시설 및 복리시설, 대지, 부속물의 안전\n관리에 대해 적용한다.",
+     "topics": [
+      "rules"
+     ],
+     "key": false
+    },
+    {
+     "text": ": 141,899,36ni (지하1.2,3층)\n주차장\n오수정화조 1일 처리용량 531.35톤(처리방식 : 부패탱크식)",
+     "topics": [
+      "parking"
+     ],
+     "key": false
+    },
+    {
+     "text": "승강기시설 시설대리 전기분야\n보안분야 | 관리실장 | 보안실장 ㅣ 」\n어린이놀이시설 시설실장 건축분야",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "안전관리책임자| |」안전관리책임자| |안전관리책임자| |안전관리책임자| |안전관리책임자\nws ES 전기설비 기계설비 조경시설 방범ㆍ환경\n(박익규) (박익규) (나성주) (이관희) (신준호)",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    },
+    {
+     "text": "안전관리자 안전관리자 안전관리자 안전관리자 안전관리자\nae ES 전기설비 기계설비 조경시설 방범ㆍ환경\n(이준기) (이관희) (정은성) (안용철) (박상민)",
+     "topics": [
+      "safety"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "community",
+    "dining",
+    "finance",
+    "parking",
+    "rules",
+    "safety"
+   ]
+  },
+  {
    "nttId": "3088149",
    "category": "회의결과",
    "title": "11월 회의결과 공고",
@@ -7138,6 +9621,78 @@
     "rules",
     "safety"
    ]
+  },
+  {
+   "nttId": "3087794",
+   "category": "",
+   "title": "2026년 10월분 관리외 수익 및 비용내역",
+   "date": "2026-11-23",
+   "first_file": [
+    [
+     "FILE_000000001982116",
+     "0"
+    ]
+   ],
+   "code": "A13822002",
+   "complex": "잠실동트리지움",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001982116",
+     "fileSn": "0",
+     "name": "2026년 10월 관리외 수익 및 비용내역.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001982116&fileSn=0",
+     "method": "pdf-ocr(1쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(1쪽)"
+   ],
+   "chars": 356,
+   "parser": 2,
+   "snips": [],
+   "agenda": [],
+   "topics": []
+  },
+  {
+   "nttId": "3087792",
+   "category": "",
+   "title": "2026년 10월분 대표회의운영비 지출내역",
+   "date": "2026-11-23",
+   "first_file": [
+    [
+     "FILE_000000001982113",
+     "0"
+    ]
+   ],
+   "code": "A13822002",
+   "complex": "잠실동트리지움",
+   "bbs": "17",
+   "board": "기타공개자료",
+   "kind": "doc",
+   "first_seen": "2026-11-29",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001982113",
+     "fileSn": "0",
+     "name": "2026년 10월 대표회의운영비 지출내역.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001982113&fileSn=0",
+     "method": "pdf-ocr(1쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(1쪽)"
+   ],
+   "chars": 357,
+   "parser": 2,
+   "snips": [],
+   "agenda": [],
+   "topics": []
   },
   {
    "nttId": "3087754",
