@@ -1659,5 +1659,26 @@
   "dong_count": 13,
   "code": "A10020230",
   "use_approval": "2025-12-30"
+ },
+ "응봉대림강변": {
+  "name": "응봉대림강변",
+  "address": "서울 성동구 고산자로 160 관리사사무소",
+  "sido": "서울",
+  "sigungu": "성동구",
+  "households": 1150,
+  "hh_checked": true,
+  "dong_count": 14,
+  "code": "A13376906",
+  "use_approval": "2001-10-26"
+ },
+ "안암래미안": {
+  "name": "안암래미안",
+  "address": "서울시 성북구 고려대로 17가길 64",
+  "sido": "서울시",
+  "sigungu": "성북구",
+  "households": 528,
+  "hh_checked": true,
+  "dong_count": 12,
+  "code": "B11123287"
  }
 }
