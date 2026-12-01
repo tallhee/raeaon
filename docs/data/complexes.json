@@ -793,7 +793,8 @@
   "sigungu": "은평구",
   "households": 209,
   "dong_count": 1,
-  "code": "B11118551"
+  "code": "B11118551",
+  "hh_checked": true
  },
  "오류푸르지오": {
   "name": "오류푸르지오",
@@ -1680,5 +1681,45 @@
   "hh_checked": true,
   "dong_count": 12,
   "code": "B11123287"
+ },
+ "공릉비선": {
+  "name": "공릉비선",
+  "address": "서울시 노원구 화랑로 51길78",
+  "sido": "서울시",
+  "sigungu": "노원구",
+  "households": 700,
+  "hh_checked": true,
+  "dong_count": 7,
+  "code": "B11122428"
+ },
+ "래미안크리시엘관리사무소": {
+  "name": "래미안 크리시엘 아파트 관리사무소",
+  "address": "서울특별시 성북구 종암로 25길 30",
+  "sido": "서울특별시",
+  "sigungu": "성북구",
+  "households": 1168,
+  "hh_checked": true,
+  "dong_count": 17,
+  "code": "B11115741"
+ },
+ "창동주공3단지": {
+  "name": "창동주공3단지",
+  "address": "서울 도봉구 해등로 50 창동 주공 3단지 아파트",
+  "sido": "서울",
+  "sigungu": "도봉구",
+  "households": 2856,
+  "hh_checked": true,
+  "dong_count": 32,
+  "code": "B11124444",
+  "use_approval": "1990-09-06"
+ },
+ "디에이치반포라클라스": {
+  "name": "디에이치반포라클라스",
+  "address": "서울특별시 서초구 서초중앙로 206 104동 지하 1층 생활지원센터",
+  "sido": "서울특별시",
+  "sigungu": "서초구",
+  "code": "A10024254",
+  "households": 848,
+  "use_approval": "2021-06-04"
  }
 }
