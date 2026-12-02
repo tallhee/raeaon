@@ -126,7 +126,12 @@
   "name": "흑석자이",
   "sigungu": "",
   "code": "A10023350",
-  "use_approval": "2023-02-27"
+  "use_approval": "2023-02-27",
+  "address": "서울동작구서달로90",
+  "sido": "서울동작구서달로90",
+  "households": 1772,
+  "hh_checked": true,
+  "dong_count": 26
  },
  "래미안원페를라": {
   "name": "래미안 원페를라",
@@ -1458,7 +1463,8 @@
   "name": "한화포레나미아아파트",
   "address": "서울특별시 강북구 솔샘로53길 21 관리사무소",
   "sido": "서울특별시",
-  "sigungu": "강북구"
+  "sigungu": "강북구",
+  "code": "A10020346"
  },
  "상계조합대림": {
   "name": "상계조합대림",
@@ -1721,5 +1727,16 @@
   "code": "A10024254",
   "households": 848,
   "use_approval": "2021-06-04"
+ },
+ "마포프레스티지자이": {
+  "name": "마포프레스티지자이아파트",
+  "address": "서울 마포구 대흥로 24길 24",
+  "sido": "서울",
+  "sigungu": "마포구",
+  "households": 1694,
+  "hh_checked": true,
+  "dong_count": 18,
+  "code": "A10024347",
+  "use_approval": "2021-12-30"
  }
 }
