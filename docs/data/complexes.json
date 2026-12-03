@@ -1738,5 +1738,16 @@
   "dong_count": 18,
   "code": "A10024347",
   "use_approval": "2021-12-30"
+ },
+ "디에이치방배": {
+  "name": "디에이치방배",
+  "address": "서울특별시 서초구 서초대로 50",
+  "sido": "서울특별시",
+  "sigungu": "서초구",
+  "households": 3064,
+  "hh_checked": true,
+  "dong_count": 29,
+  "code": "A10019911",
+  "use_approval": "2026-08-14"
  }
 }
