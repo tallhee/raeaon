@@ -1749,5 +1749,15 @@
   "dong_count": 29,
   "code": "A10019911",
   "use_approval": "2026-08-14"
+ },
+ "연희파크푸르지오": {
+  "name": "연희파크푸르지오 아파트",
+  "address": "서울시 서대문구 홍제천로 136",
+  "sido": "서울시",
+  "sigungu": "서대문구",
+  "households": 396,
+  "hh_checked": true,
+  "dong_count": 5,
+  "code": "A10025822"
  }
 }
