@@ -1759,5 +1759,15 @@
   "hh_checked": true,
   "dong_count": 5,
   "code": "A10025822"
+ },
+ "염창동아3차": {
+  "name": "염창동아3차",
+  "address": "서울시 강서구 양천로731",
+  "sido": "서울시",
+  "sigungu": "강서구",
+  "households": 570,
+  "hh_checked": true,
+  "dong_count": 8,
+  "code": "B11119100"
  }
 }

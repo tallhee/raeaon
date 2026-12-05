@@ -1,28 +1,28 @@
 {
- "ran_at": "2026-12-04T19:42+09:00",
+ "ran_at": "2026-12-05T11:56+09:00",
  "steps": {
   "targets": {
    "ok": true,
    "complexes": 91,
-   "bids": 0,
-   "contracts": 4168,
+   "bids": 110,
+   "contracts": 4185,
    "errors": []
   },
   "search": {
    "ok": true,
    "keywords": 29,
-   "found": 281,
-   "matched": 147,
+   "found": 375,
+   "matched": 250,
    "errors": []
   },
   "detail": {
    "ok": true,
-   "new": 3,
+   "new": 4,
    "errors": 0
   }
  },
  "complex_errors": [
-  "B11125317: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
+  "B11125317: /cmmn/selectKapt.do 요청 실패: Remote end closed connection without response",
   "B11126428: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
   "B11119955: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
   "B11123601: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error"
@@ -30,7 +30,7 @@
  "stopped": "K-apt 응답이 연속 5회 실패 — 잠시 후 다시 시도 (HTTP Error 500: Internal Server Error)",
  "complete": false,
  "totals": {
-  "notices": 784,
-  "complexes": 197
+  "notices": 788,
+  "complexes": 198
  }
 }
