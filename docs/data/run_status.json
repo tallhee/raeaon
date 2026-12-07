@@ -1,18 +1,18 @@
 {
- "ran_at": "2026-12-06T11:28+09:00",
+ "ran_at": "2026-12-07T11:41+09:00",
  "steps": {
   "targets": {
    "ok": true,
    "complexes": 91,
-   "bids": 106,
-   "contracts": 4185,
+   "bids": 101,
+   "contracts": 4188,
    "errors": []
   },
   "search": {
    "ok": true,
    "keywords": 29,
-   "found": 371,
-   "matched": 247,
+   "found": 365,
+   "matched": 242,
    "errors": []
   },
   "detail": {
