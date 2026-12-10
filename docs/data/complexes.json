@@ -992,7 +992,11 @@
   "sigungu": "서초구",
   "households": 1446,
   "code": "A10024240",
-  "use_approval": "2021-06-29"
+  "use_approval": "2021-06-29",
+  "address": "서울시 서초구 효령로 391",
+  "sido": "서울시",
+  "hh_checked": true,
+  "dong_count": 9
  },
  "송파시그니처롯데캐슬": {
   "name": "송파 시그니처 롯데캐슬아파트",
@@ -1769,5 +1773,48 @@
   "hh_checked": true,
   "dong_count": 8,
   "code": "B11119100"
+ },
+ "중화한신": {
+  "name": "중화한신아파트",
+  "address": "서울 중랑구 동일로 752 관리사무소",
+  "sido": "서울",
+  "sigungu": "중랑구",
+  "households": 1544,
+  "hh_checked": true,
+  "dong_count": 9,
+  "code": "A13187702",
+  "use_approval": "1997-10-11"
+ },
+ "중앙하이츠": {
+  "name": "중앙하이츠",
+  "address": "서울시 중랑구 봉화산로 56길 145-1",
+  "sido": "서울시",
+  "sigungu": "중랑구",
+  "households": 704,
+  "hh_checked": true,
+  "dong_count": 5,
+  "code": "B11126070"
+ },
+ "사가정센트럴아이파크": {
+  "name": "사가정 센트럴 아이파크 아파트",
+  "address": "서울특별시 중랑구 동일로92길 40",
+  "sido": "서울특별시",
+  "sigungu": "중랑구",
+  "households": 1505,
+  "hh_checked": true,
+  "dong_count": 11,
+  "code": "A10024741",
+  "use_approval": "2020-07-30"
+ },
+ "이문아이파크자이3단지": {
+  "name": "이문아이파크자이 3단지",
+  "address": "서울특별시 중랑구 용마산로 472 가-201",
+  "sido": "서울특별시",
+  "sigungu": "동대문구",
+  "households": 4169,
+  "hh_checked": true,
+  "dong_count": 7,
+  "code": "A10020006",
+  "use_approval": "2025-11-27"
  }
 }
