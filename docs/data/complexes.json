@@ -1823,5 +1823,15 @@
   "sido": "서울",
   "sigungu": "마포구",
   "code": "A12179005"
+ },
+ "SK허브진주상복합": {
+  "name": "SK허브진주상복합아파트",
+  "address": "서울시 강동구 천호대로1092 SK허브진 관리사무소 (성내동, SK허브진 관리사무소)",
+  "sido": "서울시",
+  "sigungu": "강동구",
+  "households": 325,
+  "hh_checked": true,
+  "dong_count": 1,
+  "code": "B11118802"
  }
 }
