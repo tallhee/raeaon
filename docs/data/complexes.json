@@ -1833,5 +1833,22 @@
   "hh_checked": true,
   "dong_count": 1,
   "code": "B11118802"
+ },
+ "DMC롯데캐슬더퍼스트": {
+  "name": "DMC롯데캐슬더퍼스트",
+  "address": "서울시 은평구 수색로 300",
+  "sido": "서울시",
+  "sigungu": "은평구",
+  "households": 1192,
+  "hh_checked": true,
+  "dong_count": 15,
+  "code": "A10024828"
+ },
+ "금천시흥벽산1단지": {
+  "name": "금천시흥벽산1단지아파트",
+  "code": "A15303002",
+  "households": 1772,
+  "use_approval": "2000-02-16",
+  "sigungu": "금천구"
  }
 }
