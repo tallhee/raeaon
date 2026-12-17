@@ -46,6 +46,23 @@
     "as_of": "2026-09-22",
     "checked": null,
     "auto_run": "2026-12-17"
+   },
+   "parking": {
+    "visitor_fee": "제2호 간어 os 주차시간은 세대별 월 무료방문시간 100시간에서 반대없음",
+    "per_unit_by_area": null,
+    "public_facility_users_allowed": null,
+    "sources": [
+     {
+      "text": "회의결과: 제2호 간어 os 주차시간은 세대별 월 무료방문시간 100시간에서 반대없 (2026-11-23)",
+      "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261123&physical=959EA6893182432AA03EFF1B22B5C040.jpg&contentType=image/jpeg",
+      "code": "A10023875",
+      "bbs": "02",
+      "post": "제3기 입주자대표회의 정기회의 회의록 결과공개 (8차)"
+     }
+    ],
+    "as_of": "2026-11-23",
+    "checked": null,
+    "auto_run": "2026-12-17"
    }
   },
   {
@@ -3082,6 +3099,23 @@
      }
     ],
     "as_of": "2026-03-18",
+    "checked": null,
+    "auto_run": "2026-12-17"
+   },
+   "community": {
+    "hours": null,
+    "fee": "세대당 월20회 무료 | AB 시 1회당 1,000원 / 세대당 월10회 무료 ㅣ초과 시 1회당 2.500원",
+    "entry_limit": "세대당 월20회 무료 | AB 시 1회당 1,000원 / 세대당 월10회 무료 ㅣ초과 시 1회당 2.500원",
+    "sources": [
+     {
+      "text": "회의결과: 1. 커뮤니티센터 앞 경사로 설치의 HAS 현장 여건 및 설치 방식등 (2026-12-15)",
+      "url": "https://openapt.seoul.go.kr/utl/web/imageSrc.do?path=20261215&physical=5383746D91FD4CCA8A09C5434F5073F7.png&contentType=image/png",
+      "code": "A10020570",
+      "bbs": "02",
+      "post": "[입]2026-050호 제1기 입주자대표회의 회의결과 공고(19차)"
+     }
+    ],
+    "as_of": "2026-12-15",
     "checked": null,
     "auto_run": "2026-12-17"
    }
