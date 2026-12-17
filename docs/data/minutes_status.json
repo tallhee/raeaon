@@ -1,220 +1,88 @@
 {
- "ran_at": "2026-12-17T19:30+09:00",
+ "ran_at": "2026-12-18T01:55+09:00",
  "complexes": {
-  "e편한세상 영등포 아델포레": {
-   "listed": 137,
-   "new": 55,
-   "done": 8,
-   "errors": []
-  },
-  "서교동 효성해링턴타워": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "흑석자이": {
-   "listed": 277,
-   "new": 131,
-   "done": 36,
-   "errors": []
-  },
-  "월계센트럴아이파크아파트": {
-   "listed": 64,
-   "new": 25,
-   "done": 10,
-   "errors": []
-  },
-  "리버센 SK VIEW 롯데캐슬 아파트": {
-   "listed": 143,
-   "new": 63,
-   "done": 13,
-   "errors": []
-  },
-  "강동헤리티지자이": {
-   "listed": 44,
-   "new": 1,
-   "done": 1,
-   "errors": []
-  },
-  "고덕 아르테온 아파트": {
-   "listed": 47,
-   "new": 1,
-   "done": 1,
-   "errors": []
-  },
-  "고덕롯데캐슬베네루체": {
-   "listed": 50,
-   "new": 2,
-   "done": 2,
-   "errors": []
-  },
-  "고덕센트럴 아이파크": {
-   "listed": 46,
-   "new": 2,
-   "done": 2,
-   "errors": []
-  },
-  "고덕자이 아파트": {
-   "listed": 45,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "이편한세상 송파파크센트럴": {
-   "listed": 74,
-   "new": 2,
-   "done": 2,
-   "errors": []
-  },
-  "포레나송파": {
-   "listed": 53,
-   "new": 1,
-   "done": 1,
-   "errors": []
-  },
-  "위례포레샤인아파트": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "목동 센트럴 아이파크위브 아파트": {
-   "listed": 55,
-   "new": 2,
-   "done": 2,
-   "errors": []
-  },
-  "용산 베르디움 프렌즈": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "마포더클래시": {
-   "listed": 50,
-   "new": 1,
-   "done": 1,
-   "errors": []
-  },
-  "청량리역 롯데캐슬 SKY-L65": {
-   "listed": 51,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "꿈의숲아이파크아파트": {
-   "listed": 49,
-   "new": 3,
-   "done": 3,
-   "errors": []
-  },
-  "보라매 sk뷰": {
-   "listed": 63,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "포레나노원 아파트": {
-   "listed": 44,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "LH서울양원1단지": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "잠실래미안아이파크": {
-   "listed": 43,
-   "new": 3,
-   "done": 3,
-   "errors": []
-  },
   "잠실르엘": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 42,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "원페를라": {
-   "listed": 0,
+   "listed": 40,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "원펜타스": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 37,
+   "new": 6,
+   "done": 6,
    "errors": []
   },
   "잠실레이크팰리스": {
-   "listed": 0,
+   "listed": 42,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "잠실동트리지움": {
-   "listed": 0,
+   "listed": 69,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "청담르엘": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 62,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "청담자이": {
-   "listed": 0,
+   "listed": 45,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "디에이치방배": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 5,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "서초그랑자이": {
-   "listed": 0,
+   "listed": 69,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "래미안리더스원": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 56,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "래미안힐스테이트 고덕": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 43,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "송파 시그니처 롯데캐슬아파트": {
-   "listed": 0,
+   "listed": 52,
    "new": 0,
    "done": 0,
    "errors": []
   },
   "힐스테이트 e편한세상 문정아파트": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 42,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "래미안퍼스티지": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 45,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "반포경남": {
@@ -224,21 +92,21 @@
    "errors": []
   },
   "반포래미안트리니원": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 9,
+   "new": 2,
+   "done": 2,
    "errors": []
   },
   "반포리체": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 47,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "반포미도아파트": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 59,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "반포본동아파트": {
@@ -248,15 +116,15 @@
    "errors": []
   },
   "반포자이": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 43,
+   "new": 1,
+   "done": 1,
    "errors": []
   },
   "원베일리": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
+   "listed": 40,
+   "new": 2,
+   "done": 2,
    "errors": []
   },
   "파크리오": {
@@ -349,19 +217,7 @@
    "done": 0,
    "errors": []
   },
-  "롯데캐슬클라시아": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "힐스테이트클래시안아파트": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "태릉해링턴플레이스": {
+  "녹번역e편한세상캐슬": {
    "listed": 0,
    "new": 0,
    "done": 0,
@@ -373,13 +229,25 @@
    "done": 0,
    "errors": []
   },
+  "힐스테이트클래시안아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "롯데캐슬클라시아": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
   "사가정 센트럴 아이파크 아파트": {
    "listed": 0,
    "new": 0,
    "done": 0,
    "errors": []
   },
-  "녹번역e편한세상캐슬": {
+  "태릉해링턴플레이스": {
    "listed": 0,
    "new": 0,
    "done": 0,
@@ -499,13 +367,7 @@
    "done": 0,
    "errors": []
   },
-  "마곡엠밸리9단지": {
-   "listed": 0,
-   "new": 0,
-   "done": 0,
-   "errors": []
-  },
-  "홍제역 해링턴플레이스아파트": {
+  "마포프레스티지자이아파트": {
    "listed": 0,
    "new": 0,
    "done": 0,
@@ -523,13 +385,19 @@
    "done": 0,
    "errors": []
   },
-  "마포프레스티지자이아파트": {
+  "힐스테이트뉴포레": {
    "listed": 0,
    "new": 0,
    "done": 0,
    "errors": []
   },
-  "힐스테이트뉴포레": {
+  "홍제역 해링턴플레이스아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "마곡엠밸리9단지": {
    "listed": 0,
    "new": 0,
    "done": 0,
@@ -538,19 +406,19 @@
   "반포센트럴자이아파트": {
    "listed": 0,
    "new": 0,
-   "done": 1,
+   "done": 2,
    "errors": []
   },
   "신반포자이아파트": {
    "listed": 0,
    "new": 0,
-   "done": 1,
+   "done": 0,
    "errors": []
   },
   "래미안서초에스티지에스아파트": {
    "listed": 0,
    "new": 0,
-   "done": 6,
+   "done": 0,
    "errors": []
   },
   "원에디션강남": {
@@ -562,13 +430,13 @@
   "개포더샵트리에": {
    "listed": 0,
    "new": 0,
-   "done": 0,
+   "done": 4,
    "errors": []
   },
   "디에이치퍼스티어아이파크": {
    "listed": 0,
    "new": 0,
-   "done": 1,
+   "done": 3,
    "errors": []
   },
   "강동리버스트 8단지": {
@@ -580,7 +448,7 @@
   "강동리엔파크 14단지 아파트": {
    "listed": 0,
    "new": 0,
-   "done": 1,
+   "done": 0,
    "errors": []
   },
   "래미안강동팰리스": {
@@ -604,7 +472,7 @@
   "위례포레샤인18단지": {
    "listed": 0,
    "new": 0,
-   "done": 0,
+   "done": 2,
    "errors": []
   },
   "송파레미니스2단지": {
@@ -616,6 +484,36 @@
   "장위자이레디언트": {
    "listed": 0,
    "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "월계센트럴아이파크아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 3,
+   "errors": []
+  },
+  "강서금호어울림퍼스티어": {
+   "listed": 0,
+   "new": 0,
+   "done": 5,
+   "errors": []
+  },
+  "DMC파인시티자이": {
+   "listed": 0,
+   "new": 0,
+   "done": 1,
+   "errors": []
+  },
+  "롯데캐슬이스트폴 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "용산원효루미니": {
+   "listed": 0,
+   "new": 0,
    "done": 1,
    "errors": []
   },
@@ -625,22 +523,16 @@
    "done": 0,
    "errors": []
   },
-  "DMC파인시티자이": {
-   "listed": 0,
-   "new": 0,
-   "done": 6,
-   "errors": []
-  },
-  "강서금호어울림퍼스티어": {
-   "listed": 0,
-   "new": 0,
-   "done": 2,
-   "errors": []
-  },
-  "롯데캐슬이스트폴 아파트": {
+  "서울숲아이파크리버포레": {
    "listed": 0,
    "new": 0,
    "done": 0,
+   "errors": []
+  },
+  "DMC센트럴자이": {
+   "listed": 0,
+   "new": 0,
+   "done": 1,
    "errors": []
   },
   "휘경자이디센시아": {
@@ -649,34 +541,142 @@
    "done": 1,
    "errors": []
   },
-  "서울숲아이파크리버포레": {
+  "래미안루센티아 아파트": {
    "listed": 0,
    "new": 0,
-   "done": 1,
-   "errors": []
-  },
-  "DMC센트럴자이": {
-   "listed": 0,
-   "new": 0,
-   "done": 4,
+   "done": 3,
    "errors": []
   },
   "힐스테이트세운센트럴2단지": {
    "listed": 0,
    "new": 0,
-   "done": 0,
+   "done": 3,
    "errors": []
   },
-  "용산원효루미니": {
+  "서교동 효성해링턴타워": {
    "listed": 0,
    "new": 0,
    "done": 0,
    "errors": []
   },
-  "래미안루센티아 아파트": {
+  "잠실래미안아이파크": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "강동헤리티지자이": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "고덕 아르테온 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "고덕롯데캐슬베네루체": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "고덕센트럴 아이파크": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "고덕자이 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "이편한세상 송파파크센트럴": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "포레나송파": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "위례포레샤인아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "LH서울양원1단지": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "보라매 sk뷰": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "흑석자이": {
+   "listed": 0,
+   "new": 0,
+   "done": 2,
+   "errors": []
+  },
+  "리버센 SK VIEW 롯데캐슬 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "e편한세상 영등포 아델포레": {
    "listed": 0,
    "new": 0,
    "done": 4,
+   "errors": []
+  },
+  "포레나노원 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "꿈의숲아이파크아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "용산 베르디움 프렌즈": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "마포더클래시": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "청량리역 롯데캐슬 SKY-L65": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
+   "errors": []
+  },
+  "목동 센트럴 아이파크위브 아파트": {
+   "listed": 0,
+   "new": 0,
+   "done": 0,
    "errors": []
   }
  },
@@ -688,10 +688,10 @@
  },
  "stopped": "시간 예산 소진 — 다음 실행에서 이어서 수집",
  "totals": {
-  "posts": 7441,
-  "done": 6077,
-  "pending": 1353,
-  "agenda_items": 21064,
-  "docs": 1046
+  "posts": 7461,
+  "done": 6136,
+  "pending": 1314,
+  "agenda_items": 21262,
+  "docs": 1069
  }
 }
