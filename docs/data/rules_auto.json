@@ -197,19 +197,19 @@
     "auto_run": "2026-12-17"
    },
    "community": {
-    "hours": null,
+    "hours": "0주말일평균 주문이 50% 증가되어 주말 파트타임(13:00~18:00;을 구인하기로 의결함.",
     "fee": null,
-    "entry_limit": "헬스장 20회/월 30회/월 세대당 / 사우나 12회/월 15회/월 세대당",
+    "entry_limit": null,
     "sources": [
      {
-      "text": "회의결과: 2)커뮤니티센터 SAAS 일부 개정 논의 건(일부 이용료 인하) (2026-09-17)",
-      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001929943&fileSn=2",
+      "text": "회의결과: 2. 커뮤니티센터 카페 주말파트타임 직원 채용의 건(5명 찬성) (2026-12-17)",
+      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000002005846&fileSn=3",
       "code": "A10022525",
       "bbs": "02",
-      "post": "제1기 입주자대표회의 제22차 회의결과 안내"
+      "post": "제1기 제25차 입주자자대표회 결과 및 내부감사 보고서 안내"
      }
     ],
-    "as_of": "2026-09-17",
+    "as_of": "2026-12-17",
     "checked": null,
     "auto_run": "2026-12-17"
    }
@@ -3274,6 +3274,23 @@
    "sigungu": "영등포구",
    "households": 1506,
    "auto": true,
+   "allowance": {
+    "attend": "회의 출석수당 : 1회5만 원(월10만 원을 초과 할 수 없다)",
+    "chair": "회장 직책수당 : 매월 50만 원",
+    "others": "감사 직책수당 : 매월 1인당 20만 원",
+    "sources": [
+     {
+      "text": "힐스테이트 클래시안 관리규약 - 제1차 개정본 운영비 조항 (2026-12-17)",
+      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000002005314&fileSn=0",
+      "code": "A10024615",
+      "bbs": "09",
+      "post": "힐스테이트 클래시안 관리규약 - 제1차 개정본"
+     }
+    ],
+    "as_of": "2026-12-17",
+    "checked": null,
+    "auto_run": "2026-12-17"
+   },
    "parking": {
     "visitor_fee": null,
     "per_unit_by_area": null,
