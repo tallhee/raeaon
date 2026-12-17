@@ -2,7 +2,7 @@
  "홍제역해링턴플레이스": {
   "name": "홍제역 해링턴플레이스아파트",
   "sigungu": "서대문구",
-  "households": 1116,
+  "households": 1156,
   "code": "A10023959",
   "use_approval": "2024-03-27",
   "address": "서울시 서대문구 세무서8길 30",
@@ -21,7 +21,7 @@
  "꿈의숲해링턴플레이스": {
   "name": "꿈의숲 해링턴 플레이스 아파트",
   "sigungu": "강북구",
-  "households": 1028,
+  "households": 1046,
   "code": "A10025241",
   "use_approval": "2019-09-27",
   "address": "서울시 강북구 오현로 45",
@@ -38,7 +38,7 @@
  "래미안에스티움": {
   "name": "래미안에스티움",
   "sigungu": "영등포구",
-  "households": 1722,
+  "households": 1930,
   "code": "A10027073",
   "use_approval": "2017-04-12"
  },
@@ -61,16 +61,18 @@
  },
  "트리마제": {
   "name": "트리마제",
-  "sigungu": "",
+  "sigungu": "성동구",
   "code": "A10026988",
-  "use_approval": "2017-05-29"
+  "use_approval": "2017-05-29",
+  "households": 1014
  },
  "구일우성": {
   "name": "구일우성아파트",
-  "sigungu": "",
-  "households": 829,
+  "sigungu": "구로구",
+  "households": 1028,
   "dong_count": 10,
-  "code": "B11125317"
+  "code": "B11125317",
+  "use_approval": "1998-05-16"
  },
  "꿈의숲한신더휴": {
   "name": "꿈의숲 한신더휴 아파트",
@@ -124,7 +126,7 @@
  },
  "흑석자이": {
   "name": "흑석자이",
-  "sigungu": "",
+  "sigungu": "동작구",
   "code": "A10023350",
   "use_approval": "2023-02-27",
   "address": "서울동작구서달로90",
@@ -150,7 +152,8 @@
   "sido": "서울특별시",
   "sigungu": "동대문구",
   "code": "A10020919",
-  "use_approval": "2025-01-03"
+  "use_approval": "2025-01-03",
+  "households": 3069
  },
  "올림픽파크포레온": {
   "name": "올림픽파크포레온",
@@ -198,7 +201,7 @@
   "address": "서울 강동구 양재대로 1650 래미안 솔베뉴 관리사무소",
   "sido": "서울",
   "sigungu": "강동구",
-  "households": 1900,
+  "households": 1912,
   "dong_count": 13,
   "code": "A10025415",
   "use_approval": "2019-06-24",
@@ -208,7 +211,8 @@
   "name": "이편한세상 강동 프레스티지원",
   "address": "서울특별시 강동구 올림픽로78길 37 관리사무소",
   "sido": "서울특별시",
-  "sigungu": "강동구"
+  "sigungu": "강동구",
+  "use_approval": "2026-01-22"
  },
  "마포아이파크포레": {
   "name": "마포 아이파크 포레 아파트",
@@ -219,14 +223,14 @@
  "래미안길음센터피스": {
   "name": "래미안길음센터피스",
   "sigungu": "성북구",
-  "households": 2352,
+  "households": 2401,
   "code": "A10025638",
   "use_approval": "2019-11-29"
  },
  "개포상록스타힐스": {
   "name": "개포상록스타힐스",
   "sigungu": "강남구",
-  "households": 1703,
+  "households": 3216,
   "code": "A10023547",
   "use_approval": "2022-10-31",
   "hh_checked": true,
@@ -249,7 +253,7 @@
  "신정이펜하우스3단지": {
   "name": "신정이펜하우스3단지",
   "sigungu": "양천구",
-  "households": 1339,
+  "households": 1441,
   "code": "A15879502",
   "use_approval": "2011-06-24"
  },
@@ -267,7 +271,7 @@
  "상계주공6단지": {
   "name": "상계주공6단지",
   "sigungu": "노원구",
-  "households": 2646,
+  "households": 4744,
   "code": "A13920707",
   "use_approval": "1988-05-13"
  },
@@ -276,7 +280,7 @@
   "address": "서울 강북구 삼양로27길 19 관리사무소",
   "sido": "서울",
   "sigungu": "강북구",
-  "households": 1330,
+  "households": 1522,
   "dong_count": 22,
   "code": "A14272308",
   "use_approval": "2010-05-28"
@@ -294,9 +298,10 @@
  },
  "중계건영3차": {
   "name": "중계건영3차",
-  "sigungu": "",
+  "sigungu": "노원구",
   "code": "A13986013",
-  "use_approval": "1995-12-30"
+  "use_approval": "1995-12-30",
+  "households": 1896
  },
  "양재동청년주택-호반써밋양재": {
   "name": "양재동청년주택-호반써밋양재",
@@ -321,7 +326,7 @@
  "DMC래미안클라시스": {
   "name": "DMC래미안클라시스(분양)",
   "sigungu": "서대문구",
-  "households": 1114,
+  "households": 1379,
   "code": "A12012202",
   "use_approval": "2000-12-15"
  },
@@ -347,7 +352,7 @@
  "가양4단지": {
   "name": "가양4단지",
   "sigungu": "강서구",
-  "households": 1998,
+  "households": 2233,
   "code": "A15780705",
   "use_approval": "1992-11-30"
  },
@@ -366,7 +371,7 @@
  "금천롯데캐슬골드파크1차": {
   "name": "금천롯데캐슬골드파크1차아파트",
   "sigungu": "금천구",
-  "households": 1743,
+  "households": 1848,
   "code": "A10027188",
   "use_approval": "2016-11-30"
  },
@@ -375,21 +380,22 @@
   "address": "서울 강북구 삼양로19길 113 관리사무소",
   "sido": "서울",
   "sigungu": "강북구",
-  "households": 1344,
+  "households": 1669,
   "dong_count": 20,
   "code": "A14210002",
   "use_approval": "2003-12-30"
  },
  "리버센SKVIEW롯데캐슬": {
   "name": "리버센 SK VIEW 롯데캐슬 아파트",
-  "sigungu": "",
+  "sigungu": "중랑구",
   "code": "A10020555",
-  "use_approval": "2025-06-12"
+  "use_approval": "2025-06-12",
+  "households": 1055
  },
  "장안현대홈타운": {
   "name": "장안현대홈타운",
   "sigungu": "동대문구",
-  "households": 2182,
+  "households": 2757,
   "code": "A13010006",
   "use_approval": "2003-10-28"
  },
@@ -406,7 +412,7 @@
  "번동주공5단지": {
   "name": "번동주공5단지",
   "sigungu": "강북구",
-  "households": 1123,
+  "households": 1423,
   "code": "A14286203",
   "use_approval": "1991-05-13"
  },
@@ -426,14 +432,14 @@
  "금천롯데캐슬골드파크3차": {
   "name": "금천롯데캐슬골드파크3차아파트",
   "sigungu": "금천구",
-  "households": 1236,
+  "households": 1976,
   "code": "A10025946",
   "use_approval": "2018-10-30"
  },
  "영등포푸르지오": {
   "name": "영등포푸르지오",
   "sigungu": "영등포구",
-  "households": 2462,
+  "households": 4924,
   "code": "A15003002",
   "use_approval": "2002-05-31"
  },
@@ -459,7 +465,7 @@
  "마곡엠밸리6단지": {
   "name": "마곡엠밸리6단지",
   "sigungu": "강서구",
-  "households": 1466,
+  "households": 2257,
   "code": "A15721006",
   "use_approval": "2014-06-12"
  },
@@ -479,7 +485,7 @@
  "용산센트럴파크": {
   "name": "용산센트럴파크",
   "sigungu": "용산구",
-  "households": 1334,
+  "households": 1528,
   "code": "A10024691",
   "use_approval": "2020-08-20",
   "address": "서울 용산구 한강로3가 63-70",
@@ -489,9 +495,10 @@
  },
  "신내엘지쌍용": {
   "name": "신내엘지쌍용",
-  "sigungu": "",
+  "sigungu": "중랑구",
   "code": "A13186305",
-  "use_approval": "1996-03-27"
+  "use_approval": "1996-03-27",
+  "households": 1716
  },
  "등촌주공9단지": {
   "name": "등촌주공9단지",
@@ -503,7 +510,7 @@
  "도원삼성래미안": {
   "name": "도원삼성래미안",
   "sigungu": "용산구",
-  "households": 1458,
+  "households": 1844,
   "dong_count": 15,
   "code": "A14007002",
   "use_approval": "2001-08-03"
@@ -511,14 +518,14 @@
  "번동주공3단지": {
   "name": "번동주공3단지",
   "sigungu": "강북구",
-  "households": 1560,
+  "households": 1620,
   "code": "A14276311",
   "use_approval": "1990-11-09"
  },
  "번동주공2단지": {
   "name": "번동주공2단지",
   "sigungu": "강북구",
-  "households": 1766,
+  "households": 1946,
   "code": "A14206310",
   "use_approval": "1991-05-18"
  },
@@ -555,7 +562,7 @@
   "address": "서울시 송파구 올림픽로 99(잠실동, 잠실엘스)",
   "sido": "서울시",
   "sigungu": "송파구",
-  "households": 5678,
+  "households": 6164,
   "dong_count": 72,
   "code": "B11127799",
   "use_approval": "2008-09-30",
@@ -697,7 +704,9 @@
   "address": "서울특별시 송파구 충민로4길 6 관리사무소",
   "sido": "서울특별시",
   "sigungu": "송파구",
-  "code": "B11120499"
+  "code": "B11120499",
+  "households": 1026,
+  "use_approval": "2008-10-20"
  },
  "문래두산위브": {
   "name": "문래두산위브",
@@ -710,7 +719,9 @@
   "address": "서울 마포구 상암산로1길 92 상암월드컵파크7단지관리실",
   "sido": "서울",
   "sigungu": "마포구",
-  "code": "A12127005"
+  "code": "A12127005",
+  "households": 1466,
+  "use_approval": "2005-06-02"
  },
  "송천센트레빌": {
   "name": "송천센트레빌",
@@ -768,9 +779,10 @@
  },
  "강일리버파크9단지": {
   "name": "강일리버파크9단지",
-  "sigungu": "",
+  "sigungu": "강동구",
   "code": "A13410007",
-  "use_approval": "2009-04-06"
+  "use_approval": "2009-04-06",
+  "households": 1051
  },
  "임광관악파크": {
   "name": "임광관악파크",
@@ -786,7 +798,7 @@
   "address": "서울 동작구 상도로30길 40 상도2차두산위브트레지움아파트 관리사무소",
   "sido": "서울",
   "sigungu": "동작구",
-  "households": 582,
+  "households": 1037,
   "dong_count": 6,
   "code": "A10027633",
   "use_approval": "2016-01-27"
@@ -818,9 +830,10 @@
  },
  "성수쌍용": {
   "name": "성수쌍용",
-  "sigungu": "",
+  "sigungu": "성동구",
   "code": "A13372102",
-  "use_approval": "1997-10-07"
+  "use_approval": "1997-10-07",
+  "households": 1102
  },
  "역삼럭키": {
   "name": "역삼럭키",
@@ -828,7 +841,7 @@
   "sido": "서울",
   "sigungu": "강남구",
   "code": "A13585804",
-  "households": 1094,
+  "households": 1514,
   "use_approval": "1995-12-28"
  },
  "도봉한신": {
@@ -836,7 +849,7 @@
   "address": "서울시 도봉구 마들로 859-19",
   "sido": "서울시",
   "sigungu": "도봉구",
-  "households": 2678,
+  "households": 5356,
   "dong_count": 25,
   "code": "B11118392",
   "use_approval": "1995-09-30",
@@ -881,9 +894,10 @@
  },
  "월계센트럴아이파크": {
   "name": "월계센트럴아이파크아파트",
-  "sigungu": "",
+  "sigungu": "노원구",
   "code": "A10025097",
-  "use_approval": "2020-01-30"
+  "use_approval": "2020-01-30",
+  "households": 1422
  },
  "송파레이크힐": {
   "name": "송파레이크힐아파트",
@@ -949,7 +963,7 @@
   "address": "서울 송파구 올림픽로 135(리센츠아파트)",
   "sido": "서울",
   "sigungu": "송파구",
-  "households": 5563,
+  "households": 6293,
   "dong_count": 65,
   "code": "B11122664",
   "use_approval": "2008-07-31"
@@ -1075,7 +1089,7 @@
  "강동리버스트7단지": {
   "name": "강동 리버스트 7단지 아파트",
   "sigungu": "강동구",
-  "households": 1025,
+  "households": 1702,
   "code": "A10024421",
   "use_approval": "2021-02-23",
   "address": "서울시 강동구 아리수로 93가길 70",
@@ -1086,7 +1100,7 @@
  "녹번역e편한세상캐슬": {
   "name": "녹번역e편한세상캐슬",
   "sigungu": "은평구",
-  "households": 2569,
+  "households": 2611,
   "dong_count": 32,
   "code": "A10024831",
   "use_approval": "2021-05-27"
@@ -1094,7 +1108,7 @@
  "힐스테이트뉴포레": {
   "name": "힐스테이트뉴포레",
   "sigungu": "관악구",
-  "households": 1143,
+  "households": 1279,
   "code": "A10023661",
   "use_approval": "2022-08-29",
   "address": "서울특별시 관악구 조원로 25",
@@ -1118,7 +1132,7 @@
   "address": "서울시 마포구 신촌로28길50, 28길8",
   "sido": "서울시",
   "sigungu": "마포구",
-  "households": 1419,
+  "households": 1811,
   "dong_count": 17,
   "code": "B11117444",
   "use_approval": "2022-11-29"
@@ -1136,7 +1150,7 @@
  "태릉해링턴플레이스": {
   "name": "태릉해링턴플레이스",
   "sigungu": "노원구",
-  "households": 1308,
+  "households": 2175,
   "code": "A10023991",
   "use_approval": "2022-01-18"
  },
@@ -1154,7 +1168,7 @@
  "롯데캐슬클라시아": {
   "name": "롯데캐슬클라시아",
   "sigungu": "성북구",
-  "households": 2033,
+  "households": 2111,
   "code": "A10023926",
   "use_approval": "2022-01-27",
   "address": "서울시 성북구 숭인로8길 80",
@@ -1165,7 +1179,7 @@
  "방배아트자이": {
   "name": "방배아트자이",
   "sigungu": "서초구",
-  "households": 353,
+  "households": 398,
   "code": "A10025927",
   "use_approval": "2018-10-29",
   "address": "서울시 서초구 명달로 9길 57",
@@ -1187,7 +1201,7 @@
  "힐스테이트신촌": {
   "name": "힐스테이트신촌",
   "sigungu": "서대문구",
-  "households": 1252,
+  "households": 1286,
   "code": "A10024719",
   "use_approval": "2020-08-04"
  },
@@ -1215,10 +1229,11 @@
   "address": "서울시 서대문구 이화여대8길 62",
   "sido": "서울시",
   "sigungu": "서대문구",
-  "households": 956,
+  "households": 1912,
   "dong_count": 6,
   "code": "B11126625",
-  "hh_checked": true
+  "hh_checked": true,
+  "use_approval": "1999-03-03"
  },
  "북한산더샵": {
   "name": "북한산 더샵",
@@ -1246,7 +1261,7 @@
   "address": "서울시 서초구 고무래로 89",
   "sido": "서울시",
   "sigungu": "서초구",
-  "households": 764,
+  "households": 910,
   "hh_checked": true,
   "dong_count": 8,
   "code": "A10026015",
@@ -1257,7 +1272,7 @@
   "address": "서울특별시 강서구 강서로56나길 37",
   "sido": "서울특별시",
   "sigungu": "강서구",
-  "households": 1016,
+  "households": 1854,
   "hh_checked": true,
   "dong_count": 9,
   "code": "A15703308",
@@ -1279,7 +1294,7 @@
   "address": "서울시 영등포구 신길로 28길 9",
   "sido": "서울시",
   "sigungu": "영등포구",
-  "households": 1482,
+  "households": 1506,
   "hh_checked": true,
   "dong_count": 14,
   "code": "B11115954",
@@ -1341,7 +1356,7 @@
   "address": "서울 성북구 돌곶이로40길 46",
   "sido": "서울",
   "sigungu": "성북구",
-  "households": 1711,
+  "households": 1753,
   "hh_checked": true,
   "dong_count": 19,
   "code": "A10024488",
@@ -1380,7 +1395,7 @@
   "address": "서울시 중랑구 신내로19길 42",
   "sido": "서울시",
   "sigungu": "중랑구",
-  "households": 1609,
+  "households": 3218,
   "hh_checked": true,
   "dong_count": 16,
   "code": "B11127006",
@@ -1413,7 +1428,7 @@
   "address": "서울 강동구 고덕로 360 고덕 아르테온아파트",
   "sido": "서울",
   "sigungu": "강동구",
-  "households": 4066,
+  "households": 4236,
   "hh_checked": true,
   "dong_count": 41,
   "code": "A10025010",
@@ -1424,7 +1439,7 @@
   "address": "서울 노원구 초안산로 89",
   "sido": "서울",
   "sigungu": "노원구",
-  "households": 1147,
+  "households": 1713,
   "hh_checked": true,
   "dong_count": 8,
   "code": "A13985106",
@@ -1446,7 +1461,7 @@
   "address": "서울특별시 서대문구 북아현로1길 17",
   "sido": "서울특별시",
   "sigungu": "서대문구",
-  "households": 1910,
+  "households": 1954,
   "hh_checked": true,
   "dong_count": 22,
   "code": "A10026370",
@@ -1457,7 +1472,7 @@
   "address": "서울 강서구 양천로57길 36",
   "sido": "서울",
   "sigungu": "강서구",
-  "households": 2412,
+  "households": 2674,
   "hh_checked": true,
   "dong_count": 16,
   "code": "A15780806",
@@ -1514,7 +1529,7 @@
   "address": "서울특별시 관악구 난곡로 55",
   "sido": "서울특별시",
   "sigungu": "관악구",
-  "households": 2810,
+  "households": 4740,
   "hh_checked": true,
   "dong_count": 39,
   "code": "A15101504",
@@ -1643,18 +1658,18 @@
   "address": "서울시 송파구 위례서이로 25(거여동)",
   "sido": "서울시",
   "sigungu": "송파구",
-  "households": 2200,
+  "households": 1120,
   "hh_checked": true,
   "dong_count": 8,
   "code": "A10024492",
-  "use_approval": "2017-09-28"
+  "use_approval": "2020-12-22"
  },
  "관악산벽산타운1단지": {
   "name": "관악산벽산타운1단지",
   "address": "서울 금천구 금하로 793 (시흥동 )",
   "sido": "서울",
   "sigungu": "금천구",
-  "households": 1772,
+  "households": 2600,
   "hh_checked": true,
   "dong_count": 16,
   "code": "A15303002",
@@ -1676,7 +1691,7 @@
   "address": "서울 성동구 고산자로 160 관리사사무소",
   "sido": "서울",
   "sigungu": "성동구",
-  "households": 1150,
+  "households": 1379,
   "hh_checked": true,
   "dong_count": 14,
   "code": "A13376906",
@@ -1697,10 +1712,11 @@
   "address": "서울시 노원구 화랑로 51길78",
   "sido": "서울시",
   "sigungu": "노원구",
-  "households": 700,
+  "households": 1400,
   "hh_checked": true,
   "dong_count": 7,
-  "code": "B11122428"
+  "code": "B11122428",
+  "use_approval": "1999-07-29"
  },
  "래미안크리시엘관리사무소": {
   "name": "래미안 크리시엘 아파트 관리사무소",
@@ -1717,7 +1733,7 @@
   "address": "서울 도봉구 해등로 50 창동 주공 3단지 아파트",
   "sido": "서울",
   "sigungu": "도봉구",
-  "households": 2856,
+  "households": 3914,
   "hh_checked": true,
   "dong_count": 32,
   "code": "B11124444",
@@ -1729,7 +1745,7 @@
   "sido": "서울특별시",
   "sigungu": "서초구",
   "code": "A10024254",
-  "households": 848,
+  "households": 1019,
   "use_approval": "2021-06-04"
  },
  "마포프레스티지자이": {
@@ -1737,7 +1753,7 @@
   "address": "서울 마포구 대흥로 24길 24",
   "sido": "서울",
   "sigungu": "마포구",
-  "households": 1694,
+  "households": 1795,
   "hh_checked": true,
   "dong_count": 18,
   "code": "A10024347",
@@ -1779,7 +1795,7 @@
   "address": "서울 중랑구 동일로 752 관리사무소",
   "sido": "서울",
   "sigungu": "중랑구",
-  "households": 1544,
+  "households": 2282,
   "hh_checked": true,
   "dong_count": 9,
   "code": "A13187702",
@@ -1790,17 +1806,18 @@
   "address": "서울시 중랑구 봉화산로 56길 145-1",
   "sido": "서울시",
   "sigungu": "중랑구",
-  "households": 704,
+  "households": 1408,
   "hh_checked": true,
   "dong_count": 5,
-  "code": "B11126070"
+  "code": "B11126070",
+  "use_approval": "1996-03-28"
  },
  "사가정센트럴아이파크": {
   "name": "사가정 센트럴 아이파크 아파트",
   "address": "서울특별시 중랑구 동일로92길 40",
   "sido": "서울특별시",
   "sigungu": "중랑구",
-  "households": 1505,
+  "households": 1592,
   "hh_checked": true,
   "dong_count": 11,
   "code": "A10024741",
@@ -1847,7 +1864,7 @@
  "금천시흥벽산1단지": {
   "name": "금천시흥벽산1단지아파트",
   "code": "A15303002",
-  "households": 1772,
+  "households": 2600,
   "use_approval": "2000-02-16",
   "sigungu": "금천구"
  }
