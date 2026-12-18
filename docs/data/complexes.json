@@ -390,7 +390,11 @@
   "sigungu": "중랑구",
   "code": "A10020555",
   "use_approval": "2025-06-12",
-  "households": 1055
+  "households": 1055,
+  "address": "서울특별시 중랑구 중랑천로 200 중화동 331-1번지",
+  "sido": "서울특별시",
+  "hh_checked": true,
+  "dong_count": 8
  },
  "장안현대홈타운": {
   "name": "장안현대홈타운",
@@ -897,7 +901,11 @@
   "sigungu": "노원구",
   "code": "A10025097",
   "use_approval": "2020-01-30",
-  "households": 1422
+  "households": 1422,
+  "address": "서울특별시 노원구 초안산로2라길 26 (월계동)",
+  "sido": "서울특별시",
+  "hh_checked": true,
+  "dong_count": 7
  },
  "송파레이크힐": {
   "name": "송파레이크힐아파트",
@@ -1203,7 +1211,11 @@
   "sigungu": "서대문구",
   "households": 1286,
   "code": "A10024719",
-  "use_approval": "2020-08-04"
+  "use_approval": "2020-08-04",
+  "address": "서울시 서대문구 이화여대8길123",
+  "sido": "서울시",
+  "hh_checked": true,
+  "dong_count": 15
  },
  "창동북한산아이파크": {
   "name": "창동북한산아이파크",
@@ -1867,5 +1879,242 @@
   "households": 2600,
   "use_approval": "2000-02-16",
   "sigungu": "금천구"
+ },
+ "반포센트럴자이": {
+  "name": "반포센트럴자이아파트",
+  "address": "서울시 서초구 반포대로 310-6",
+  "sido": "서울시",
+  "sigungu": "서초구",
+  "households": 757,
+  "hh_checked": true,
+  "dong_count": 7,
+  "code": "A10024913",
+  "use_approval": "2020-04-28"
+ },
+ "신반포자이": {
+  "name": "신반포자이아파트",
+  "address": "서울시 서초구 잠원로60",
+  "sido": "서울시",
+  "sigungu": "서초구",
+  "households": 607,
+  "hh_checked": true,
+  "dong_count": 7,
+  "code": "A10026004",
+  "use_approval": "2018-07-27"
+ },
+ "개포더샵트리에": {
+  "name": "개포더샵트리에",
+  "address": "서울시 강남구 개포로311 개포더샵트리에 아파트",
+  "sido": "서울시",
+  "sigungu": "강남구",
+  "households": 380,
+  "hh_checked": true,
+  "dong_count": 2,
+  "code": "A10023996",
+  "use_approval": "2021-12-01"
+ },
+ "강동리버스트8단지": {
+  "name": "강동리버스트 8단지",
+  "households": 1332,
+  "hh_checked": true,
+  "dong_count": 12,
+  "code": "B11116890",
+  "use_approval": "2021-02-10",
+  "sigungu": "강동구"
+ },
+ "강동리엔파크14단지": {
+  "name": "강동리엔파크 14단지 아파트",
+  "address": "서울강동구 고뎍로 98길 160",
+  "sido": "서울강동구",
+  "sigungu": "강동구",
+  "households": 1706,
+  "hh_checked": true,
+  "dong_count": 9,
+  "code": "B11115242",
+  "use_approval": "2021-02-10"
+ },
+ "래미안강동팰리스": {
+  "name": "래미안강동팰리스",
+  "address": "서울시 강동구 천호대로 1077",
+  "sido": "서울시",
+  "sigungu": "강동구",
+  "households": 1986,
+  "hh_checked": true,
+  "dong_count": 3,
+  "code": "A10026852",
+  "use_approval": "2017-07-31"
+ },
+ "송파레이크파크호반써밋1차": {
+  "name": "송파레이크파크호반써밋1차",
+  "households": 1378,
+  "hh_checked": true,
+  "dong_count": 10,
+  "code": "A10023927",
+  "use_approval": "2022-01-28",
+  "sigungu": "송파구"
+ },
+ "위례포레샤인18단지": {
+  "name": "위례포레샤인18단지",
+  "address": "서울시 송파구 위례북로 4길 12(거여동)",
+  "sido": "서울시",
+  "sigungu": "송파구",
+  "households": 1370,
+  "hh_checked": true,
+  "dong_count": 13,
+  "code": "A10024577",
+  "use_approval": "2020-10-28"
+ },
+ "송파레미니스2단지": {
+  "name": "송파레미니스2단지",
+  "address": "서울 송파구 동남로 341",
+  "sido": "서울",
+  "sigungu": "송파구",
+  "households": 1207,
+  "hh_checked": true,
+  "dong_count": 7,
+  "code": "A10026249",
+  "use_approval": "2018-06-05"
+ },
+ "DMC파인시티자이": {
+  "name": "DMC파인시티자이",
+  "address": "서울특별시 은평구 은평터널로 15번지, 16번지",
+  "sido": "서울특별시",
+  "sigungu": "은평구",
+  "households": 1923,
+  "hh_checked": true,
+  "dong_count": 15,
+  "code": "A10023079",
+  "use_approval": "2023-07-31"
+ },
+ "서울숲아이파크리버포레": {
+  "name": "서울숲아이파크리버포레",
+  "address": "서울 성동구 왕십리로137",
+  "sido": "서울",
+  "sigungu": "성동구",
+  "households": 1103,
+  "hh_checked": true,
+  "dong_count": 5,
+  "code": "A10020907",
+  "use_approval": "2024-12-27"
+ },
+ "서울숲아이파크리버포레2차": {
+  "name": "서울숲 아이파크 리버포레2차",
+  "address": "서울특별시 성동구 독서당로62길 43 1동 1404호",
+  "sido": "서울특별시",
+  "sigungu": "성동구",
+  "households": 1103,
+  "hh_checked": true,
+  "dong_count": 4,
+  "code": "A10020345",
+  "use_approval": "2024-12-27"
+ },
+ "휘경자이디센시아": {
+  "name": "휘경자이디센시아",
+  "address": "서울특별시 동대문구 외대역동로 63-27 관리사무소",
+  "sido": "서울특별시",
+  "sigungu": "동대문구",
+  "households": 1806,
+  "hh_checked": true,
+  "dong_count": 14,
+  "use_approval": "2025-06-26"
+ },
+ "래미안루센티아": {
+  "name": "래미안루센티아 아파트",
+  "address": "서울시 서대문구 거북골로 100",
+  "sido": "서울시",
+  "sigungu": "서대문구",
+  "households": 1021,
+  "hh_checked": true,
+  "dong_count": 11,
+  "code": "B11121225",
+  "use_approval": "2020-04-23"
+ },
+ "DMC센트럴자이": {
+  "name": "DMC센트럴자이",
+  "address": "서울시 은평구 수색로 200",
+  "sido": "서울시",
+  "sigungu": "은평구",
+  "households": 2106,
+  "hh_checked": true,
+  "dong_count": 13,
+  "code": "B11118142",
+  "use_approval": "2023-01-12"
+ },
+ "롯데캐슬이스트폴": {
+  "name": "롯데캐슬이스트폴 아파트",
+  "address": "서울특별시 광진구 아차산로 420 롯데캐슬이스트폴 생활지원센터",
+  "sido": "서울특별시",
+  "sigungu": "광진구",
+  "code": "A10020506",
+  "households": 1063,
+  "hh_checked": true,
+  "dong_count": 6,
+  "use_approval": "2025-01-23"
+ },
+ "힐스테이트세운센트럴2단지": {
+  "name": "힐스테이트세운센트럴2단지",
+  "address": "서울시 중구 을지로15길 32",
+  "sido": "서울시",
+  "sigungu": "중구",
+  "households": 1216,
+  "hh_checked": true,
+  "dong_count": 1,
+  "code": "A10023343",
+  "use_approval": "2023-03-07"
+ },
+ "장위자이레디언트": {
+  "name": "장위자이레디언트",
+  "address": "서울특별시 성북구 돌곶이로30길 23",
+  "sido": "서울특별시",
+  "sigungu": "성북구",
+  "households": 2840,
+  "hh_checked": true,
+  "dong_count": 31,
+  "code": "A10020716",
+  "use_approval": "2025-03-31"
+ },
+ "서교동효성해링턴타워": {
+  "name": "서교동 효성해링턴타워",
+  "address": "서울시 마포구 양화로 72(서교동)",
+  "sido": "서울시",
+  "sigungu": "마포구",
+  "households": 1268,
+  "hh_checked": true,
+  "dong_count": 1,
+  "code": "A10024891",
+  "use_approval": "2020-04-23"
+ },
+ "e편한세상영등포아델포레": {
+  "name": "e편한세상 영등포 아델포레",
+  "address": "서울특별시 영등포구 신길로 29 서울 영등포구 신길로 29 (대림동, e편한세상 영등포 아델포레)",
+  "sido": "서울특별시",
+  "sigungu": "영등포구",
+  "households": 1718,
+  "hh_checked": true,
+  "dong_count": 13,
+  "code": "A10024725",
+  "use_approval": "2020-07-28"
+ },
+ "올림픽선수기자촌": {
+  "name": "올림픽선수기자촌아파트",
+  "address": "서울특별시 송파구 양재대로 1218",
+  "sido": "서울특별시",
+  "sigungu": "송파구",
+  "households": 5540,
+  "hh_checked": true,
+  "dong_count": 122,
+  "code": "A13805002",
+  "use_approval": "1988-06-14"
+ },
+ "고덕자이": {
+  "name": "고덕자이 아파트",
+  "address": "서울특별시 강동구 상일로 55 고덕자이 아파트 관리사무소",
+  "sido": "서울특별시",
+  "sigungu": "강동구",
+  "households": 1854,
+  "hh_checked": true,
+  "dong_count": 19,
+  "code": "A10024473",
+  "use_approval": "2021-01-07"
  }
 }
