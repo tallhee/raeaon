@@ -1888,6 +1888,23 @@
     "as_of": "2025-08-01",
     "checked": null,
     "auto_run": "2026-12-18"
+   },
+   "parking": {
+    "visitor_fee": null,
+    "per_unit_by_area": "대당 5만원/월 (관리위원회 구성 시 재협의)으로 수용하기로 한다. / @ 차량 미보유 세대 이익배분 : 세대당 5만원 관리비를 차감하기로 한다.",
+    "public_facility_users_allowed": null,
+    "sources": [
+     {
+      "text": "회의결과: 제 1호의안 : 주차장 운영 관련 (안) (2026-07-30)",
+      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001894243&fileSn=0",
+      "code": "A10020907",
+      "bbs": "02",
+      "post": "7월(제1기-13차) 정기 입주자대표회의 회의 결과"
+     }
+    ],
+    "as_of": "2026-07-30",
+    "checked": null,
+    "auto_run": "2026-12-18"
    }
   },
   {
