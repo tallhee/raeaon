@@ -3324,6 +3324,23 @@
     "as_of": "2026-10-22",
     "checked": null,
     "auto_run": "2026-12-19"
+   },
+   "community": {
+    "hours": null,
+    "fee": null,
+    "entry_limit": "시한 ㈜다흰시스템으로 계약기간 26.03.01~27.02.28 (월4회",
+    "sources": [
+     {
+      "text": "회의결과: 제6호 안건 : 커뮤니티 운영 방안 논의의 건 (2026-03-30)",
+      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001798820&fileSn=0",
+      "code": "A10023343",
+      "bbs": "02",
+      "post": "2026년 임시 입대의 회의록"
+     }
+    ],
+    "as_of": "2026-03-30",
+    "checked": null,
+    "auto_run": "2026-12-19"
    }
   },
   {
