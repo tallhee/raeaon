@@ -66,6 +66,29 @@
    }
   },
   {
+   "name": "DMC파인시티자이",
+   "sigungu": "은평구",
+   "households": 1923,
+   "auto": true,
+   "community": {
+    "hours": null,
+    "fee": "관리비 부과내역서 찬성 5명 생 등 커뮤니티 등 이용료 증가(4,962,560원) 검토하였습",
+    "entry_limit": null,
+    "sources": [
+     {
+      "text": "회의결과: 1. 2025년 3월 가결 - 커뮤니티 사우나 이용자 및 트니트니 프로그 (2025-04-22)",
+      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001556867&fileSn=0",
+      "code": "A10023079",
+      "bbs": "02",
+      "post": "제35차 정기회의"
+     }
+    ],
+    "as_of": "2025-04-22",
+    "checked": null,
+    "auto_run": "2026-12-20"
+   }
+  },
+  {
    "name": "e편한세상 영등포 아델포레",
    "sigungu": "영등포구",
    "households": 1718,
