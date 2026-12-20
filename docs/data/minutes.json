@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:25+09:00",
+ "updated": "2026-12-21T07:47+09:00",
  "topics": {
   "parking": "주차",
   "community": "커뮤니티",
@@ -1101,184 +1101,16 @@
    "pinned": false
   },
   {
-   "name": "월계센트럴아이파크아파트",
-   "code": "A10025097",
-   "sigungu": "노원구",
-   "dong": "월계동",
+   "name": "서울숲아이파크리버포레",
+   "code": "A10020907",
+   "sigungu": "성동구",
+   "dong": "성수동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1422,
-   "use_approval": "2020-01-30",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "마곡엠밸리9단지",
-   "code": "A10024426",
-   "sigungu": "강서구",
-   "dong": "마곡동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 3058,
-   "use_approval": "2021-02-15",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "e편한세상 영등포 아델포레",
-   "code": "A10024725",
-   "sigungu": "영등포구",
-   "dong": "대림동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1718,
-   "use_approval": "2020-07-28",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "LH서울양원1단지",
-   "code": "A10023816",
-   "sigungu": "중랑구",
-   "dong": "망우동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1650,
-   "use_approval": "2022-01-24",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "마포더클래시",
-   "code": "A10023508",
-   "sigungu": "마포구",
-   "dong": "아현동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1811,
-   "use_approval": "2022-11-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "흑석자이",
-   "code": "A10023350",
-   "sigungu": "동작구",
-   "dong": "흑석동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1772,
-   "use_approval": "2023-02-27",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "용산원효루미니",
-   "code": "A10023798",
-   "sigungu": null,
-   "dong": null,
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1313,
-   "use_approval": "2022-04-28",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "롯데캐슬이스트폴 아파트",
-   "code": "A10020506",
-   "sigungu": "광진구",
-   "dong": "자양동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1063,
-   "use_approval": "2025-01-23",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "힐스테이트뉴포레",
-   "code": "A10023661",
-   "sigungu": "관악구",
-   "dong": "신림동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1279,
-   "use_approval": "2022-08-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "홍제역 해링턴플레이스아파트",
-   "code": "A10023959",
-   "sigungu": "서대문구",
-   "dong": "홍제동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1156,
-   "use_approval": "2024-03-27",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "꿈의숲아이파크아파트",
-   "code": "A10024488",
-   "sigungu": "성북구",
-   "dong": "장위동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1753,
-   "use_approval": "2022-07-13",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "사가정 센트럴 아이파크 아파트",
-   "code": "A10024741",
-   "sigungu": "중랑구",
-   "dong": "면목동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1592,
-   "use_approval": "2020-07-30",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "용산 베르디움 프렌즈",
-   "code": "A10024333",
-   "sigungu": null,
-   "dong": null,
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1516,
-   "use_approval": "2021-03-05",
+   "households": 1103,
+   "use_approval": "2024-12-27",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1297,170 +1129,16 @@
    "pinned": false
   },
   {
-   "name": "태릉해링턴플레이스",
-   "code": "A10023991",
-   "sigungu": "노원구",
-   "dong": "공릉동",
+   "name": "힐스테이트클래시안아파트",
+   "code": "A10024615",
+   "sigungu": "영등포구",
+   "dong": "신길동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 2175,
-   "use_approval": "2022-01-18",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "독산역 롯데캐슬아파트",
-   "code": "A10024302",
-   "sigungu": "금천구",
-   "dong": "독산동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1252,
-   "use_approval": "2021-04-29",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "휘경자이디센시아",
-   "code": "A10020570",
-   "sigungu": "동대문구",
-   "dong": "휘경동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1806,
-   "use_approval": "2025-06-26",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "서울숲아이파크리버포레",
-   "code": "A10020907",
-   "sigungu": "성동구",
-   "dong": "성수동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1103,
-   "use_approval": "2024-12-27",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "용산센트럴파크",
-   "code": "A10024691",
-   "sigungu": null,
-   "dong": null,
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1528,
-   "use_approval": "2020-08-20",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "힐스테이트세운센트럴2단지",
-   "code": "A10023343",
-   "sigungu": "중구",
-   "dong": "입정동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1216,
-   "use_approval": "2023-03-07",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "DMC센트럴자이",
-   "code": "A10023875",
-   "sigungu": "은평구",
-   "dong": "증산동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 2106,
-   "use_approval": "2023-01-12",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "서교동 효성해링턴타워",
-   "code": "A10024891",
-   "sigungu": "마포구",
-   "dong": "서교동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1268,
-   "use_approval": "2020-04-23",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "힐스테이트신촌",
-   "code": "A10024719",
-   "sigungu": "서대문구",
-   "dong": "북아현동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1286,
-   "use_approval": "2020-08-04",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "장위자이레디언트",
-   "code": "A10020716",
-   "sigungu": "성북구",
-   "dong": "장위동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 2840,
-   "use_approval": "2025-03-31",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "강서금호어울림퍼스티어",
-   "code": "A10022928",
-   "sigungu": "강서구",
-   "dong": "화곡동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1046,
-   "use_approval": "2023-12-27",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "래미안루센티아 아파트",
-   "code": "A10024938",
-   "sigungu": "서대문구",
-   "dong": "남가좌동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1021,
-   "use_approval": "2020-04-23",
+   "households": 1506,
+   "use_approval": "2020-12-28",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1479,58 +1157,44 @@
    "pinned": false
   },
   {
-   "name": "힐스테이트클래시안아파트",
-   "code": "A10024615",
-   "sigungu": "영등포구",
-   "dong": "신길동",
+   "name": "리버센 SK VIEW 롯데캐슬 아파트",
+   "code": "A10020555",
+   "sigungu": "중랑구",
+   "dong": "중화동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1506,
-   "use_approval": "2020-12-28",
+   "households": 1055,
+   "use_approval": "2025-06-12",
    "region": "그 외 서울 신축",
    "pinned": false
   },
   {
-   "name": "DMC파인시티자이",
-   "code": "A10023079",
-   "sigungu": "은평구",
-   "dong": "수색동",
+   "name": "용산 베르디움 프렌즈",
+   "code": "A10024333",
+   "sigungu": null,
+   "dong": null,
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1923,
-   "use_approval": "2023-07-31",
+   "households": 1516,
+   "use_approval": "2021-03-05",
    "region": "그 외 서울 신축",
    "pinned": false
   },
   {
-   "name": "마포프레스티지자이아파트",
-   "code": "A10024347",
+   "name": "마포더클래시",
+   "code": "A10023508",
    "sigungu": "마포구",
-   "dong": "염리동",
+   "dong": "아현동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1795,
-   "use_approval": "2021-12-30",
-   "region": "그 외 서울 신축",
-   "pinned": false
-  },
-  {
-   "name": "청량리역 롯데캐슬 SKY-L65",
-   "code": "A10023083",
-   "sigungu": "동대문구",
-   "dong": "전농동",
-   "home": null,
-   "groups": [
-    "seoul_new"
-   ],
-   "households": 1425,
-   "use_approval": "2023-07-12",
+   "households": 1811,
+   "use_approval": "2022-11-29",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1549,30 +1213,100 @@
    "pinned": false
   },
   {
-   "name": "리버센 SK VIEW 롯데캐슬 아파트",
-   "code": "A10020555",
-   "sigungu": "중랑구",
-   "dong": "중화동",
+   "name": "강서금호어울림퍼스티어",
+   "code": "A10022928",
+   "sigungu": "강서구",
+   "dong": "화곡동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1055,
-   "use_approval": "2025-06-12",
+   "households": 1046,
+   "use_approval": "2023-12-27",
    "region": "그 외 서울 신축",
    "pinned": false
   },
   {
-   "name": "래미안 목동아델리체",
-   "code": "A10024398",
-   "sigungu": "양천구",
-   "dong": "신정동",
+   "name": "청량리역 롯데캐슬 SKY-L65",
+   "code": "A10023083",
+   "sigungu": "동대문구",
+   "dong": "전농동",
    "home": null,
    "groups": [
     "seoul_new"
    ],
-   "households": 1596,
-   "use_approval": "2021-01-28",
+   "households": 1425,
+   "use_approval": "2023-07-12",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "DMC파인시티자이",
+   "code": "A10023079",
+   "sigungu": "은평구",
+   "dong": "수색동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1923,
+   "use_approval": "2023-07-31",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트뉴포레",
+   "code": "A10023661",
+   "sigungu": "관악구",
+   "dong": "신림동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1279,
+   "use_approval": "2022-08-29",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "서교동 효성해링턴타워",
+   "code": "A10024891",
+   "sigungu": "마포구",
+   "dong": "서교동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1268,
+   "use_approval": "2020-04-23",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "롯데캐슬이스트폴 아파트",
+   "code": "A10020506",
+   "sigungu": "광진구",
+   "dong": "자양동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1063,
+   "use_approval": "2025-01-23",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "래미안루센티아 아파트",
+   "code": "A10024938",
+   "sigungu": "서대문구",
+   "dong": "남가좌동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1021,
+   "use_approval": "2020-04-23",
    "region": "그 외 서울 신축",
    "pinned": false
   },
@@ -1591,6 +1325,118 @@
    "pinned": false
   },
   {
+   "name": "마포프레스티지자이아파트",
+   "code": "A10024347",
+   "sigungu": "마포구",
+   "dong": "염리동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1795,
+   "use_approval": "2021-12-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "월계센트럴아이파크아파트",
+   "code": "A10025097",
+   "sigungu": "노원구",
+   "dong": "월계동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1422,
+   "use_approval": "2020-01-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "휘경자이디센시아",
+   "code": "A10020570",
+   "sigungu": "동대문구",
+   "dong": "휘경동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1806,
+   "use_approval": "2025-06-26",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "LH서울양원1단지",
+   "code": "A10023816",
+   "sigungu": "중랑구",
+   "dong": "망우동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1650,
+   "use_approval": "2022-01-24",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "래미안 목동아델리체",
+   "code": "A10024398",
+   "sigungu": "양천구",
+   "dong": "신정동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1596,
+   "use_approval": "2021-01-28",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "DMC센트럴자이",
+   "code": "A10023875",
+   "sigungu": "은평구",
+   "dong": "증산동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 2106,
+   "use_approval": "2023-01-12",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "홍제역 해링턴플레이스아파트",
+   "code": "A10023959",
+   "sigungu": "서대문구",
+   "dong": "홍제동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1156,
+   "use_approval": "2024-03-27",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "e편한세상 영등포 아델포레",
+   "code": "A10024725",
+   "sigungu": "영등포구",
+   "dong": "대림동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1718,
+   "use_approval": "2020-07-28",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
    "name": "롯데캐슬클라시아",
    "code": "A10023926",
    "sigungu": "성북구",
@@ -1601,6 +1447,160 @@
    ],
    "households": 2111,
    "use_approval": "2022-01-27",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트세운센트럴2단지",
+   "code": "A10023343",
+   "sigungu": "중구",
+   "dong": "입정동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1216,
+   "use_approval": "2023-03-07",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "흑석자이",
+   "code": "A10023350",
+   "sigungu": "동작구",
+   "dong": "흑석동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1772,
+   "use_approval": "2023-02-27",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "사가정 센트럴 아이파크 아파트",
+   "code": "A10024741",
+   "sigungu": "중랑구",
+   "dong": "면목동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1592,
+   "use_approval": "2020-07-30",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "꿈의숲아이파크아파트",
+   "code": "A10024488",
+   "sigungu": "성북구",
+   "dong": "장위동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1753,
+   "use_approval": "2022-07-13",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "용산센트럴파크",
+   "code": "A10024691",
+   "sigungu": null,
+   "dong": null,
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1528,
+   "use_approval": "2020-08-20",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "용산원효루미니",
+   "code": "A10023798",
+   "sigungu": null,
+   "dong": null,
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1313,
+   "use_approval": "2022-04-28",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "독산역 롯데캐슬아파트",
+   "code": "A10024302",
+   "sigungu": "금천구",
+   "dong": "독산동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1252,
+   "use_approval": "2021-04-29",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "힐스테이트신촌",
+   "code": "A10024719",
+   "sigungu": "서대문구",
+   "dong": "북아현동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 1286,
+   "use_approval": "2020-08-04",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "마곡엠밸리9단지",
+   "code": "A10024426",
+   "sigungu": "강서구",
+   "dong": "마곡동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 3058,
+   "use_approval": "2021-02-15",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "태릉해링턴플레이스",
+   "code": "A10023991",
+   "sigungu": "노원구",
+   "dong": "공릉동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 2175,
+   "use_approval": "2022-01-18",
+   "region": "그 외 서울 신축",
+   "pinned": false
+  },
+  {
+   "name": "장위자이레디언트",
+   "code": "A10020716",
+   "sigungu": "성북구",
+   "dong": "장위동",
+   "home": null,
+   "groups": [
+    "seoul_new"
+   ],
+   "households": 2840,
+   "use_approval": "2025-03-31",
    "region": "그 외 서울 신축",
    "pinned": false
   }
@@ -242317,6 +242317,179 @@
      "text": "가지기 보통 1005-704-696562 22,127,131 22,127,131\n잡수입\n확인결과 어느",
      "topics": [
       "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "ltr"
+   ]
+  },
+  {
+   "nttId": "2946070",
+   "category": "자체감사",
+   "title": "2025년 08월(07월분) 감사보고서",
+   "date": "2026-03-30",
+   "first_file": [
+    [
+     "FILE_000000001798941",
+     "0"
+    ]
+   ],
+   "code": "A10023343",
+   "complex": "힐스테이트세운센트럴2단지",
+   "bbs": "05",
+   "board": "감사보고서",
+   "kind": "doc",
+   "first_seen": "2026-12-21",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001798941",
+     "fileSn": "0",
+     "name": "2025년 08월(07월분) 감사보고서.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001798941&fileSn=0",
+     "method": "pdf-ocr(2쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(2쪽)"
+   ],
+   "chars": 1514,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "사항 포함) ㅣ 를 당기순이익 일치 검수 결과 : ors Bs,\nwm SS7/F 예금잔액 및 관계장부 대조확인 Bap: omp ays\n* 첨부 : 금융기관 예금잔액 및 관계장부 대조확인 결과 보고서",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "* 첨부 : 금융기관 예금잔액 및 관계장부 대조확인 결과 보고서\n를 감사 후 감사 지적사항 : Ol ae -\n20254 월 / 일",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "그으기고 그 Bl 고 브\n금융기관 예금잔액 및 관계장부 대조확인 결과 보고서\n2025년 7H 31일 기준 재무제표 금융기관 잔액증명서",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "본 GAS 위에 기재된 재무제표의 금융기관 계좌의 장부금액과 재무제표에 표시되는 금\n액의 일치 여부 및 계좌별 잔액 증명서상의 잔액을 확인하였고, 차이 금액은 위와 같음을\n확인합니다.",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "(1) 금융기관의 이름 (2) 계좌의 사용 용도 (3) 금융상품의 종류(예, 보통예금, 정기적금 등)\n(4) 금융상품의 계좌번호 (5) 기준일 현재 재무제표 상의 잔액\n(6) 확인자가 잔액증명서를 통해 확인한 금액 (7) 차이금액",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "선 수 세운2단지\n우리은행 관리비 보통 1005-304-452641 32,885,916 | 32,885,916\n장기수선 = 통장명의 :",
+     "topics": [
+      "ltr",
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "를 지줄결의서 및 기안문 검수 결과: 이상아\n를 관리비 부과명세서 검수 결과 : o( oh.\nm 총계정원장 검수 결과: ot GL.",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    }
+   ],
+   "agenda": [],
+   "topics": [
+    "finance",
+    "ltr"
+   ]
+  },
+  {
+   "nttId": "2946069",
+   "category": "자체감사",
+   "title": "2025년 07월(06월분) 감사보고서",
+   "date": "2026-03-30",
+   "first_file": [
+    [
+     "FILE_000000001798940",
+     "0"
+    ]
+   ],
+   "code": "A10023343",
+   "complex": "힐스테이트세운센트럴2단지",
+   "bbs": "05",
+   "board": "감사보고서",
+   "kind": "doc",
+   "first_seen": "2026-12-21",
+   "status": "done",
+   "files": [
+    {
+     "atchFileId": "FILE_000000001798940",
+     "fileSn": "0",
+     "name": "2025년 07월(06월분) 감사보고서.pdf",
+     "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001798940&fileSn=0",
+     "method": "pdf-ocr(2쪽)"
+    }
+   ],
+   "methods": [
+    "pdf-ocr(2쪽)"
+   ],
+   "chars": 1526,
+   "parser": 2,
+   "snips": [
+    {
+     "text": "를 당기순이익 일치 검수 결과 : 깅치차\n를 금융기관 예금잔액 및 관계장부 대조확인 결과 : 깊치※\n* 첨부 : 금융기관 예금잔액 및 관계장부 대조확인 결과 보고서",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "* 첨부 : 금융기관 예금잔액 및 관계장부 대조확인 결과 보고서\n를 감사 후 감사 지적사항 :\n공부 WL HA B/ 휘조시군 DH vg SAD",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "a2 고 그 of 고 브\nseit 예금잔액 및 관계장부 대조확인 결과 보고서\n2025년 6월 30일 기준 재무제표 금융기관 잔액증명서",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "본 감사는 위에 기재된 재무제표의 금융기관 계좌의 장부금액과 재무제표에 표시되는 금\n액의 일지 여부 및 계좌별 잔액 증명서상의 MHS 확인하였고, 차이 금액은 위와 같음을\n확인합니다.",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "(1) 금융기관의 이름 (2) 계좌의 사용 용도 (3) 금융상품의 종류(예, 보통예금, 정기적금 등)\n4) 금융상품의 계좌번호 (5) 기준일 현재 재무제표 상의 잔액\n(6) 확인자가 잔액증명서를 통해 확인한 금액 (7) 차이금액",
+     "topics": [],
+     "key": true
+    },
+    {
+     "text": "를 지출결의서 및 기안문 검수 결과: lag\n를 관리비 부과명세서 검수 결과 : 이승업습\n* 첨부 : 관리비 분리부과 상세표",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "비 고\n관리비 | 보통 ㅣ 1005-504-466698 | 209,812,724 | 209,812.724\n- 1 | 동장명의 :",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "- 1 | 동장명의 :\n잡수입 때 | 1005-604-474519 | 39,180,868 | 39,180,868 oo | ancl 이트\n힐스테이트",
+     "topics": [
+      "finance"
+     ],
+     "key": false
+    },
+    {
+     "text": "우리은행| ayy) | Ss | 1005-304452641 | 32,885,916 | 32,885,916\n장기수선 통 EXO ㆍ\n총 당 금| 2S | 1005-004-636731 | 138.296.986 | 138,296,986 통장명의 :",
+     "topics": [
+      "ltr"
      ],
      "key": false
     }
