@@ -2116,5 +2116,15 @@
   "dong_count": 19,
   "code": "A10024473",
   "use_approval": "2021-01-07"
+ },
+ "창전삼성": {
+  "name": "창전삼성",
+  "address": "서울 마포구 서강로 95",
+  "sido": "서울",
+  "sigungu": "마포구",
+  "households": 640,
+  "hh_checked": true,
+  "dong_count": 9,
+  "code": "B11119647"
  }
 }
