@@ -1,18 +1,18 @@
 {
- "ran_at": "2026-12-26T10:24+09:00",
+ "ran_at": "2026-12-27T09:57+09:00",
  "steps": {
   "targets": {
    "ok": true,
    "complexes": 113,
-   "bids": 111,
+   "bids": 108,
    "contracts": 5202,
    "errors": []
   },
   "search": {
    "ok": true,
    "keywords": 29,
-   "found": 360,
-   "matched": 239,
+   "found": 357,
+   "matched": 236,
    "errors": []
   },
   "detail": {
@@ -22,7 +22,7 @@
   }
  },
  "complex_errors": [
-  "B11126428: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
+  "B11126428: /cmmn/selectKapt.do 요청 실패: Remote end closed connection without response",
   "B11119955: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
   "B11123601: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error",
   "B11116944: /cmmn/selectKapt.do 요청 실패: HTTP Error 500: Internal Server Error"
