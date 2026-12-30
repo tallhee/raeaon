@@ -1225,7 +1225,8 @@
   "households": 2061,
   "dong_count": 25,
   "code": "B11123742",
-  "use_approval": "2004-07-30"
+  "use_approval": "2004-07-30",
+  "hh_checked": true
  },
  "행당브라운스톤": {
   "name": "행당브라운스톤",
@@ -2133,5 +2134,29 @@
   "sido": "서울특별시",
   "sigungu": "영등포구",
   "code": "A10023516"
+ },
+ "유찰": {
+  "name": "유찰",
+  "code": "A13527014",
+  "households": 490,
+  "use_approval": "1999-11-26",
+  "sigungu": "강남구"
+ },
+ "낙찰": {
+  "name": "낙찰",
+  "code": "A10020919",
+  "households": 3069,
+  "use_approval": "2025-01-03",
+  "sigungu": "동대문구"
+ },
+ "취소": {
+  "name": "취소",
+  "address": "서울특별시 강북구 솔샘로53길 21 관리사무소",
+  "sido": "서울특별시",
+  "sigungu": "강북구",
+  "code": "A10020346",
+  "households": 2061,
+  "hh_checked": true,
+  "dong_count": 25
  }
 }
