@@ -2158,5 +2158,15 @@
   "households": 2061,
   "hh_checked": true,
   "dong_count": 25
+ },
+ "백련산해모로": {
+  "name": "백련산 해모로 아파트",
+  "address": "서울특별시 은평구 응암로 30길 15",
+  "sido": "서울특별시",
+  "sigungu": "은평구",
+  "households": 760,
+  "hh_checked": true,
+  "dong_count": 9,
+  "code": "A10024947"
  }
 }
