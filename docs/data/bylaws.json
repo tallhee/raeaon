@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:14+09:00",
+ "updated": "2027-01-01T07:35+09:00",
  "topics": {
   "ltr": "장기수선충당금·계획",
   "parking": "주차",
@@ -4824,6 +4824,23 @@
    "clauses": []
   },
   {
+   "nttId": "3114912",
+   "category": "",
+   "title": "개포래미안포레스트 3차 관리규약(2026.10.01.)",
+   "date": "2026-12-30",
+   "first_file": [
+    [
+     "FILE_000000002018237",
+     "0"
+    ]
+   ],
+   "code": "A10024564",
+   "complex": "개포래미안포레스트",
+   "files": [],
+   "status": "done",
+   "clauses": []
+  },
+  {
    "nttId": "2883918",
    "category": "",
    "title": "주차장 관리규정 개정(25.12.11)",
@@ -7032,6 +7049,23 @@
      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001423286&fileSn=1"
     }
    ]
+  },
+  {
+   "nttId": "3115287",
+   "category": "",
+   "title": "제3차 관리규약 개정",
+   "date": "2026-12-30",
+   "first_file": [
+    [
+     "FILE_000000002018818",
+     "0"
+    ]
+   ],
+   "code": "A10025112",
+   "complex": "고덕롯데캐슬베네루체",
+   "files": [],
+   "status": "done",
+   "clauses": []
   },
   {
    "nttId": "2760734",
@@ -18160,6 +18194,57 @@
      "url": "https://openapt.seoul.go.kr/open/FileDown.do?atchFileId=FILE_000000001897971&fileSn=0"
     }
    ]
+  },
+  {
+   "nttId": "3113464",
+   "category": "",
+   "title": "20261216 제6차 개정 커뮤니티운영 규정",
+   "date": "2026-12-29",
+   "first_file": [
+    [
+     "FILE_000000002016145",
+     "0"
+    ]
+   ],
+   "code": "A10020555",
+   "complex": "리버센 SK VIEW 롯데캐슬 아파트",
+   "files": [],
+   "status": "done",
+   "clauses": []
+  },
+  {
+   "nttId": "3113445",
+   "category": "",
+   "title": "20260317 (최종)커뮤니티 운영 규정",
+   "date": "2026-12-29",
+   "first_file": [
+    [
+     "FILE_000000002016126",
+     "0"
+    ]
+   ],
+   "code": "A10020555",
+   "complex": "리버센 SK VIEW 롯데캐슬 아파트",
+   "files": [],
+   "status": "done",
+   "clauses": []
+  },
+  {
+   "nttId": "3113433",
+   "category": "",
+   "title": "주차장 관리규정 리버센 20261222 4차개정",
+   "date": "2026-12-29",
+   "first_file": [
+    [
+     "FILE_000000002016123",
+     "0"
+    ]
+   ],
+   "code": "A10020555",
+   "complex": "리버센 SK VIEW 롯데캐슬 아파트",
+   "files": [],
+   "status": "done",
+   "clauses": []
   },
   {
    "nttId": "2700920",
